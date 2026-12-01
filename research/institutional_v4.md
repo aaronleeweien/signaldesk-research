@@ -3,25 +3,25 @@
 ## Decision
 **EXPLORATORY / NOT APPROVED FOR REAL TRADING.**
 Strategy: Top-5 cross-sectional momentum, equal 20% weights, monthly ranking of a fixed survivor-stock list.
-Data through: 2026-11-27
+Data through: 2026-11-30
 
 ## Return and risk evidence: 2019 to latest
 
 | Model | Annual TWR % | Worst fall % | Daily volatility % | Beta to VOO | Simulated orders | Fees USD |
 |---|---:|---:|---:|---:|---:|---:|
-| VOO DCA | 16.41 | -34.01 | 19.40 | 1.00 | 95 | 11.39 |
-| QQQ DCA | 20.97 | -35.14 | 24.23 | 1.16 | 95 | 11.39 |
-| Top-5 Momentum | 20.47 | -34.09 | 27.58 | 1.12 | 577 | 620.80 |
-| Top-5 Trend Filter | 18.11 | -33.83 | 26.89 | 1.08 | 585 | 633.45 |
-| Top-5 Defensive | 9.11 | -22.11 | 16.13 | 0.56 | 677 | 391.12 |
-| Static Equal Weight | 19.00 | -33.17 | 19.30 | 0.96 | 2847 | 70.77 |
+| VOO DCA | 16.46 | -34.01 | 19.40 | 1.00 | 95 | 11.39 |
+| QQQ DCA | 21.11 | -35.14 | 24.23 | 1.16 | 95 | 11.39 |
+| Top-5 Momentum | 20.64 | -34.09 | 27.58 | 1.12 | 577 | 620.80 |
+| Top-5 Trend Filter | 18.14 | -33.83 | 26.88 | 1.08 | 585 | 633.45 |
+| Top-5 Defensive | 9.13 | -22.11 | 16.13 | 0.56 | 677 | 391.12 |
+| Static Equal Weight | 18.98 | -33.17 | 19.29 | 0.96 | 2847 | 70.77 |
 
 ## Statistical evidence: monthly factor-aware diagnostics
 
 | Test | Estimated annual alpha % | Monthly beta | HAC t-stat | Approx p | Bootstrap 90% annual active-return CI |
 |---|---:|---:|---:|---:|---|
-| vs VOO | 3.8263 | 1.0664 | 0.6317 | 0.5276 | [-4.5284, 15.4293]% |
-| vs QQQ | 2.8031 | 0.8816 | 0.4999 | 0.6172 | [-9.0415, 10.0236]% |
+| vs VOO | 3.961 | 1.0638 | 0.6589 | 0.5099 | [-4.3995, 15.4936]% |
+| vs QQQ | 2.8748 | 0.8798 | 0.5144 | 0.607 | [-9.0268, 10.03]% |
 
 HAC uses Newey-West 3-lag standard errors. Approximate p-values use a normal approximation,
 bootstrap is a three-month circular block bootstrap over the same retrospective data.
@@ -31,17 +31,17 @@ Neither method corrects survivorship, data-snooping or regime selection bias.
 
 | Fee per side | Momentum annual % | VOO annual % | QQQ annual % |
 |---|---:|---:|---:|
-| 0 bps | 21.16 | 16.44 | 21.0 |
-| 10 bps | 20.47 | 16.41 | 20.97 |
-| 30 bps | 19.11 | 16.34 | 20.91 |
+| 0 bps | 21.33 | 16.49 | 21.15 |
+| 10 bps | 20.64 | 16.46 | 21.11 |
+| 30 bps | 19.28 | 16.39 | 21.05 |
 
 ## Next paper targets, not brokerage instructions
 
 - INTC: 20%
-- MRK: 20%
 - TXN: 20%
-- CSCO: 20%
 - XOM: 20%
+- CVX: 20%
+- MRK: 20%
 
 ## Evidence approval gates
 

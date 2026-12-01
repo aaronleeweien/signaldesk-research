@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-28 09:27 UTC",
-  "last_market_session": "2026-11-27",
-  "next_estimated_business_day": "2026-11-30",
+  "generated_utc": "2026-12-01 18:07 UTC",
+  "last_market_session": "2026-11-30",
+  "next_estimated_business_day": "2026-12-01",
   "investment_hypothesis": "Invest in SPMO, a public index ETF that selects S&P 500 stocks with positive relative momentum and rebalances twice annually; compare against VOO/QQQ and optional tactical overlays.",
   "study_design": "Predeclared common-sample, adjusted-price, next-open monthly deposits; 2016\u20132020, 2021\u20132023, 2024 onward segments; no selection of best historical window.",
   "primary_candidate": "SPMO DCA",
@@ -30,7 +30,7 @@
   "windows": {
     "full": {
       "start": "2016-10-03",
-      "end": "2026-11-27"
+      "end": "2026-11-30"
     },
     "2016_2020": {
       "start": "2016-10-03",
@@ -42,20 +42,20 @@
     },
     "2024_latest": {
       "start": "2024-01-02",
-      "end": "2026-11-27"
+      "end": "2026-11-30"
     }
   },
   "metrics": {
     "full": {
       "VOO DCA": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 14.52,
+        "end": "2026-11-30",
+        "annual_twr_pct": 14.56,
         "max_drawdown_pct": -34.0,
-        "volatility_pct": 18.1,
+        "volatility_pct": 18.09,
         "beta_to_voo": 1.0,
         "sharpe_zero_rf": 0.84,
-        "account_value_usd": 33918.64,
+        "account_value_usd": 34073.1,
         "total_deposits_usd": 14100.0,
         "orders": 122,
         "trading_fees_usd": 14.09,
@@ -70,7 +70,7 @@
           "2023": 26.31,
           "2024": 24.96,
           "2025": 17.83,
-          "2026": 7.72
+          "2026": 8.21
         },
         "end_target": {
           "VOO": 1.0
@@ -78,13 +78,13 @@
       },
       "SPMO DCA": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 17.39,
+        "end": "2026-11-30",
+        "annual_twr_pct": 17.59,
         "max_drawdown_pct": -30.96,
-        "volatility_pct": 21.47,
+        "volatility_pct": 21.48,
         "beta_to_voo": 1.04,
         "sharpe_zero_rf": 0.86,
-        "account_value_usd": 41382.85,
+        "account_value_usd": 42180.47,
         "total_deposits_usd": 14100.0,
         "orders": 122,
         "trading_fees_usd": 14.09,
@@ -99,7 +99,7 @@
           "2023": 17.53,
           "2024": 45.79,
           "2025": 26.59,
-          "2026": 4.55
+          "2026": 6.57
         },
         "end_target": {
           "SPMO": 1.0
@@ -107,20 +107,20 @@
       },
       "QQQ DCA": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 19.01,
+        "end": "2026-11-30",
+        "annual_twr_pct": 19.12,
         "max_drawdown_pct": -35.13,
         "volatility_pct": 22.85,
         "beta_to_voo": 1.17,
         "sharpe_zero_rf": 0.88,
-        "account_value_usd": 43132.75,
+        "account_value_usd": 43607.16,
         "total_deposits_usd": 14100.0,
         "orders": 122,
         "trading_fees_usd": 14.09,
         "year_returns_pct": {
           "2016": 0.1,
           "2017": 32.45,
-          "2018": -0.17,
+          "2018": -0.16,
           "2019": 38.92,
           "2020": 48.38,
           "2021": 27.35,
@@ -128,7 +128,7 @@
           "2023": 54.84,
           "2024": 25.57,
           "2025": 20.78,
-          "2026": 6.33
+          "2026": 7.5
         },
         "end_target": {
           "QQQ": 1.0
@@ -136,13 +136,13 @@
       },
       "MTUM DCA": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 13.65,
+        "end": "2026-11-30",
+        "annual_twr_pct": 13.93,
         "max_drawdown_pct": -34.08,
-        "volatility_pct": 22.36,
+        "volatility_pct": 22.37,
         "beta_to_voo": 1.08,
-        "sharpe_zero_rf": 0.69,
-        "account_value_usd": 30467.75,
+        "sharpe_zero_rf": 0.7,
+        "account_value_usd": 31275.35,
         "total_deposits_usd": 14100.0,
         "orders": 122,
         "trading_fees_usd": 14.09,
@@ -157,7 +157,7 @@
           "2023": 9.14,
           "2024": 32.87,
           "2025": 22.16,
-          "2026": 1.7
+          "2026": 4.39
         },
         "end_target": {
           "MTUM": 1.0
@@ -165,13 +165,13 @@
       },
       "SPMO/VOO 50-50": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 16.07,
+        "end": "2026-11-30",
+        "annual_twr_pct": 16.19,
         "max_drawdown_pct": -32.48,
         "volatility_pct": 19.15,
         "beta_to_voo": 1.02,
         "sharpe_zero_rf": 0.88,
-        "account_value_usd": 37777.45,
+        "account_value_usd": 38219.81,
         "total_deposits_usd": 14100.0,
         "orders": 244,
         "trading_fees_usd": 28.4,
@@ -186,7 +186,7 @@
           "2023": 22.0,
           "2024": 35.1,
           "2025": 22.2,
-          "2026": 6.62
+          "2026": 7.87
         },
         "end_target": {
           "SPMO": 0.5,
@@ -195,13 +195,13 @@
       },
       "SPMO-VOO 6M Rotation": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 16.11,
+        "end": "2026-11-30",
+        "annual_twr_pct": 16.14,
         "max_drawdown_pct": -34.0,
-        "volatility_pct": 20.45,
+        "volatility_pct": 20.44,
         "beta_to_voo": 1.03,
-        "sharpe_zero_rf": 0.83,
-        "account_value_usd": 38680.29,
+        "sharpe_zero_rf": 0.84,
+        "account_value_usd": 38856.43,
         "total_deposits_usd": 14100.0,
         "orders": 140,
         "trading_fees_usd": 495.08,
@@ -216,7 +216,7 @@
           "2023": 17.87,
           "2024": 45.79,
           "2025": 26.73,
-          "2026": 4.36
+          "2026": 4.84
         },
         "end_target": {
           "VOO": 1.0
@@ -224,13 +224,13 @@
       },
       "SPMO Trend + SHY": {
         "start": "2016-10-03",
-        "end": "2026-11-27",
-        "annual_twr_pct": 13.94,
+        "end": "2026-11-30",
+        "annual_twr_pct": 13.92,
         "max_drawdown_pct": -20.97,
         "volatility_pct": 15.78,
         "beta_to_voo": 0.47,
         "sharpe_zero_rf": 0.91,
-        "account_value_usd": 32465.42,
+        "account_value_usd": 32429.64,
         "total_deposits_usd": 14100.0,
         "orders": 137,
         "trading_fees_usd": 517.33,
@@ -245,7 +245,7 @@
           "2023": 7.73,
           "2024": 45.79,
           "2025": 22.04,
-          "2026": -2.23
+          "2026": -2.34
         },
         "end_target": {
           "SHY": 1.0
@@ -307,14 +307,14 @@
         "volatility_pct": 22.75,
         "beta_to_voo": 1.05,
         "sharpe_zero_rf": 1.15,
-        "account_value_usd": 14743.01,
+        "account_value_usd": 14743.02,
         "total_deposits_usd": 7000.0,
         "orders": 51,
         "trading_fees_usd": 6.99,
         "year_returns_pct": {
           "2016": 0.1,
           "2017": 32.45,
-          "2018": -0.17,
+          "2018": -0.16,
           "2019": 38.92,
           "2020": 48.38
         },
@@ -377,7 +377,7 @@
         "volatility_pct": 21.25,
         "beta_to_voo": 1.0,
         "sharpe_zero_rf": 0.8,
-        "account_value_usd": 10774.39,
+        "account_value_usd": 10774.4,
         "total_deposits_usd": 7000.0,
         "orders": 60,
         "trading_fees_usd": 98.47,
@@ -552,7 +552,7 @@
         "volatility_pct": 13.03,
         "beta_to_voo": 0.4,
         "sharpe_zero_rf": 0.48,
-        "account_value_usd": 6133.82,
+        "account_value_usd": 6133.83,
         "total_deposits_usd": 5500.0,
         "orders": 42,
         "trading_fees_usd": 57.38,
@@ -569,20 +569,20 @@
     "2024_latest": {
       "VOO DCA": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 17.43,
+        "end": "2026-11-30",
+        "annual_twr_pct": 17.56,
         "max_drawdown_pct": -18.69,
-        "volatility_pct": 15.65,
+        "volatility_pct": 15.64,
         "beta_to_voo": 1.0,
-        "sharpe_zero_rf": 1.11,
-        "account_value_usd": 7280.56,
+        "sharpe_zero_rf": 1.12,
+        "account_value_usd": 7313.72,
         "total_deposits_usd": 5400.0,
         "orders": 35,
         "trading_fees_usd": 5.39,
         "year_returns_pct": {
           "2024": 25.56,
           "2025": 17.86,
-          "2026": 7.71
+          "2026": 8.2
         },
         "end_target": {
           "VOO": 1.0
@@ -590,20 +590,20 @@
       },
       "SPMO DCA": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 25.62,
+        "end": "2026-11-30",
+        "annual_twr_pct": 26.36,
         "max_drawdown_pct": -26.81,
-        "volatility_pct": 23.83,
+        "volatility_pct": 23.84,
         "beta_to_voo": 1.33,
-        "sharpe_zero_rf": 1.08,
-        "account_value_usd": 7972.6,
+        "sharpe_zero_rf": 1.1,
+        "account_value_usd": 8126.26,
         "total_deposits_usd": 5400.0,
         "orders": 35,
         "trading_fees_usd": 5.39,
         "year_returns_pct": {
-          "2024": 46.36,
+          "2024": 46.35,
           "2025": 26.65,
-          "2026": 4.59
+          "2026": 6.6
         },
         "end_target": {
           "SPMO": 1.0
@@ -611,20 +611,20 @@
       },
       "QQQ DCA": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 18.2,
+        "end": "2026-11-30",
+        "annual_twr_pct": 18.59,
         "max_drawdown_pct": -22.78,
         "volatility_pct": 22.02,
         "beta_to_voo": 1.34,
-        "sharpe_zero_rf": 0.87,
-        "account_value_usd": 7353.32,
+        "sharpe_zero_rf": 0.89,
+        "account_value_usd": 7434.2,
         "total_deposits_usd": 5400.0,
         "orders": 35,
         "trading_fees_usd": 5.39,
         "year_returns_pct": {
           "2024": 26.47,
           "2025": 20.81,
-          "2026": 6.33
+          "2026": 7.5
         },
         "end_target": {
           "QQQ": 1.0
@@ -632,20 +632,20 @@
       },
       "MTUM DCA": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 19.18,
+        "end": "2026-11-30",
+        "annual_twr_pct": 20.2,
         "max_drawdown_pct": -29.99,
-        "volatility_pct": 25.08,
-        "beta_to_voo": 1.35,
-        "sharpe_zero_rf": 0.83,
-        "account_value_usd": 7152.82,
+        "volatility_pct": 25.1,
+        "beta_to_voo": 1.36,
+        "sharpe_zero_rf": 0.86,
+        "account_value_usd": 7342.42,
         "total_deposits_usd": 5400.0,
         "orders": 35,
         "trading_fees_usd": 5.39,
         "year_returns_pct": {
           "2024": 33.86,
           "2025": 22.2,
-          "2026": 1.73
+          "2026": 4.42
         },
         "end_target": {
           "MTUM": 1.0
@@ -653,20 +653,20 @@
       },
       "SPMO/VOO 50-50": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 21.72,
+        "end": "2026-11-30",
+        "annual_twr_pct": 22.14,
         "max_drawdown_pct": -19.18,
-        "volatility_pct": 19.14,
+        "volatility_pct": 19.13,
         "beta_to_voo": 1.17,
-        "sharpe_zero_rf": 1.12,
-        "account_value_usd": 7647.45,
+        "sharpe_zero_rf": 1.14,
+        "account_value_usd": 7737.0,
         "total_deposits_usd": 5400.0,
         "orders": 70,
         "trading_fees_usd": 6.52,
         "year_returns_pct": {
           "2024": 35.69,
           "2025": 22.25,
-          "2026": 6.64
+          "2026": 7.88
         },
         "end_target": {
           "SPMO": 0.5,
@@ -675,20 +675,20 @@
       },
       "SPMO-VOO 6M Rotation": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 25.59,
+        "end": "2026-11-30",
+        "annual_twr_pct": 25.71,
         "max_drawdown_pct": -23.06,
-        "volatility_pct": 22.4,
+        "volatility_pct": 22.38,
         "beta_to_voo": 1.25,
-        "sharpe_zero_rf": 1.13,
-        "account_value_usd": 7997.75,
+        "sharpe_zero_rf": 1.14,
+        "account_value_usd": 8034.17,
         "total_deposits_usd": 5400.0,
         "orders": 38,
         "trading_fees_usd": 49.86,
         "year_returns_pct": {
-          "2024": 46.36,
+          "2024": 46.35,
           "2025": 26.79,
-          "2026": 4.4
+          "2026": 4.88
         },
         "end_target": {
           "VOO": 1.0
@@ -696,20 +696,20 @@
       },
       "SPMO Trend + SHY": {
         "start": "2024-01-02",
-        "end": "2026-11-27",
-        "annual_twr_pct": 21.23,
+        "end": "2026-11-30",
+        "annual_twr_pct": 21.12,
         "max_drawdown_pct": -15.8,
-        "volatility_pct": 19.89,
+        "volatility_pct": 19.88,
         "beta_to_voo": 0.83,
         "sharpe_zero_rf": 1.07,
-        "account_value_usd": 7351.53,
+        "account_value_usd": 7343.43,
         "total_deposits_usd": 5400.0,
         "orders": 40,
         "trading_fees_usd": 63.33,
         "year_returns_pct": {
-          "2024": 46.36,
+          "2024": 46.35,
           "2025": 22.13,
-          "2026": -2.19
+          "2026": -2.3
         },
         "end_target": {
           "SHY": 1.0
@@ -721,102 +721,102 @@
     "SPMO DCA": {
       "vs_VOO": {
         "months": 122,
-        "alpha_annual_pct": 2.8221,
-        "monthly_beta": 1.0124,
-        "alpha_normal_approx_p": 0.3644,
-        "alpha_hac_tstat": 0.907,
-        "annual_tracking_error_pct": 10.0916,
-        "information_ratio": 0.2978,
+        "alpha_annual_pct": 3.0026,
+        "monthly_beta": 1.0089,
+        "alpha_normal_approx_p": 0.3224,
+        "alpha_hac_tstat": 0.9895,
+        "annual_tracking_error_pct": 10.0268,
+        "information_ratio": 0.3126,
         "monthly_win_rate_pct": 54.918,
-        "mean_monthly_active_return_pct": 0.2504,
-        "median_monthly_active_return_pct": 0.2684,
+        "mean_monthly_active_return_pct": 0.2612,
+        "median_monthly_active_return_pct": 0.2685,
         "worst_active_month_pct": -10.9364,
         "best_active_month_pct": 8.7892
       },
       "vs_QQQ": {
         "months": 122,
-        "alpha_annual_pct": 2.2227,
-        "monthly_beta": 0.8057,
-        "alpha_normal_approx_p": 0.476,
-        "alpha_hac_tstat": 0.7128,
-        "annual_tracking_error_pct": 10.8233,
-        "information_ratio": -0.1413,
+        "alpha_annual_pct": 2.3684,
+        "monthly_beta": 0.8029,
+        "alpha_normal_approx_p": 0.4398,
+        "alpha_hac_tstat": 0.7726,
+        "annual_tracking_error_pct": 10.8049,
+        "information_ratio": -0.135,
         "monthly_win_rate_pct": 49.1803,
-        "mean_monthly_active_return_pct": -0.1274,
+        "mean_monthly_active_return_pct": -0.1215,
         "median_monthly_active_return_pct": -0.0446,
         "worst_active_month_pct": -13.3906,
         "best_active_month_pct": 9.566
       },
       "bootstrap_vs_VOO": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": 3.005,
-        "90pct_ci_low_pct": -2.4717,
-        "90pct_ci_high_pct": 8.667,
-        "bootstrap_probability_active_gt_zero": 0.8144,
+        "annual_active_return_estimate_pct": 3.1343,
+        "90pct_ci_low_pct": -2.2578,
+        "90pct_ci_high_pct": 8.7338,
+        "bootstrap_probability_active_gt_zero": 0.8272,
         "statistical_edge_90pct": false
       },
       "bootstrap_vs_QQQ": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": -1.5288,
-        "90pct_ci_low_pct": -7.5742,
-        "90pct_ci_high_pct": 4.3897,
-        "bootstrap_probability_active_gt_zero": 0.3272,
+        "annual_active_return_estimate_pct": -1.4583,
+        "90pct_ci_low_pct": -7.4799,
+        "90pct_ci_high_pct": 4.4016,
+        "bootstrap_probability_active_gt_zero": 0.3332,
         "statistical_edge_90pct": false
       }
     },
     "SPMO/VOO 50-50": {
       "vs_VOO": {
         "months": 122,
-        "alpha_annual_pct": 1.398,
-        "monthly_beta": 1.0061,
-        "alpha_normal_approx_p": 0.3692,
-        "alpha_hac_tstat": 0.8979,
-        "annual_tracking_error_pct": 5.0582,
-        "information_ratio": 0.2942,
+        "alpha_annual_pct": 1.4884,
+        "monthly_beta": 1.0043,
+        "alpha_normal_approx_p": 0.327,
+        "alpha_hac_tstat": 0.9802,
+        "annual_tracking_error_pct": 5.0258,
+        "information_ratio": 0.309,
         "monthly_win_rate_pct": 54.918,
-        "mean_monthly_active_return_pct": 0.124,
+        "mean_monthly_active_return_pct": 0.1294,
         "median_monthly_active_return_pct": 0.1344,
         "worst_active_month_pct": -5.5636,
         "best_active_month_pct": 4.3857
       },
       "vs_QQQ": {
         "months": 122,
-        "alpha_annual_pct": 1.4705,
-        "monthly_beta": 0.7661,
-        "alpha_normal_approx_p": 0.4972,
-        "alpha_hac_tstat": 0.6789,
-        "annual_tracking_error_pct": 8.1889,
-        "information_ratio": -0.3719,
+        "alpha_annual_pct": 1.5215,
+        "monthly_beta": 0.7651,
+        "alpha_normal_approx_p": 0.4808,
+        "alpha_hac_tstat": 0.705,
+        "annual_tracking_error_pct": 8.1887,
+        "information_ratio": -0.3712,
         "monthly_win_rate_pct": 44.2623,
-        "mean_monthly_active_return_pct": -0.2538,
+        "mean_monthly_active_return_pct": -0.2533,
         "median_monthly_active_return_pct": -0.3473,
         "worst_active_month_pct": -10.398,
         "best_active_month_pct": 6.8351
       },
       "bootstrap_vs_VOO": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": 1.4881,
-        "90pct_ci_low_pct": -1.2541,
-        "90pct_ci_high_pct": 4.3157,
-        "bootstrap_probability_active_gt_zero": 0.8124,
+        "annual_active_return_estimate_pct": 1.5528,
+        "90pct_ci_low_pct": -1.1407,
+        "90pct_ci_high_pct": 4.3433,
+        "bootstrap_probability_active_gt_zero": 0.8244,
         "statistical_edge_90pct": false
       },
       "bootstrap_vs_QQQ": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": -3.0457,
-        "90pct_ci_low_pct": -7.6433,
+        "annual_active_return_estimate_pct": -3.0398,
+        "90pct_ci_low_pct": -7.6406,
         "90pct_ci_high_pct": 1.2994,
-        "bootstrap_probability_active_gt_zero": 0.1228,
+        "bootstrap_probability_active_gt_zero": 0.1236,
         "statistical_edge_90pct": false
       }
     },
     "SPMO-VOO 6M Rotation": {
       "vs_VOO": {
         "months": 122,
-        "alpha_annual_pct": 1.4081,
+        "alpha_annual_pct": 1.4075,
         "monthly_beta": 1.0269,
-        "alpha_normal_approx_p": 0.5539,
-        "alpha_hac_tstat": 0.5919,
+        "alpha_normal_approx_p": 0.5541,
+        "alpha_hac_tstat": 0.5916,
         "annual_tracking_error_pct": 8.555,
         "information_ratio": 0.2111,
         "monthly_win_rate_pct": 41.8033,
@@ -827,87 +827,87 @@
       },
       "vs_QQQ": {
         "months": 122,
-        "alpha_annual_pct": 1.0642,
-        "monthly_beta": 0.8037,
-        "alpha_normal_approx_p": 0.7253,
-        "alpha_hac_tstat": 0.3513,
-        "annual_tracking_error_pct": 9.8414,
-        "information_ratio": -0.2771,
+        "alpha_annual_pct": 1.0094,
+        "monthly_beta": 0.8045,
+        "alpha_normal_approx_p": 0.7399,
+        "alpha_hac_tstat": 0.332,
+        "annual_tracking_error_pct": 9.8314,
+        "information_ratio": -0.2834,
         "monthly_win_rate_pct": 48.3607,
-        "mean_monthly_active_return_pct": -0.2273,
+        "mean_monthly_active_return_pct": -0.2322,
         "median_monthly_active_return_pct": -0.1578,
         "worst_active_month_pct": -11.0949,
         "best_active_month_pct": 9.5642
       },
       "bootstrap_vs_VOO": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": 1.8063,
-        "90pct_ci_low_pct": -2.2229,
+        "annual_active_return_estimate_pct": 1.8061,
+        "90pct_ci_low_pct": -2.2236,
         "90pct_ci_high_pct": 6.0225,
         "bootstrap_probability_active_gt_zero": 0.766,
         "statistical_edge_90pct": false
       },
       "bootstrap_vs_QQQ": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": -2.7275,
-        "90pct_ci_low_pct": -8.2301,
-        "90pct_ci_high_pct": 2.4416,
-        "bootstrap_probability_active_gt_zero": 0.196,
+        "annual_active_return_estimate_pct": -2.7865,
+        "90pct_ci_low_pct": -8.3071,
+        "90pct_ci_high_pct": 2.3721,
+        "bootstrap_probability_active_gt_zero": 0.19,
         "statistical_edge_90pct": false
       }
     },
     "SPMO Trend + SHY": {
       "vs_VOO": {
         "months": 122,
-        "alpha_annual_pct": 6.1445,
-        "monthly_beta": 0.5412,
-        "alpha_normal_approx_p": 0.0515,
-        "alpha_hac_tstat": 1.947,
-        "annual_tracking_error_pct": 13.8421,
-        "information_ratio": -0.046,
+        "alpha_annual_pct": 6.096,
+        "monthly_beta": 0.5421,
+        "alpha_normal_approx_p": 0.0542,
+        "alpha_hac_tstat": 1.9256,
+        "annual_tracking_error_pct": 13.8278,
+        "information_ratio": -0.0499,
         "monthly_win_rate_pct": 50.0,
-        "mean_monthly_active_return_pct": -0.053,
-        "median_monthly_active_return_pct": 0.0167,
+        "mean_monthly_active_return_pct": -0.0575,
+        "median_monthly_active_return_pct": 0.0166,
         "worst_active_month_pct": -12.5789,
-        "best_active_month_pct": 14.2146
+        "best_active_month_pct": 14.2147
       },
       "vs_QQQ": {
         "months": 122,
-        "alpha_annual_pct": 5.0439,
-        "monthly_beta": 0.4711,
-        "alpha_normal_approx_p": 0.1024,
-        "alpha_hac_tstat": 1.6334,
-        "annual_tracking_error_pct": 15.2359,
-        "information_ratio": -0.3393,
+        "alpha_annual_pct": 4.9513,
+        "monthly_beta": 0.4728,
+        "alpha_normal_approx_p": 0.1106,
+        "alpha_hac_tstat": 1.5955,
+        "annual_tracking_error_pct": 15.1922,
+        "information_ratio": -0.3477,
         "monthly_win_rate_pct": 46.7213,
-        "mean_monthly_active_return_pct": -0.4308,
+        "mean_monthly_active_return_pct": -0.4403,
         "median_monthly_active_return_pct": -0.1309,
         "worst_active_month_pct": -14.7439,
         "best_active_month_pct": 13.1005
       },
       "bootstrap_vs_VOO": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": -0.6364,
-        "90pct_ci_low_pct": -6.126,
-        "90pct_ci_high_pct": 5.0039,
-        "bootstrap_probability_active_gt_zero": 0.4192,
+        "annual_active_return_estimate_pct": -0.6904,
+        "90pct_ci_low_pct": -6.1718,
+        "90pct_ci_high_pct": 4.9598,
+        "bootstrap_probability_active_gt_zero": 0.4144,
         "statistical_edge_90pct": false
       },
       "bootstrap_vs_QQQ": {
         "bootstrap_method": "circular 3-month blocks, 2500 replicates",
-        "annual_active_return_estimate_pct": -5.1702,
-        "90pct_ci_low_pct": -12.4795,
-        "90pct_ci_high_pct": 2.0725,
-        "bootstrap_probability_active_gt_zero": 0.114,
+        "annual_active_return_estimate_pct": -5.283,
+        "90pct_ci_low_pct": -12.608,
+        "90pct_ci_high_pct": 1.9876,
+        "bootstrap_probability_active_gt_zero": 0.108,
         "statistical_edge_90pct": false
       }
     }
   },
   "risk": {
     "VOO DCA": {
-      "daily_var_95_pct": -1.6633,
+      "daily_var_95_pct": -1.6631,
       "daily_expected_shortfall_95_pct": -2.7622,
-      "sortino_zero_rf": 1.1859,
+      "sortino_zero_rf": 1.1892,
       "worst_month_pct": -12.452,
       "best_month_pct": 12.8494,
       "max_drawdown_peak_date": "2020-02-19",
@@ -917,7 +917,7 @@
       "monthly_series": [
         {
           "month": "2016-10",
-          "ret_pct": -1.6374
+          "ret_pct": -1.6373
         },
         {
           "month": "2016-11",
@@ -933,7 +933,7 @@
         },
         {
           "month": "2017-02",
-          "ret_pct": 3.8594
+          "ret_pct": 3.8593
         },
         {
           "month": "2017-03",
@@ -985,7 +985,7 @@
         },
         {
           "month": "2018-03",
-          "ret_pct": -2.4715
+          "ret_pct": -2.4714
         },
         {
           "month": "2018-04",
@@ -1021,7 +1021,7 @@
         },
         {
           "month": "2018-12",
-          "ret_pct": -8.8755
+          "ret_pct": -8.8754
         },
         {
           "month": "2019-01",
@@ -1029,7 +1029,7 @@
         },
         {
           "month": "2019-02",
-          "ret_pct": 3.2458
+          "ret_pct": 3.2459
         },
         {
           "month": "2019-03",
@@ -1037,7 +1037,7 @@
         },
         {
           "month": "2019-04",
-          "ret_pct": 4.02
+          "ret_pct": 4.0199
         },
         {
           "month": "2019-05",
@@ -1061,7 +1061,7 @@
         },
         {
           "month": "2019-10",
-          "ret_pct": 2.1768
+          "ret_pct": 2.1769
         },
         {
           "month": "2019-11",
@@ -1089,7 +1089,7 @@
         },
         {
           "month": "2020-05",
-          "ret_pct": 4.7602
+          "ret_pct": 4.7603
         },
         {
           "month": "2020-06",
@@ -1101,7 +1101,7 @@
         },
         {
           "month": "2020-08",
-          "ret_pct": 6.9638
+          "ret_pct": 6.9637
         },
         {
           "month": "2020-09",
@@ -1125,7 +1125,7 @@
         },
         {
           "month": "2021-02",
-          "ret_pct": 2.7558
+          "ret_pct": 2.7559
         },
         {
           "month": "2021-03",
@@ -1137,7 +1137,7 @@
         },
         {
           "month": "2021-05",
-          "ret_pct": 0.6626
+          "ret_pct": 0.6625
         },
         {
           "month": "2021-06",
@@ -1145,7 +1145,7 @@
         },
         {
           "month": "2021-07",
-          "ret_pct": 2.4449
+          "ret_pct": 2.4448
         },
         {
           "month": "2021-08",
@@ -1157,7 +1157,7 @@
         },
         {
           "month": "2021-10",
-          "ret_pct": 7.0341
+          "ret_pct": 7.0342
         },
         {
           "month": "2021-11",
@@ -1181,7 +1181,7 @@
         },
         {
           "month": "2022-04",
-          "ret_pct": -8.7871
+          "ret_pct": -8.7872
         },
         {
           "month": "2022-05",
@@ -1237,11 +1237,11 @@
         },
         {
           "month": "2023-06",
-          "ret_pct": 6.5086
+          "ret_pct": 6.5087
         },
         {
           "month": "2023-07",
-          "ret_pct": 3.2901
+          "ret_pct": 3.29
         },
         {
           "month": "2023-08",
@@ -1273,7 +1273,7 @@
         },
         {
           "month": "2024-03",
-          "ret_pct": 3.2786
+          "ret_pct": 3.2787
         },
         {
           "month": "2024-04",
@@ -1305,7 +1305,7 @@
         },
         {
           "month": "2024-11",
-          "ret_pct": 5.8864
+          "ret_pct": 5.8865
         },
         {
           "month": "2024-12",
@@ -1401,14 +1401,14 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -3.6026
+          "ret_pct": -3.1636
         }
       ]
     },
     "SPMO DCA": {
-      "daily_var_95_pct": -2.1375,
+      "daily_var_95_pct": -2.1368,
       "daily_expected_shortfall_95_pct": -3.2607,
-      "sortino_zero_rf": 1.2134,
+      "sortino_zero_rf": 1.2257,
       "worst_month_pct": -10.9591,
       "best_month_pct": 19.3347,
       "max_drawdown_peak_date": "2020-02-19",
@@ -1426,7 +1426,7 @@
         },
         {
           "month": "2016-12",
-          "ret_pct": 3.3238
+          "ret_pct": 3.3237
         },
         {
           "month": "2017-01",
@@ -1438,7 +1438,7 @@
         },
         {
           "month": "2017-03",
-          "ret_pct": -1.8825
+          "ret_pct": -1.8824
         },
         {
           "month": "2017-04",
@@ -1454,7 +1454,7 @@
         },
         {
           "month": "2017-07",
-          "ret_pct": 2.3231
+          "ret_pct": 2.3232
         },
         {
           "month": "2017-08",
@@ -1462,7 +1462,7 @@
         },
         {
           "month": "2017-09",
-          "ret_pct": 1.2089
+          "ret_pct": 1.2088
         },
         {
           "month": "2017-10",
@@ -1470,11 +1470,11 @@
         },
         {
           "month": "2017-11",
-          "ret_pct": 2.6094
+          "ret_pct": 2.6095
         },
         {
           "month": "2017-12",
-          "ret_pct": 1.0193
+          "ret_pct": 1.0192
         },
         {
           "month": "2018-01",
@@ -1502,15 +1502,15 @@
         },
         {
           "month": "2018-07",
-          "ret_pct": 3.5397
+          "ret_pct": 3.5396
         },
         {
           "month": "2018-08",
-          "ret_pct": 4.4471
+          "ret_pct": 4.4472
         },
         {
           "month": "2018-09",
-          "ret_pct": 1.3715
+          "ret_pct": 1.3714
         },
         {
           "month": "2018-10",
@@ -1530,7 +1530,7 @@
         },
         {
           "month": "2019-02",
-          "ret_pct": 3.9323
+          "ret_pct": 3.9322
         },
         {
           "month": "2019-03",
@@ -1538,7 +1538,7 @@
         },
         {
           "month": "2019-04",
-          "ret_pct": 1.0227
+          "ret_pct": 1.0228
         },
         {
           "month": "2019-05",
@@ -1566,7 +1566,7 @@
         },
         {
           "month": "2019-11",
-          "ret_pct": 1.9635
+          "ret_pct": 1.9636
         },
         {
           "month": "2019-12",
@@ -1694,7 +1694,7 @@
         },
         {
           "month": "2022-07",
-          "ret_pct": 7.9037
+          "ret_pct": 7.9036
         },
         {
           "month": "2022-08",
@@ -1706,7 +1706,7 @@
         },
         {
           "month": "2022-10",
-          "ret_pct": 13.5603
+          "ret_pct": 13.5602
         },
         {
           "month": "2022-11",
@@ -1718,7 +1718,7 @@
         },
         {
           "month": "2023-01",
-          "ret_pct": -0.4592
+          "ret_pct": -0.4593
         },
         {
           "month": "2023-02",
@@ -1790,7 +1790,7 @@
         },
         {
           "month": "2024-07",
-          "ret_pct": -1.6705
+          "ret_pct": -1.6706
         },
         {
           "month": "2024-08",
@@ -1902,14 +1902,14 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -9.0049
+          "ret_pct": -7.251
         }
       ]
     },
     "QQQ DCA": {
-      "daily_var_95_pct": -2.2941,
+      "daily_var_95_pct": -2.2932,
       "daily_expected_shortfall_95_pct": -3.4243,
-      "sortino_zero_rf": 1.2465,
+      "sortino_zero_rf": 1.253,
       "worst_month_pct": -13.5965,
       "best_month_pct": 15.6875,
       "max_drawdown_peak_date": "2021-11-19",
@@ -1931,7 +1931,7 @@
         },
         {
           "month": "2017-01",
-          "ret_pct": 5.1053
+          "ret_pct": 5.1054
         },
         {
           "month": "2017-02",
@@ -1955,7 +1955,7 @@
         },
         {
           "month": "2017-07",
-          "ret_pct": 4.0439
+          "ret_pct": 4.0438
         },
         {
           "month": "2017-08",
@@ -1971,7 +1971,7 @@
         },
         {
           "month": "2017-11",
-          "ret_pct": 1.9592
+          "ret_pct": 1.9593
         },
         {
           "month": "2017-12",
@@ -1979,7 +1979,7 @@
         },
         {
           "month": "2018-01",
-          "ret_pct": 8.7419
+          "ret_pct": 8.742
         },
         {
           "month": "2018-02",
@@ -2007,7 +2007,7 @@
         },
         {
           "month": "2018-08",
-          "ret_pct": 5.7746
+          "ret_pct": 5.7745
         },
         {
           "month": "2018-09",
@@ -2027,7 +2027,7 @@
         },
         {
           "month": "2019-01",
-          "ret_pct": 9.0518
+          "ret_pct": 9.0519
         },
         {
           "month": "2019-02",
@@ -2035,7 +2035,7 @@
         },
         {
           "month": "2019-03",
-          "ret_pct": 3.9112
+          "ret_pct": 3.9113
         },
         {
           "month": "2019-04",
@@ -2083,7 +2083,7 @@
         },
         {
           "month": "2020-03",
-          "ret_pct": -7.3023
+          "ret_pct": -7.3022
         },
         {
           "month": "2020-04",
@@ -2103,7 +2103,7 @@
         },
         {
           "month": "2020-08",
-          "ret_pct": 10.9362
+          "ret_pct": 10.9363
         },
         {
           "month": "2020-09",
@@ -2119,7 +2119,7 @@
         },
         {
           "month": "2020-12",
-          "ret_pct": 4.8958
+          "ret_pct": 4.8959
         },
         {
           "month": "2021-01",
@@ -2135,7 +2135,7 @@
         },
         {
           "month": "2021-04",
-          "ret_pct": 5.9008
+          "ret_pct": 5.9007
         },
         {
           "month": "2021-05",
@@ -2147,7 +2147,7 @@
         },
         {
           "month": "2021-07",
-          "ret_pct": 2.8609
+          "ret_pct": 2.861
         },
         {
           "month": "2021-08",
@@ -2167,7 +2167,7 @@
         },
         {
           "month": "2021-12",
-          "ret_pct": 1.1462
+          "ret_pct": 1.1461
         },
         {
           "month": "2022-01",
@@ -2247,11 +2247,11 @@
         },
         {
           "month": "2023-08",
-          "ret_pct": -1.4818
+          "ret_pct": -1.4819
         },
         {
           "month": "2023-09",
-          "ret_pct": -5.0831
+          "ret_pct": -5.083
         },
         {
           "month": "2023-10",
@@ -2403,14 +2403,14 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -5.7222
+          "ret_pct": -4.6853
         }
       ]
     },
     "MTUM DCA": {
-      "daily_var_95_pct": -2.2024,
+      "daily_var_95_pct": -2.2017,
       "daily_expected_shortfall_95_pct": -3.4659,
-      "sortino_zero_rf": 0.9581,
+      "sortino_zero_rf": 0.9743,
       "worst_month_pct": -12.6845,
       "best_month_pct": 18.3249,
       "max_drawdown_peak_date": "2020-02-19",
@@ -2444,11 +2444,11 @@
         },
         {
           "month": "2017-04",
-          "ret_pct": 2.5681
+          "ret_pct": 2.5682
         },
         {
           "month": "2017-05",
-          "ret_pct": 4.7539
+          "ret_pct": 4.7538
         },
         {
           "month": "2017-06",
@@ -2460,7 +2460,7 @@
         },
         {
           "month": "2017-08",
-          "ret_pct": 1.4543
+          "ret_pct": 1.4542
         },
         {
           "month": "2017-09",
@@ -2472,7 +2472,7 @@
         },
         {
           "month": "2017-11",
-          "ret_pct": 2.777
+          "ret_pct": 2.7771
         },
         {
           "month": "2017-12",
@@ -2480,7 +2480,7 @@
         },
         {
           "month": "2018-01",
-          "ret_pct": 8.2034
+          "ret_pct": 8.2033
         },
         {
           "month": "2018-02",
@@ -2508,7 +2508,7 @@
         },
         {
           "month": "2018-08",
-          "ret_pct": 5.8608
+          "ret_pct": 5.8609
         },
         {
           "month": "2018-09",
@@ -2516,7 +2516,7 @@
         },
         {
           "month": "2018-10",
-          "ret_pct": -9.8681
+          "ret_pct": -9.868
         },
         {
           "month": "2018-11",
@@ -2524,7 +2524,7 @@
         },
         {
           "month": "2018-12",
-          "ret_pct": -7.5555
+          "ret_pct": -7.5556
         },
         {
           "month": "2019-01",
@@ -2540,11 +2540,11 @@
         },
         {
           "month": "2019-04",
-          "ret_pct": 2.2441
+          "ret_pct": 2.2442
         },
         {
           "month": "2019-05",
-          "ret_pct": -2.2
+          "ret_pct": -2.2001
         },
         {
           "month": "2019-06",
@@ -2552,7 +2552,7 @@
         },
         {
           "month": "2019-07",
-          "ret_pct": 1.7797
+          "ret_pct": 1.7798
         },
         {
           "month": "2019-08",
@@ -2576,7 +2576,7 @@
         },
         {
           "month": "2020-01",
-          "ret_pct": 3.7356
+          "ret_pct": 3.7357
         },
         {
           "month": "2020-02",
@@ -2600,7 +2600,7 @@
         },
         {
           "month": "2020-07",
-          "ret_pct": 7.0122
+          "ret_pct": 7.0123
         },
         {
           "month": "2020-08",
@@ -2624,11 +2624,11 @@
         },
         {
           "month": "2021-01",
-          "ret_pct": 1.5892
+          "ret_pct": 1.5891
         },
         {
           "month": "2021-02",
-          "ret_pct": -0.5954
+          "ret_pct": -0.5955
         },
         {
           "month": "2021-03",
@@ -2652,7 +2652,7 @@
         },
         {
           "month": "2021-08",
-          "ret_pct": 4.1151
+          "ret_pct": 4.115
         },
         {
           "month": "2021-09",
@@ -2660,7 +2660,7 @@
         },
         {
           "month": "2021-10",
-          "ret_pct": 8.5855
+          "ret_pct": 8.5856
         },
         {
           "month": "2021-11",
@@ -2692,7 +2692,7 @@
         },
         {
           "month": "2022-06",
-          "ret_pct": -6.3949
+          "ret_pct": -6.395
         },
         {
           "month": "2022-07",
@@ -2700,7 +2700,7 @@
         },
         {
           "month": "2022-08",
-          "ret_pct": -1.9892
+          "ret_pct": -1.9891
         },
         {
           "month": "2022-09",
@@ -2732,7 +2732,7 @@
         },
         {
           "month": "2023-04",
-          "ret_pct": 2.385
+          "ret_pct": 2.3851
         },
         {
           "month": "2023-05",
@@ -2748,7 +2748,7 @@
         },
         {
           "month": "2023-08",
-          "ret_pct": 0.308
+          "ret_pct": 0.3081
         },
         {
           "month": "2023-09",
@@ -2804,7 +2804,7 @@
         },
         {
           "month": "2024-10",
-          "ret_pct": -0.1723
+          "ret_pct": -0.1724
         },
         {
           "month": "2024-11",
@@ -2836,7 +2836,7 @@
         },
         {
           "month": "2025-06",
-          "ret_pct": 4.0051
+          "ret_pct": 4.005
         },
         {
           "month": "2025-07",
@@ -2904,15 +2904,15 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -10.7655
+          "ret_pct": -8.4001
         }
       ]
     },
     "SPMO/VOO 50-50": {
-      "daily_var_95_pct": -1.8405,
+      "daily_var_95_pct": -1.84,
       "daily_expected_shortfall_95_pct": -2.9119,
-      "sortino_zero_rf": 1.2367,
-      "worst_month_pct": -10.5052,
+      "sortino_zero_rf": 1.245,
+      "worst_month_pct": -10.5051,
       "best_month_pct": 14.9312,
       "max_drawdown_peak_date": "2020-02-19",
       "max_drawdown_trough_date": "2020-03-23",
@@ -2937,7 +2937,7 @@
         },
         {
           "month": "2017-02",
-          "ret_pct": 3.9196
+          "ret_pct": 3.9195
         },
         {
           "month": "2017-03",
@@ -2953,7 +2953,7 @@
         },
         {
           "month": "2017-06",
-          "ret_pct": 1.0753
+          "ret_pct": 1.0752
         },
         {
           "month": "2017-07",
@@ -2977,7 +2977,7 @@
         },
         {
           "month": "2017-12",
-          "ret_pct": 1.1505
+          "ret_pct": 1.1504
         },
         {
           "month": "2018-01",
@@ -2985,7 +2985,7 @@
         },
         {
           "month": "2018-02",
-          "ret_pct": -2.1187
+          "ret_pct": -2.1188
         },
         {
           "month": "2018-03",
@@ -3013,7 +3013,7 @@
         },
         {
           "month": "2018-09",
-          "ret_pct": 0.9744
+          "ret_pct": 0.9743
         },
         {
           "month": "2018-10",
@@ -3025,7 +3025,7 @@
         },
         {
           "month": "2018-12",
-          "ret_pct": -8.8254
+          "ret_pct": -8.8253
         },
         {
           "month": "2019-01",
@@ -3069,7 +3069,7 @@
         },
         {
           "month": "2019-11",
-          "ret_pct": 2.7908
+          "ret_pct": 2.7909
         },
         {
           "month": "2019-12",
@@ -3085,7 +3085,7 @@
         },
         {
           "month": "2020-03",
-          "ret_pct": -10.5052
+          "ret_pct": -10.5051
         },
         {
           "month": "2020-04",
@@ -3093,7 +3093,7 @@
         },
         {
           "month": "2020-05",
-          "ret_pct": 5.783
+          "ret_pct": 5.7831
         },
         {
           "month": "2020-06",
@@ -3117,7 +3117,7 @@
         },
         {
           "month": "2020-11",
-          "ret_pct": 9.306
+          "ret_pct": 9.3061
         },
         {
           "month": "2020-12",
@@ -3141,7 +3141,7 @@
         },
         {
           "month": "2021-05",
-          "ret_pct": -0.0645
+          "ret_pct": -0.0646
         },
         {
           "month": "2021-06",
@@ -3169,7 +3169,7 @@
         },
         {
           "month": "2021-12",
-          "ret_pct": 3.6016
+          "ret_pct": 3.6017
         },
         {
           "month": "2022-01",
@@ -3213,7 +3213,7 @@
         },
         {
           "month": "2022-11",
-          "ret_pct": 4.321
+          "ret_pct": 4.3209
         },
         {
           "month": "2022-12",
@@ -3297,7 +3297,7 @@
         },
         {
           "month": "2024-08",
-          "ret_pct": 3.0762
+          "ret_pct": 3.0763
         },
         {
           "month": "2024-09",
@@ -3373,7 +3373,7 @@
         },
         {
           "month": "2026-03",
-          "ret_pct": -5.4491
+          "ret_pct": -5.449
         },
         {
           "month": "2026-04",
@@ -3405,14 +3405,14 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -6.3058
+          "ret_pct": -5.2087
         }
       ]
     },
     "SPMO-VOO 6M Rotation": {
       "daily_var_95_pct": -1.9623,
       "daily_expected_shortfall_95_pct": -3.1415,
-      "sortino_zero_rf": 1.1808,
+      "sortino_zero_rf": 1.1837,
       "worst_month_pct": -12.4522,
       "best_month_pct": 13.5585,
       "max_drawdown_peak_date": "2020-02-19",
@@ -3422,7 +3422,7 @@
       "monthly_series": [
         {
           "month": "2016-10",
-          "ret_pct": -1.6374
+          "ret_pct": -1.6373
         },
         {
           "month": "2016-11",
@@ -3430,7 +3430,7 @@
         },
         {
           "month": "2016-12",
-          "ret_pct": 1.732
+          "ret_pct": 1.7321
         },
         {
           "month": "2017-01",
@@ -3446,7 +3446,7 @@
         },
         {
           "month": "2017-04",
-          "ret_pct": 1.0335
+          "ret_pct": 1.0336
         },
         {
           "month": "2017-05",
@@ -3454,15 +3454,15 @@
         },
         {
           "month": "2017-06",
-          "ret_pct": 0.6193
+          "ret_pct": 0.6192
         },
         {
           "month": "2017-07",
-          "ret_pct": 2.5836
+          "ret_pct": 2.5837
         },
         {
           "month": "2017-08",
-          "ret_pct": 1.0612
+          "ret_pct": 1.0611
         },
         {
           "month": "2017-09",
@@ -3474,11 +3474,11 @@
         },
         {
           "month": "2017-11",
-          "ret_pct": 2.6093
+          "ret_pct": 2.6094
         },
         {
           "month": "2017-12",
-          "ret_pct": 1.0193
+          "ret_pct": 1.0192
         },
         {
           "month": "2018-01",
@@ -3498,7 +3498,7 @@
         },
         {
           "month": "2018-05",
-          "ret_pct": 3.9443
+          "ret_pct": 3.9444
         },
         {
           "month": "2018-06",
@@ -3506,11 +3506,11 @@
         },
         {
           "month": "2018-07",
-          "ret_pct": 3.5397
+          "ret_pct": 3.5396
         },
         {
           "month": "2018-08",
-          "ret_pct": 4.447
+          "ret_pct": 4.4471
         },
         {
           "month": "2018-09",
@@ -3550,7 +3550,7 @@
         },
         {
           "month": "2019-06",
-          "ret_pct": 4.6566
+          "ret_pct": 4.6565
         },
         {
           "month": "2019-07",
@@ -3558,7 +3558,7 @@
         },
         {
           "month": "2019-08",
-          "ret_pct": -1.6276
+          "ret_pct": -1.6275
         },
         {
           "month": "2019-09",
@@ -3574,15 +3574,15 @@
         },
         {
           "month": "2019-12",
-          "ret_pct": 2.9706
+          "ret_pct": 2.9705
         },
         {
           "month": "2020-01",
-          "ret_pct": -0.0448
+          "ret_pct": -0.0447
         },
         {
           "month": "2020-02",
-          "ret_pct": -8.1063
+          "ret_pct": -8.1064
         },
         {
           "month": "2020-03",
@@ -3642,11 +3642,11 @@
         },
         {
           "month": "2021-05",
-          "ret_pct": 0.6625
+          "ret_pct": 0.6624
         },
         {
           "month": "2021-06",
-          "ret_pct": 2.2538
+          "ret_pct": 2.2539
         },
         {
           "month": "2021-07",
@@ -3718,7 +3718,7 @@
         },
         {
           "month": "2022-12",
-          "ret_pct": -3.1666
+          "ret_pct": -3.1665
         },
         {
           "month": "2023-01",
@@ -3726,7 +3726,7 @@
         },
         {
           "month": "2023-02",
-          "ret_pct": -4.565
+          "ret_pct": -4.5649
         },
         {
           "month": "2023-03",
@@ -3742,11 +3742,11 @@
         },
         {
           "month": "2023-06",
-          "ret_pct": 6.5085
+          "ret_pct": 6.5086
         },
         {
           "month": "2023-07",
-          "ret_pct": 3.2901
+          "ret_pct": 3.29
         },
         {
           "month": "2023-08",
@@ -3794,7 +3794,7 @@
         },
         {
           "month": "2024-07",
-          "ret_pct": -1.6706
+          "ret_pct": -1.6707
         },
         {
           "month": "2024-08",
@@ -3830,7 +3830,7 @@
         },
         {
           "month": "2025-04",
-          "ret_pct": 2.2059
+          "ret_pct": 2.206
         },
         {
           "month": "2025-05",
@@ -3838,7 +3838,7 @@
         },
         {
           "month": "2025-06",
-          "ret_pct": 6.9701
+          "ret_pct": 6.97
         },
         {
           "month": "2025-07",
@@ -3906,14 +3906,14 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": -4.0084
+          "ret_pct": -3.5713
         }
       ]
     },
     "SPMO Trend + SHY": {
-      "daily_var_95_pct": -1.6346,
+      "daily_var_95_pct": -1.6342,
       "daily_expected_shortfall_95_pct": -2.5499,
-      "sortino_zero_rf": 1.2762,
+      "sortino_zero_rf": 1.275,
       "worst_month_pct": -10.9574,
       "best_month_pct": 12.9104,
       "max_drawdown_peak_date": "2022-01-04",
@@ -3931,7 +3931,7 @@
         },
         {
           "month": "2016-12",
-          "ret_pct": 3.3238
+          "ret_pct": 3.3237
         },
         {
           "month": "2017-01",
@@ -3943,7 +3943,7 @@
         },
         {
           "month": "2017-03",
-          "ret_pct": -1.8825
+          "ret_pct": -1.8824
         },
         {
           "month": "2017-04",
@@ -3959,7 +3959,7 @@
         },
         {
           "month": "2017-07",
-          "ret_pct": 2.3231
+          "ret_pct": 2.3232
         },
         {
           "month": "2017-08",
@@ -3967,7 +3967,7 @@
         },
         {
           "month": "2017-09",
-          "ret_pct": 1.2089
+          "ret_pct": 1.2088
         },
         {
           "month": "2017-10",
@@ -3975,11 +3975,11 @@
         },
         {
           "month": "2017-11",
-          "ret_pct": 2.6094
+          "ret_pct": 2.6095
         },
         {
           "month": "2017-12",
-          "ret_pct": 1.0193
+          "ret_pct": 1.0192
         },
         {
           "month": "2018-01",
@@ -4007,15 +4007,15 @@
         },
         {
           "month": "2018-07",
-          "ret_pct": 3.5397
+          "ret_pct": 3.5396
         },
         {
           "month": "2018-08",
-          "ret_pct": 4.4471
+          "ret_pct": 4.4472
         },
         {
           "month": "2018-09",
-          "ret_pct": 1.3715
+          "ret_pct": 1.3714
         },
         {
           "month": "2018-10",
@@ -4051,7 +4051,7 @@
         },
         {
           "month": "2019-06",
-          "ret_pct": 4.8258
+          "ret_pct": 4.8257
         },
         {
           "month": "2019-07",
@@ -4071,7 +4071,7 @@
         },
         {
           "month": "2019-11",
-          "ret_pct": 1.9633
+          "ret_pct": 1.9634
         },
         {
           "month": "2019-12",
@@ -4099,7 +4099,7 @@
         },
         {
           "month": "2020-06",
-          "ret_pct": 2.3852
+          "ret_pct": 2.3851
         },
         {
           "month": "2020-07",
@@ -4143,7 +4143,7 @@
         },
         {
           "month": "2021-05",
-          "ret_pct": -0.7907
+          "ret_pct": -0.7906
         },
         {
           "month": "2021-06",
@@ -4187,15 +4187,15 @@
         },
         {
           "month": "2022-04",
-          "ret_pct": -0.4961
+          "ret_pct": -0.496
         },
         {
           "month": "2022-05",
-          "ret_pct": 0.5954
+          "ret_pct": 0.5953
         },
         {
           "month": "2022-06",
-          "ret_pct": -0.5947
+          "ret_pct": -0.5946
         },
         {
           "month": "2022-07",
@@ -4207,7 +4207,7 @@
         },
         {
           "month": "2022-09",
-          "ret_pct": -1.1927
+          "ret_pct": -1.1926
         },
         {
           "month": "2022-10",
@@ -4219,7 +4219,7 @@
         },
         {
           "month": "2022-12",
-          "ret_pct": -3.1666
+          "ret_pct": -3.1665
         },
         {
           "month": "2023-01",
@@ -4227,7 +4227,7 @@
         },
         {
           "month": "2023-02",
-          "ret_pct": -4.565
+          "ret_pct": -4.5649
         },
         {
           "month": "2023-03",
@@ -4243,11 +4243,11 @@
         },
         {
           "month": "2023-06",
-          "ret_pct": -0.4213
+          "ret_pct": -0.4214
         },
         {
           "month": "2023-07",
-          "ret_pct": 1.3442
+          "ret_pct": 1.3443
         },
         {
           "month": "2023-08",
@@ -4295,19 +4295,19 @@
         },
         {
           "month": "2024-07",
-          "ret_pct": -1.6707
+          "ret_pct": -1.6708
         },
         {
           "month": "2024-08",
-          "ret_pct": 3.7737
+          "ret_pct": 3.7738
         },
         {
           "month": "2024-09",
-          "ret_pct": 1.6372
+          "ret_pct": 1.6371
         },
         {
           "month": "2024-10",
-          "ret_pct": 0.1984
+          "ret_pct": 0.1985
         },
         {
           "month": "2024-11",
@@ -4407,7 +4407,7 @@
         },
         {
           "month": "2026-11",
-          "ret_pct": 0.2576
+          "ret_pct": 0.147
         }
       ]
     }
@@ -4415,78 +4415,78 @@
   "fee_sensitivity": {
     "0": {
       "VOO DCA": {
-        "annual_twr_pct": 14.55,
-        "account_value_usd": 33952.56,
+        "annual_twr_pct": 14.59,
+        "account_value_usd": 34107.17,
         "orders": 122,
         "trading_fees_usd": 0.0
       },
       "SPMO DCA": {
-        "annual_twr_pct": 17.41,
-        "account_value_usd": 41424.23,
+        "annual_twr_pct": 17.62,
+        "account_value_usd": 42222.65,
         "orders": 122,
         "trading_fees_usd": 0.0
       },
       "QQQ DCA": {
-        "annual_twr_pct": 19.04,
-        "account_value_usd": 43175.89,
+        "annual_twr_pct": 19.15,
+        "account_value_usd": 43650.77,
         "orders": 122,
         "trading_fees_usd": 0.0
       },
       "SPMO-VOO 6M Rotation": {
-        "annual_twr_pct": 16.54,
-        "account_value_usd": 39638.89,
+        "annual_twr_pct": 16.58,
+        "account_value_usd": 39819.4,
         "orders": 140,
         "trading_fees_usd": 0.0
       }
     },
     "10": {
       "VOO DCA": {
-        "annual_twr_pct": 14.52,
-        "account_value_usd": 33918.64,
+        "annual_twr_pct": 14.56,
+        "account_value_usd": 34073.1,
         "orders": 122,
         "trading_fees_usd": 14.09
       },
       "SPMO DCA": {
-        "annual_twr_pct": 17.39,
-        "account_value_usd": 41382.85,
+        "annual_twr_pct": 17.59,
+        "account_value_usd": 42180.47,
         "orders": 122,
         "trading_fees_usd": 14.09
       },
       "QQQ DCA": {
-        "annual_twr_pct": 19.01,
-        "account_value_usd": 43132.75,
+        "annual_twr_pct": 19.12,
+        "account_value_usd": 43607.16,
         "orders": 122,
         "trading_fees_usd": 14.09
       },
       "SPMO-VOO 6M Rotation": {
-        "annual_twr_pct": 16.11,
-        "account_value_usd": 38680.29,
+        "annual_twr_pct": 16.14,
+        "account_value_usd": 38856.43,
         "orders": 140,
         "trading_fees_usd": 495.08
       }
     },
     "30": {
       "VOO DCA": {
-        "annual_twr_pct": 14.47,
-        "account_value_usd": 33851.01,
+        "annual_twr_pct": 14.51,
+        "account_value_usd": 34005.16,
         "orders": 122,
         "trading_fees_usd": 42.17
       },
       "SPMO DCA": {
-        "annual_twr_pct": 17.33,
-        "account_value_usd": 41300.33,
+        "annual_twr_pct": 17.54,
+        "account_value_usd": 42096.36,
         "orders": 122,
         "trading_fees_usd": 42.17
       },
       "QQQ DCA": {
-        "annual_twr_pct": 18.96,
-        "account_value_usd": 43046.75,
+        "annual_twr_pct": 19.07,
+        "account_value_usd": 43520.21,
         "orders": 122,
         "trading_fees_usd": 42.17
       },
       "SPMO-VOO 6M Rotation": {
-        "annual_twr_pct": 15.24,
-        "account_value_usd": 36845.96,
+        "annual_twr_pct": 15.28,
+        "account_value_usd": 37013.75,
         "orders": 140,
         "trading_fees_usd": 1434.88
       }
