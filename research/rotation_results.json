@@ -1,5 +1,5 @@
 {
-  "last_complete_session": "2026-11-30",
+  "last_complete_session": "2026-12-02",
   "description": "3/6/12-month momentum, 200-day trend filter, monthly next-open rebalancing, one/two/diversified ETFs",
   "warning": "2022 onward has already been seen in VOO research; retrospective only, NOT independently unseen evidence.",
   "research_only": true,
@@ -7,7 +7,7 @@
   "2013_2021": {
     "VOO DCA": {
       "annual_twr_pct": 16.22,
-      "end_usd": 31190.18,
+      "end_usd": 31190.2,
       "worst_decline_pct": -34.0,
       "orders": 108,
       "fees_usd": 12.69,
@@ -18,7 +18,7 @@
     },
     "Top 1": {
       "annual_twr_pct": 13.49,
-      "end_usd": 27050.25,
+      "end_usd": 27050.28,
       "worst_decline_pct": -21.41,
       "orders": 140,
       "fees_usd": 650.29,
@@ -29,7 +29,7 @@
     },
     "Top 2": {
       "annual_twr_pct": 13.13,
-      "end_usd": 25939.75,
+      "end_usd": 25939.73,
       "worst_decline_pct": -22.88,
       "orders": 258,
       "fees_usd": 510.82,
@@ -54,49 +54,47 @@
   },
   "2022_onward": {
     "VOO DCA": {
-      "annual_twr_pct": 10.58,
-      "end_usd": 11817.96,
+      "annual_twr_pct": 10.77,
+      "end_usd": 12029.48,
       "worst_decline_pct": -24.56,
-      "orders": 59,
-      "fees_usd": 7.79,
-      "contributed_usd": 7800.0,
+      "orders": 60,
+      "fees_usd": 7.89,
+      "contributed_usd": 7900.0,
       "research_weights": {
         "VOO": 1.0
       }
     },
     "Top 1": {
-      "annual_twr_pct": 8.32,
-      "end_usd": 10602.76,
+      "annual_twr_pct": 8.34,
+      "end_usd": 10717.49,
       "worst_decline_pct": -34.08,
-      "orders": 78,
-      "fees_usd": 265.96,
-      "contributed_usd": 7800.0,
+      "orders": 80,
+      "fees_usd": 287.35,
+      "contributed_usd": 7900.0,
       "research_weights": {
-        "VOO": 1.0
+        "SHY": 1.0
       }
     },
     "Top 2": {
-      "annual_twr_pct": 7.32,
-      "end_usd": 10836.6,
+      "annual_twr_pct": 7.34,
+      "end_usd": 10951.35,
       "worst_decline_pct": -20.96,
-      "orders": 141,
-      "fees_usd": 159.74,
-      "contributed_usd": 7800.0,
+      "orders": 144,
+      "fees_usd": 181.6,
+      "contributed_usd": 7900.0,
       "research_weights": {
-        "VOO": 0.5,
-        "QQQ": 0.5
+        "SHY": 1.0
       }
     },
     "Diversified": {
-      "annual_twr_pct": 6.65,
-      "end_usd": 10224.76,
+      "annual_twr_pct": 6.6,
+      "end_usd": 10304.4,
       "worst_decline_pct": -20.84,
-      "orders": 141,
-      "fees_usd": 173.32,
-      "contributed_usd": 7800.0,
+      "orders": 143,
+      "fees_usd": 183.48,
+      "contributed_usd": 7900.0,
       "research_weights": {
-        "VOO": 0.5,
-        "SHY": 0.5
+        "SHY": 1.0
       }
     }
   }
