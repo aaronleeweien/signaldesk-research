@@ -1,10 +1,10 @@
 {
   "version": "focused_dossier_v1",
-  "market_date": "2026-12-04",
-  "generated_utc": "2026-12-05T09:48:20.992373+00:00",
-  "screened_total": 757,
-  "selected_equities": 2,
-  "asset_count": 3,
+  "market_date": "2026-12-07",
+  "generated_utc": "2026-12-08T12:23:17.329565+00:00",
+  "screened_total": 758,
+  "selected_equities": 1,
+  "asset_count": 2,
   "assets": [
     {
       "kind": "equity",
@@ -14,37 +14,37 @@
         "ticker": "KNSA",
         "name": "Kiniksa Pharmaceuticals International, plc",
         "fiscal_year_end": "2025-12-31",
-        "market_cap_usd": 8556851200.0,
-        "forward_pe": 54.18159,
+        "market_cap_usd": 8640530432.0,
+        "forward_pe": 54.711445,
         "revenue_usd": 677564000.0,
         "revenue_growth_yoy_pct": 60.09,
         "net_income_usd": 59005000.0,
         "operating_cash_usd": 137985000.0,
         "capital_spending_usd": 1568000.0,
         "fcf_usd": 136417000.0,
-        "fcf_yield_pct": 1.59,
+        "fcf_yield_pct": 1.58,
         "fcf_positive_years": 3,
         "fcf_years_available": 3,
         "cash_usd": 81660000.0,
         "debt_usd": null,
-        "price_implied_fcf_growth_pct": 49.08,
+        "price_implied_fcf_growth_pct": 49.39,
         "reverse_model_required_return_pct": 11.0,
         "reverse_model_terminal_growth_pct": 2.0,
         "scenario_sensitivity": {
           "no_growth": {
             "annual_fcf_growth_assumed_pct": 0.0,
             "illustrative_equity_value_usd": 1421694148.08,
-            "value_as_pct_of_current_market_cap": 16.61
+            "value_as_pct_of_current_market_cap": 16.45
           },
           "moderate_growth": {
             "annual_fcf_growth_assumed_pct": 5.0,
             "illustrative_equity_value_usd": 1750134468.84,
-            "value_as_pct_of_current_market_cap": 20.45
+            "value_as_pct_of_current_market_cap": 20.25
           },
           "fast_growth": {
             "annual_fcf_growth_assumed_pct": 10.0,
             "illustrative_equity_value_usd": 2141530801.28,
-            "value_as_pct_of_current_market_cap": 25.03
+            "value_as_pct_of_current_market_cap": 24.78
           }
         },
         "annual_history": [
@@ -66,13 +66,13 @@
         ]
       },
       "price_context": {
-        "last_price_date": "2026-12-04",
-        "last_close_usd": 108.9,
-        "return_last_year_pct": 168.3,
-        "voo_same_year_pct": 7.68,
-        "relative_to_voo_year_pp": 160.62,
-        "momentum_3m_pct": 39.78,
-        "momentum_6m_pct": 124.92,
+        "last_price_date": "2026-12-07",
+        "last_close_usd": 109.97,
+        "return_last_year_pct": 168.28,
+        "voo_same_year_pct": 6.55,
+        "relative_to_voo_year_pp": 161.73,
+        "momentum_3m_pct": 42.65,
+        "momentum_6m_pct": 124.25,
         "above_200d_average": true
       },
       "sources": [
@@ -144,39 +144,39 @@
         },
         {
           "id": "S12",
+          "kind": "News-index headline · Nasdaq · 2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQm03Umt6NlZHZWdyTGpzd3JmTE1rMmVSbUNpSGFkZ3ZqUy1nbFNTTVZYUjFXcFlTdkZJLWpHcVdEWmszdHJnbmxqU1VtS1BDNUUxelZmQjBfZ1V0eUhUd1MyMHJyR3owWmFMM0ZBQno5THhZNUU1bDhPWTd2eWZIcFVzVnctTmtROTlXekZGcUltZktpVzBTRGFlVGNPV19LSFVodEdVbXJyenBmeHlxY0VB?oc=5",
+          "summary": "Headline only, not checked article text: Here's Why Kiniksa Pharmaceuticals International, plc (KNSA) is a Strong Momentum Stock"
+        },
+        {
+          "id": "S13",
+          "kind": "News-index headline · MarketBeat · 2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPem9yMnpWZEY5bFJmV0FXdU83eVJmdFdJM3pQeDZpNHphaG15VGFQZ1YzMWRqM1lmZE11SHU3ZnBOaGpmSzBtMVpZb1hyV0FHNlQtSUllZHRTdEVvbkc5cER3ZTVjLVo2VTA5dzdmMDFyamsxSV8xeTR3aDAxMEZUZFc4c3hSQ3Z4Z09pckdfRENESHRtUzU0dlI1N09zNW91WXNsc2NjZkVzX05kNFJUZHQ4a1IxU0Fpd2J5ME1CWngxLTVXWW9uSDlWb1FaaktYM0pWd19KSUd6VUQ0cU1vU3hKVDZBZw?oc=5",
+          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals International (NASDAQ:KNSA) Stock Dropped to Buy by Wall Street Zen"
+        },
+        {
+          "id": "S14",
           "kind": "News-index headline · Stock Titan · 2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUxzazhUMFJpRmRnalMySTY1V3UzYk5LaFNxNldPOXhvOWpTZUhhTDZ2bW5fNjhHYjJwQjhlc3dQOW1vekJZWnpsUjc1Y3kxV3Q2ZzFFWjdOWGZnTlQyV0Q5WVJZVDZmRXdFRWMyYW9TUmhXazQ2M0twNGxvVjA5SlA2cW0zUzBDUi1ERHpjRXczdGZMcTJxU0poWDRaV3FnUDY4VUxKYjI0cm1UcndSNER2amd6bVIxVHc?oc=5",
           "summary": "Headline only, not checked article text: Shares worth $1.24M from a cashless option exercise are in a proposed sale by a Kiniksa (KNSA) officer."
         },
         {
-          "id": "S13",
+          "id": "S15",
+          "kind": "News-index headline · Zacks Investment Research · 2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZlJHenpPYkZOcVVtQWFLakN3eENoU01LNTBkUDFJQ2FtYlM0ZGx6bXh5ZDNVb3JSb3pMYUVpajBmWmRQWUtfRHNUM3A0d1JvUnZRZ0t5NGFvOUUtWkJZSll4VWFGbkJQYmRB?oc=5",
+          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals International, plc (KNSA)"
+        },
+        {
+          "id": "S16",
           "kind": "News-index headline · GuruFocus · 2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYS1IdWd3b0hDS004LU81WjNlZUVTSmNOZFhNcmsySThPRGc4MXEwNWZ1X0JhUjl2VWhkcTNjUUp4aHRhSUcyMW9OMDVjYlkzY2c4NWRaRy1LeDVZVjBDZFdwQVRRb2RzTjVYVmhXQzlMLThpSzIwVl9jUXhweEJEU0RBM2lwcTlrYTIxeTNfZWpnQU50MUpLd3pLRFZzUDBoajk2S1l3bkw1bkhMT1hGV2N5bHh1XzhDUUFUc0NBTmdXOXd6UmhQTzJEdl9BV1ZjdWtNRQ?oc=5",
           "summary": "Headline only, not checked article text: A Look at Kiniksa Pharmaceuticals International PLC (KNSA) After 3.6% Gain -- GF Value $62.98 vs Price $104.55"
         },
         {
-          "id": "S14",
-          "kind": "News-index headline · Investing.com Canada · 2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkNldEU4TXlFVkprZHNiZHF0cThXaERQdk0xNTJvWV9FVmVubER5ajVkZHpqaTNlT21MNlhWT3FQcGU4b0FwMWFHWHRIZExEeVVRX3hzbm5ZSm16RGI2UmVWekFSWjAxRlJDQWJNVVZ4azlpZHk3cmhsYlFaSHd6V2U5NFEzLUhEOG1WbHE2c1Rpd1Ytd3UwcUxSbXpXeUR5TkZHN3JjR2hUUzM0YWJBNXdtX1dzMFZNZ0VlcUl3?oc=5",
-          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals stock hits all-time high at 105.09 USD By Investing.com"
-        },
-        {
-          "id": "S15",
-          "kind": "News-index headline · Yahoo Finance UK · 2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93eGduVFVyNV9uMUpzajc0ZVhLVzMyR1ZTNFlMcEZMSmdTX3Q2cGpnUVBMT19wS1pSX3Axb3IwbmxiU0Z6SE84TjZvM2E1cmJyZ3c?oc=5",
-          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals, Ltd. (KNSA) stock price, news, quote and history"
-        },
-        {
-          "id": "S16",
-          "kind": "News-index headline · Yahoo Finance Singapore · 2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VN1ByX0d5WXBMN24xUDB3VnlvZkk5N3Q1dURtZk50RW5MN3dZLW1IQnZOa1k4YnRCQ0JqeGZ6MWxZVFd0UGl1TExOZXh4aHlGYmc?oc=5",
-          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals International, plc (KNSA) stock price, news, quote and history"
-        },
-        {
           "id": "S17",
-          "kind": "News-index headline · scanx.trade · 2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnVCX1dLTG1VTUczMUhJY214R0hDN2RXOGhlQzNUb2tJT1F3Mm9mVVN2QWgwMzVvRDc5V1NzRk9lT3dvX3pRdS1ZSEVGYmdnbGZJZ2pFWHExZ0ZERUVxZVVCd0xZZUtpTkNlWU5EbUtpb25KdjFEeklaZWxrRXYxdUl2eWRmMEVnYUJoYm91dXh1cFZOa2RjR2dTdndWY3NhYm9FTVd5Q1gxZVNsSXdwS3A0ejhESjF3SmptZE8yUVY?oc=5",
-          "summary": "Headline only, not checked article text: Wedbush raises Kiniksa Pharmaceuticals price target to $102"
+          "kind": "News-index headline · Investing.com · 2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt4UURRRVNKMFc3elpZVzVuRHNpdVFNZ3FYNnZJclB1LXVxdUhJVDFMZnNMS2NuSnRzWnV0Vkd0a01mcjRRLVd0WW9TMWtTQjlLM0xGTWtQNkpKeFFnQnBGMkVpeVNieFEwd1BfcW56SUpzNlpvNjVmeWV3Qmh6d0Y2bHRGdjVyODJLQ2REUy1UYy1qRGxxejdqcWZ5TVRwaldZZFpMZ2tWa1RoSHpwb0xPMExOSVZP?oc=5",
+          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals stock hits all-time high at 105.09 USD"
         }
       ],
       "filings": {
@@ -257,15 +257,36 @@
       },
       "investment_role": "Candidate for multi-year valuation research, not an approved trade.",
       "qualitative_context": {
-        "asof_utc": "2026-12-05T09:48:21.121602+00:00",
+        "asof_utc": "2026-12-08T12:23:17.454592+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22Kiniksa%20Pharmaceuticals%20International%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [
+          {
+            "title": "Here's Why Kiniksa Pharmaceuticals International, plc (KNSA) is a Strong Momentum Stock",
+            "published_utc": "2026-12-07T13:50:00+00:00",
+            "publisher": "Nasdaq",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQm03Umt6NlZHZWdyTGpzd3JmTE1rMmVSbUNpSGFkZ3ZqUy1nbFNTTVZYUjFXcFlTdkZJLWpHcVdEWmszdHJnbmxqU1VtS1BDNUUxelZmQjBfZ1V0eUhUd1MyMHJyR3owWmFMM0ZBQno5THhZNUU1bDhPWTd2eWZIcFVzVnctTmtROTlXekZGcUltZktpVzBTRGFlVGNPV19LSFVodEdVbXJyenBmeHlxY0VB?oc=5",
+            "topic": "other"
+          },
+          {
+            "title": "Kiniksa Pharmaceuticals International (NASDAQ:KNSA) Stock Dropped to Buy by Wall Street Zen",
+            "published_utc": "2026-12-06T06:17:03+00:00",
+            "publisher": "MarketBeat",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPem9yMnpWZEY5bFJmV0FXdU83eVJmdFdJM3pQeDZpNHphaG15VGFQZ1YzMWRqM1lmZE11SHU3ZnBOaGpmSzBtMVpZb1hyV0FHNlQtSUllZHRTdEVvbkc5cER3ZTVjLVo2VTA5dzdmMDFyamsxSV8xeTR3aDAxMEZUZFc4c3hSQ3Z4Z09pckdfRENESHRtUzU0dlI1N09zNW91WXNsc2NjZkVzX05kNFJUZHQ4a1IxU0Fpd2J5ME1CWngxLTVXWW9uSDlWb1FaaktYM0pWd19KSUd6VUQ0cU1vU3hKVDZBZw?oc=5",
+            "topic": "other"
+          },
           {
             "title": "Shares worth $1.24M from a cashless option exercise are in a proposed sale by a Kiniksa (KNSA) officer.",
             "published_utc": "2026-12-04T21:02:54+00:00",
             "publisher": "Stock Titan",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUxzazhUMFJpRmRnalMySTY1V3UzYk5LaFNxNldPOXhvOWpTZUhhTDZ2bW5fNjhHYjJwQjhlc3dQOW1vekJZWnpsUjc1Y3kxV3Q2ZzFFWjdOWGZnTlQyV0Q5WVJZVDZmRXdFRWMyYW9TUmhXazQ2M0twNGxvVjA5SlA2cW0zUzBDUi1ERHpjRXczdGZMcTJxU0poWDRaV3FnUDY4VUxKYjI0cm1UcndSNER2amd6bVIxVHc?oc=5",
+            "topic": "other"
+          },
+          {
+            "title": "Kiniksa Pharmaceuticals International, plc (KNSA)",
+            "published_utc": "2026-12-04T20:59:00+00:00",
+            "publisher": "Zacks Investment Research",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZlJHenpPYkZOcVVtQWFLakN3eENoU01LNTBkUDFJQ2FtYlM0ZGx6bXh5ZDNVb3JSb3pMYUVpajBmWmRQWUtfRHNUM3A0d1JvUnZRZ0t5NGFvOUUtWkJZSll4VWFGbkJQYmRB?oc=5",
             "topic": "other"
           },
           {
@@ -276,31 +297,10 @@
             "topic": "other"
           },
           {
-            "title": "Kiniksa Pharmaceuticals stock hits all-time high at 105.09 USD By Investing.com",
-            "published_utc": "2026-12-02T19:08:51+00:00",
-            "publisher": "Investing.com Canada",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkNldEU4TXlFVkprZHNiZHF0cThXaERQdk0xNTJvWV9FVmVubER5ajVkZHpqaTNlT21MNlhWT3FQcGU4b0FwMWFHWHRIZExEeVVRX3hzbm5ZSm16RGI2UmVWekFSWjAxRlJDQWJNVVZ4azlpZHk3cmhsYlFaSHd6V2U5NFEzLUhEOG1WbHE2c1Rpd1Ytd3UwcUxSbXpXeUR5TkZHN3JjR2hUUzM0YWJBNXdtX1dzMFZNZ0VlcUl3?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Kiniksa Pharmaceuticals, Ltd. (KNSA) stock price, news, quote and history",
-            "published_utc": "2026-12-02T17:16:22+00:00",
-            "publisher": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93eGduVFVyNV9uMUpzajc0ZVhLVzMyR1ZTNFlMcEZMSmdTX3Q2cGpnUVBMT19wS1pSX3Axb3IwbmxiU0Z6SE84TjZvM2E1cmJyZ3c?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Kiniksa Pharmaceuticals International, plc (KNSA) stock price, news, quote and history",
-            "published_utc": "2026-12-02T16:15:10+00:00",
-            "publisher": "Yahoo Finance Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VN1ByX0d5WXBMN24xUDB3VnlvZkk5N3Q1dURtZk50RW5MN3dZLW1IQnZOa1k4YnRCQ0JqeGZ6MWxZVFd0UGl1TExOZXh4aHlGYmc?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Wedbush raises Kiniksa Pharmaceuticals price target to $102",
-            "published_utc": "2026-11-30T21:11:49+00:00",
-            "publisher": "scanx.trade",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnVCX1dLTG1VTUczMUhJY214R0hDN2RXOGhlQzNUb2tJT1F3Mm9mVVN2QWgwMzVvRDc5V1NzRk9lT3dvX3pRdS1ZSEVGYmdnbGZJZ2pFWHExZ0ZERUVxZVVCd0xZZUtpTkNlWU5EbUtpb25KdjFEeklaZWxrRXYxdUl2eWRmMEVnYUJoYm91dXh1cFZOa2RjR2dTdndWY3NhYm9FTVd5Q1gxZVNsSXdwS3A0ejhESjF3SmptZE8yUVY?oc=5",
+            "title": "Kiniksa Pharmaceuticals stock hits all-time high at 105.09 USD",
+            "published_utc": "2026-12-02T18:41:44+00:00",
+            "publisher": "Investing.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUt4UURRRVNKMFc3elpZVzVuRHNpdVFNZ3FYNnZJclB1LXVxdUhJVDFMZnNMS2NuSnRzWnV0Vkd0a01mcjRRLVd0WW9TMWtTQjlLM0xGTWtQNkpKeFFnQnBGMkVpeVNieFEwd1BfcW56SUpzNlpvNjVmeWV3Qmh6d0Y2bHRGdjVyODJLQ2REUy1UYy1qRGxxejdqcWZ5TVRwaldZZFpMZ2tWa1RoSHpwb0xPMExOSVZP?oc=5",
             "topic": "other"
           }
         ],
@@ -310,344 +310,18 @@
       }
     },
     {
-      "kind": "equity",
-      "ticker": "CROX",
-      "name": "CROCS, INC.",
-      "metrics": {
-        "ticker": "CROX",
-        "name": "CROCS, INC.",
-        "fiscal_year_end": "2025-12-31",
-        "market_cap_usd": 7365846528.0,
-        "forward_pe": 10.061227,
-        "revenue_usd": 4040647000.0,
-        "revenue_growth_yoy_pct": -1.5,
-        "net_income_usd": -81198000.0,
-        "operating_cash_usd": 710431000.0,
-        "capital_spending_usd": 51231000.0,
-        "fcf_usd": 659200000.0,
-        "fcf_yield_pct": 8.95,
-        "fcf_positive_years": 3,
-        "fcf_years_available": 3,
-        "cash_usd": 163457000.0,
-        "debt_usd": 1289044000.0,
-        "price_implied_fcf_growth_pct": 1.66,
-        "reverse_model_required_return_pct": 11.0,
-        "reverse_model_terminal_growth_pct": 2.0,
-        "scenario_sensitivity": {
-          "no_growth": {
-            "annual_fcf_growth_assumed_pct": 0.0,
-            "illustrative_equity_value_usd": 6869970622.54,
-            "value_as_pct_of_current_market_cap": 93.27
-          },
-          "moderate_growth": {
-            "annual_fcf_growth_assumed_pct": 5.0,
-            "illustrative_equity_value_usd": 8457073838.73,
-            "value_as_pct_of_current_market_cap": 114.81
-          },
-          "fast_growth": {
-            "annual_fcf_growth_assumed_pct": 10.0,
-            "illustrative_equity_value_usd": 10348395758.63,
-            "value_as_pct_of_current_market_cap": 140.49
-          }
-        },
-        "annual_history": [
-          {
-            "fiscal_year_ended": "2025-12-31",
-            "revenue_usd": 4040647000.0,
-            "free_cash_flow_usd": 659200000.0
-          },
-          {
-            "fiscal_year_ended": "2024-12-31",
-            "revenue_usd": 4102108000.0,
-            "free_cash_flow_usd": 923139000.0
-          },
-          {
-            "fiscal_year_ended": "2023-12-31",
-            "revenue_usd": 3962347000.0,
-            "free_cash_flow_usd": 814819000.0
-          }
-        ]
-      },
-      "price_context": {
-        "last_price_date": "2026-12-04",
-        "last_close_usd": 161.09,
-        "return_last_year_pct": 80.29,
-        "voo_same_year_pct": 7.68,
-        "relative_to_voo_year_pp": 72.61,
-        "momentum_3m_pct": 37.06,
-        "momentum_6m_pct": 34.97,
-        "above_200d_average": true
-      },
-      "sources": [
-        {
-          "id": "S1",
-          "kind": "SEC company financial facts",
-          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001334036.json",
-          "summary": "SEC filed annual statements; values computed in verified_metrics, including fiscal year and filing dates."
-        },
-        {
-          "id": "S2",
-          "kind": "Market screener snapshot",
-          "url": "https://finance.yahoo.com/quote/CROX/financials/",
-          "summary": "Yahoo screen-forward P/E and as-of market capitalization are non-audited and change daily."
-        },
-        {
-          "id": "S3",
-          "kind": "SEC submissions",
-          "url": "https://data.sec.gov/submissions/CIK0001334036.json",
-          "summary": "Dated SEC filing history, including recent 10-Q and 8-K documents."
-        },
-        {
-          "id": "S4",
-          "kind": "10-Q filed 2026-10-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm",
-          "summary": "10-Q primary filing document; examine before relying on management claims."
-        },
-        {
-          "id": "S5",
-          "kind": "8-K filed 2026-10-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
-          "summary": "8-K primary filing document; examine before relying on management claims."
-        },
-        {
-          "id": "S6",
-          "kind": "10-Q filed 2026-07-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000052/crox-20260630.htm",
-          "summary": "10-Q primary filing document; examine before relying on management claims."
-        },
-        {
-          "id": "S7",
-          "kind": "8-K filed 2026-07-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000050/crox-20260730.htm",
-          "summary": "8-K primary filing document; examine before relying on management claims."
-        },
-        {
-          "id": "S8",
-          "kind": "10-K primary filing, 2026-02-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
-          "summary": "Official company filing. The cited report is a research lead, not an independently verified claim."
-        },
-        {
-          "id": "S9",
-          "kind": "10-K read passages, filed 2026-02-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
-          "summary": "Management discussion: Management’s Discussion and Analysis of Financial Condition and Results of Operations and Note 16 — Operating Segments and Geographic Information in the accompanying notes to the consolidated financial statements included in Part II - Item 8. Financial Statements and Supplementary Data of this Annual Report on Form 10-K for financial information related to our reportable operating segments. Raw Materials Crocs Brand Croslite™, our proprietary clo Risk factors: Risk Factors of this Annual Report on Form 10-K. These risks include, but are not limited to, the following: • our substantial dependence on the value of our brands and our failure to strengthen and preserve this value; • the significant competition that we face; • introducing new products, which may be difficult and expensive; • our failure to adequately protect our trademarks and other intellectual property rights and counterfeiting of our bran Business overview: ITEM 1. Business The Company Crocs, Inc. and our consolidated subsidiaries (collectively, the “Company,” “we,” “us,” or “our”) are engaged in the design, development, worldwide marketing, distribution, and sale of casual lifestyle footwear and accessories for all. We strive to be the world l"
-        },
-        {
-          "id": "S10",
-          "kind": "10-Q read passages, filed 2026-10-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm",
-          "summary": "Management discussion: Management’s Discussion and Analysis of Financial Condition and Results of Operations Business Overview Crocs, Inc. and our consolidated subsidiaries (collectively the “Company,” “we,” “us,” or “our”) are engaged in the design, development, worldwide marketing, distribution, and sale of casual lifestyle footwear and accessories for all. We strive to be the world leader in innovative casual footwear for all, combining comfort and style with a valu Risk factors: Risk Factors” under Item 1A in this report. Caution should be taken not to place undue reliance on any such forward-looking statements. Moreover, such forward-looking statements speak only as of the date of this report. We undertake no obligation to update any forward-looking statements to reflect events or circumstances after the date of such statements, except as required by applicable law. i Table of Contents Crocs, Inc. Table of Contents to t"
-        },
-        {
-          "id": "S11",
-          "kind": "8-K read passages, filed 2026-10-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
-          "summary": "Filing excerpt: UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): October 29, 2026 CROCS, INC. (Exact name of registrant as specified in its charter) Delaware 0-51754 20-2164234 (State or other jurisdiction (Commission File Number) (I.R.S. Employer of incorporation) Identification No.) 500 Eldorado"
-        },
-        {
-          "id": "S12",
-          "kind": "News-index headline · Simply Wall St · 2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVBIcGc1R3A0bkJTSWRYY1lpMElsdEtXNzhCYWRkMDFQZmM2VlVYdDNCOE9zQjBxWF9PMVp0SzhNMGRWVTVuLU0tWUJEd0JLZ01raUlXcjQyWFNkSWpheEJFaS15UGtnNl9FRWhBZG1Bal90SnQwWklvZUw1R0tJa25kU2R2SlN6S2p0eDU4QXNZa1JQYkxzcXRBVDJ4MkJKTVVlZVB0WklrdEZ0MkxfVWpJclk2Mm5WTFFBUDVILVZLVGM?oc=5",
-          "summary": "Headline only, not checked article text: Will Earnings Beat Change Crocs (CROX) Stock Narrative"
-        },
-        {
-          "id": "S13",
-          "kind": "News-index headline · kalkine.com · 2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDhIWENhV3NiLWw2RVU5djdHNEdQOTVYSXoxdVh5UkpIM282N09oall1ZG1ZR3NQRUUxdXEwZTZGc29iN0o1SzM2M0dzbjlmQmZDVnBCV0tQXzFvZUhfMjFZSTFjQWxaUWNHRElIRHBEQlZMclFHWUlmQVNXbERHd0pVdTVaY2tNSVc3QXdmN2RLd2xSRWdMdTFkbTlhdTRIOC14NjB3WWY2QnVCUWQ1Z0libDFXWUJUc2lVbU5B?oc=5",
-          "summary": "Headline only, not checked article text: Crocs, Inc. (NASDAQ:CROX) Undervalued Growth Stock: Revenues, Net Income and Share Repurchases"
-        },
-        {
-          "id": "S14",
-          "kind": "News-index headline · Yahoo Finance UK · 2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xTDJqOEpFSHUyRS1vWnZaV2JfYU1LNFBJWnlaM01mRDJSbUV5bWZDekdRYk5vaHlROWw3VVVMVUhnOGlwa1Vta0trSERMYXgycXp3cEx1VTZiaUh1UnJHWWk2Y2d6Zw?oc=5",
-          "summary": "Headline only, not checked article text: Crocs, Inc. (CROX.MX) Seasonal returns chart"
-        },
-        {
-          "id": "S15",
-          "kind": "News-index headline · MarketBeat · 2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rcWJ3ZW9EYWhldVFGOFNBeGF6OTQ0ZDYzVkI5WjZiZ0RENEVQYjRnSGpHeHVRLTcwTUEzdFg1a1J1WHZJZWNEZnZWM1g1V2lfZFdPa19RRV9UY0ptVTFBMUwybkFGTTJKenJUTk01Wjd3MGwzaXJTcWVB?oc=5",
-          "summary": "Headline only, not checked article text: Crocs (CROX) Institutional Ownership 2026"
-        },
-        {
-          "id": "S16",
-          "kind": "News-index headline · MarketBeat · 2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGZOaTJ0bmVzMVlOVTVGaTMyUWlWeXFBQ2JueHlGM3NONl9HUmdGM3ZOTkFVWWNUM1A3MkFUUWRBRjhWUmxYbmw4QmRzLXktMld5TXFMTzRHaUZ3aVRybEJmVnVocnZtYWY0ZXpLSlRtcmNPeW40YVdlcFJNN3VoXzdPUFZsQ20wVDlEdzh4REtNUTZHbk8xZVlJbS1oamRPcXB0NjBoSHd1aGUxZEJ3Zmw0eHg?oc=5",
-          "summary": "Headline only, not checked article text: Crocs (NASDAQ:CROX) Reaches New 52-Week High - Still a Buy?"
-        },
-        {
-          "id": "S17",
-          "kind": "News-index headline · Simply Wall St · 2026-11-28",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHhodjNxWjdmSjMtV1BPQi12VXZ2c1NoMWk3STdUZHBKVy12NDRISklLcmxPT3ZhazI1LW9DS2doeGUtV21UWExBRnJETHNyV1FlWEpXTGtHRkRzXzBBWXZ2WllmSmNrMHFYazB1QVVsdGUzcGN0NG0yUF9DMFA0MzVTZ0lLcnVOcGRIWFRQRXpqb3FFRTdabDBWb3FXSXlSOUFac25sSDNpQm5XenJzNUNEenFCaEpsMlhrVkxtdXk5RmxEbHFyUnpuV0lEd9IB0wFBVV95cUxNTFgtNkUxT1EwYXVjNlRCUVBLd0g0V3ZYYkVnWHlXd3FyVzNrRVJtdnlVSHVrNnA4NkY2S25zc1RTbVRXaU1GTWRUN0FoZ1A3MXFGYUpndHdLcmNNdXN3Y1F0REtVRjNIWmxGaEd5ODM2RVdYd2NELVFhUHc4ZUJlYVNIX2VTNndLQXFEcHFyalNkeUI2VTlpNk5GdGdTVFBFZ0ZZdllxdmRIcTZWSmpvakJ3MGRWb0R0ZmJucjBhWlJaWHRXZ1RGMmFjNDVlTno4V1dV?oc=5",
-          "summary": "Headline only, not checked article text: Crocs (CROX) Could Be 100% Undervalued Following Social Commerce And Zacks Upgrade"
-        }
-      ],
-      "filings": {
-        "submissions_url": "https://data.sec.gov/submissions/CIK0001334036.json",
-        "recent_filings": [
-          {
-            "form": "10-Q",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm",
-            "accession": "0001334036-26-000060"
-          },
-          {
-            "form": "8-K",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
-            "accession": "0001334036-26-000058"
-          },
-          {
-            "form": "10-Q",
-            "filed": "2026-07-30",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000052/crox-20260630.htm",
-            "accession": "0001334036-26-000052"
-          },
-          {
-            "form": "8-K",
-            "filed": "2026-07-30",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000050/crox-20260730.htm",
-            "accession": "0001334036-26-000050"
-          },
-          {
-            "form": "8-K",
-            "filed": "2026-06-10",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000046/crox-20260609.htm",
-            "accession": "0001334036-26-000046"
-          }
-        ],
-        "priority_filings": [
-          {
-            "form": "10-K",
-            "filed": "2026-02-12",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
-            "accession": "0001334036-26-000006"
-          },
-          {
-            "form": "10-Q",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm",
-            "accession": "0001334036-26-000060"
-          },
-          {
-            "form": "8-K",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
-            "accession": "0001334036-26-000058"
-          }
-        ],
-        "read_passages": [
-          {
-            "form": "10-K",
-            "filed": "2026-02-12",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
-            "text": "Management discussion: Management’s Discussion and Analysis of Financial Condition and Results of Operations and Note 16 — Operating Segments and Geographic Information in the accompanying notes to the consolidated financial statements included in Part II - Item 8. Financial Statements and Supplementary Data of this Annual Report on Form 10-K for financial information related to our reportable operating segments. Raw Materials Crocs Brand Croslite™, our proprietary clo Risk factors: Risk Factors of this Annual Report on Form 10-K. These risks include, but are not limited to, the following: • our substantial dependence on the value of our brands and our failure to strengthen and preserve this value; • the significant competition that we face; • introducing new products, which may be difficult and expensive; • our failure to adequately protect our trademarks and other intellectual property rights and counterfeiting of our bran Business overview: ITEM 1. Business The Company Crocs, Inc. and our consolidated subsidiaries (collectively, the “Company,” “we,” “us,” or “our”) are engaged in the design, development, worldwide marketing, distribution, and sale of casual lifestyle footwear and accessories for all. We strive to be the world l"
-          },
-          {
-            "form": "10-Q",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm",
-            "text": "Management discussion: Management’s Discussion and Analysis of Financial Condition and Results of Operations Business Overview Crocs, Inc. and our consolidated subsidiaries (collectively the “Company,” “we,” “us,” or “our”) are engaged in the design, development, worldwide marketing, distribution, and sale of casual lifestyle footwear and accessories for all. We strive to be the world leader in innovative casual footwear for all, combining comfort and style with a valu Risk factors: Risk Factors” under Item 1A in this report. Caution should be taken not to place undue reliance on any such forward-looking statements. Moreover, such forward-looking statements speak only as of the date of this report. We undertake no obligation to update any forward-looking statements to reflect events or circumstances after the date of such statements, except as required by applicable law. i Table of Contents Crocs, Inc. Table of Contents to t"
-          },
-          {
-            "form": "8-K",
-            "filed": "2026-10-29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
-            "text": "Filing excerpt: UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): October 29, 2026 CROCS, INC. (Exact name of registrant as specified in its charter) Delaware 0-51754 20-2164234 (State or other jurisdiction (Commission File Number) (I.R.S. Employer of incorporation) Identification No.) 500 Eldorado"
-          }
-        ],
-        "fetch_issues": []
-      },
-      "investment_role": "Candidate for multi-year valuation research, not an approved trade.",
-      "qualitative_context": {
-        "asof_utc": "2026-12-05T09:48:21.121602+00:00",
-        "search_url": "https://news.google.com/rss/search?q=%22CROCS%2C%C2%A0%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "news_window_days": 7,
-        "headline_sample": [
-          {
-            "title": "Will Earnings Beat Change Crocs (CROX) Stock Narrative",
-            "published_utc": "2026-12-05T08:13:05+00:00",
-            "publisher": "Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVBIcGc1R3A0bkJTSWRYY1lpMElsdEtXNzhCYWRkMDFQZmM2VlVYdDNCOE9zQjBxWF9PMVp0SzhNMGRWVTVuLU0tWUJEd0JLZ01raUlXcjQyWFNkSWpheEJFaS15UGtnNl9FRWhBZG1Bal90SnQwWklvZUw1R0tJa25kU2R2SlN6S2p0eDU4QXNZa1JQYkxzcXRBVDJ4MkJKTVVlZVB0WklrdEZ0MkxfVWpJclk2Mm5WTFFBUDVILVZLVGM?oc=5",
-            "topic": "profitability"
-          },
-          {
-            "title": "Crocs, Inc. (NASDAQ:CROX) Undervalued Growth Stock: Revenues, Net Income and Share Repurchases",
-            "published_utc": "2026-12-03T16:04:00+00:00",
-            "publisher": "kalkine.com",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDhIWENhV3NiLWw2RVU5djdHNEdQOTVYSXoxdVh5UkpIM282N09oall1ZG1ZR3NQRUUxdXEwZTZGc29iN0o1SzM2M0dzbjlmQmZDVnBCV0tQXzFvZUhfMjFZSTFjQWxaUWNHRElIRHBEQlZMclFHWUlmQVNXbERHd0pVdTVaY2tNSVc3QXdmN2RLd2xSRWdMdTFkbTlhdTRIOC14NjB3WWY2QnVCUWQ1Z0libDFXWUJUc2lVbU5B?oc=5",
-            "topic": "demand"
-          },
-          {
-            "title": "Crocs, Inc. (CROX.MX) Seasonal returns chart",
-            "published_utc": "2026-12-02T03:59:25+00:00",
-            "publisher": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xTDJqOEpFSHUyRS1vWnZaV2JfYU1LNFBJWnlaM01mRDJSbUV5bWZDekdRYk5vaHlROWw3VVVMVUhnOGlwa1Vta0trSERMYXgycXp3cEx1VTZiaUh1UnJHWWk2Y2d6Zw?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Crocs (CROX) Institutional Ownership 2026",
-            "published_utc": "2026-12-01T08:00:00+00:00",
-            "publisher": "MarketBeat",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rcWJ3ZW9EYWhldVFGOFNBeGF6OTQ0ZDYzVkI5WjZiZ0RENEVQYjRnSGpHeHVRLTcwTUEzdFg1a1J1WHZJZWNEZnZWM1g1V2lfZFdPa19RRV9UY0ptVTFBMUwybkFGTTJKenJUTk01Wjd3MGwzaXJTcWVB?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Crocs (NASDAQ:CROX) Reaches New 52-Week High - Still a Buy?",
-            "published_utc": "2026-11-30T18:02:16+00:00",
-            "publisher": "MarketBeat",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGZOaTJ0bmVzMVlOVTVGaTMyUWlWeXFBQ2JueHlGM3NONl9HUmdGM3ZOTkFVWWNUM1A3MkFUUWRBRjhWUmxYbmw4QmRzLXktMld5TXFMTzRHaUZ3aVRybEJmVnVocnZtYWY0ZXpLSlRtcmNPeW40YVdlcFJNN3VoXzdPUFZsQ20wVDlEdzh4REtNUTZHbk8xZVlJbS1oamRPcXB0NjBoSHd1aGUxZEJ3Zmw0eHg?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "Crocs (CROX) Could Be 100% Undervalued Following Social Commerce And Zacks Upgrade",
-            "published_utc": "2026-11-28T14:12:47+00:00",
-            "publisher": "Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHhodjNxWjdmSjMtV1BPQi12VXZ2c1NoMWk3STdUZHBKVy12NDRISklLcmxPT3ZhazI1LW9DS2doeGUtV21UWExBRnJETHNyV1FlWEpXTGtHRkRzXzBBWXZ2WllmSmNrMHFYazB1QVVsdGUzcGN0NG0yUF9DMFA0MzVTZ0lLcnVOcGRIWFRQRXpqb3FFRTdabDBWb3FXSXlSOUFac25sSDNpQm5XenJzNUNEenFCaEpsMlhrVkxtdXk5RmxEbHFyUnpuV0lEd9IB0wFBVV95cUxNTFgtNkUxT1EwYXVjNlRCUVBLd0g0V3ZYYkVnWHlXd3FyVzNrRVJtdnlVSHVrNnA4NkY2S25zc1RTbVRXaU1GTWRUN0FoZ1A3MXFGYUpndHdLcmNNdXN3Y1F0REtVRjNIWmxGaEd5ODM2RVdYd2NELVFhUHc4ZUJlYVNIX2VTNndLQXFEcHFyalNkeUI2VTlpNk5GdGdTVFBFZ0ZZdllxdmRIcTZWSmpvakJ3MGRWb0R0ZmJucjBhWlJaWHRXZ1RGMmFjNDVlTno4V1dV?oc=5",
-            "topic": "other"
-          }
-        ],
-        "narratives": [
-          {
-            "topic": "profitability",
-            "headline": "Will Earnings Beat Change Crocs (CROX) Stock Narrative",
-            "published_utc": "2026-12-05T08:13:05+00:00",
-            "publisher": "Simply Wall St",
-            "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVBIcGc1R3A0bkJTSWRYY1lpMElsdEtXNzhCYWRkMDFQZmM2VlVYdDNCOE9zQjBxWF9PMVp0SzhNMGRWVTVuLU0tWUJEd0JLZ01raUlXcjQyWFNkSWpheEJFaS15UGtnNl9FRWhBZG1Bal90SnQwWklvZUw1R0tJa25kU2R2SlN6S2p0eDU4QXNZa1JQYkxzcXRBVDJ4MkJKTVVlZVB0WklrdEZ0MkxfVWpJclk2Mm5WTFFBUDVILVZLVGM?oc=5",
-            "mechanism": "Changes in selling prices or operating costs affect the fraction of sales that becomes profit and cash.",
-            "competing_reading": "A temporary price or cost improvement may disappear when conditions normalize.",
-            "test": "Check reported operating margins, cash conversion and the reasons for changes.",
-            "evidence_level": "headline_coverage_not_confirmed_event"
-          },
-          {
-            "topic": "demand",
-            "headline": "Crocs, Inc. (NASDAQ:CROX) Undervalued Growth Stock: Revenues, Net Income and Share Repurchases",
-            "published_utc": "2026-12-03T16:04:00+00:00",
-            "publisher": "kalkine.com",
-            "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDhIWENhV3NiLWw2RVU5djdHNEdQOTVYSXoxdVh5UkpIM282N09oall1ZG1ZR3NQRUUxdXEwZTZGc29iN0o1SzM2M0dzbjlmQmZDVnBCV0tQXzFvZUhfMjFZSTFjQWxaUWNHRElIRHBEQlZMclFHWUlmQVNXbERHd0pVdTVaY2tNSVc3QXdmN2RLd2xSRWdMdTFkbTlhdTRIOC14NjB3WWY2QnVCUWQ1Z0libDFXWUJUc2lVbU5B?oc=5",
-            "mechanism": "If this reflects real changes in customer spending, it could change future sales and cash generation.",
-            "competing_reading": "A strong headline may describe an already expected development, or orders that are not yet profitable.",
-            "test": "Compare the next reported sales and customer guidance with the previous filing and market expectations.",
-            "evidence_level": "headline_coverage_not_confirmed_event"
-          }
-        ],
-        "coverage_limit": "An indexed RSS headline sample, not a full-text article review, verified event, consensus forecast, or investor sentiment poll.",
-        "fetch_issues": []
-      }
-    },
-    {
       "kind": "commodity_proxy",
       "ticker": "GLD",
       "name": "Physical gold",
       "metrics": {
-        "price_usd": 346.91,
-        "return_3m_pct": -14.72,
-        "return_6m_pct": -12.45,
-        "asof": "2026-12-04",
+        "price_usd": 346.38,
+        "return_3m_pct": -13.34,
+        "return_6m_pct": -12.81,
+        "asof": "2026-12-07",
         "source": "https://finance.yahoo.com/quote/GLD/history/",
-        "relative_6m_to_voo_pp": -11.72,
+        "relative_6m_to_voo_pp": -10.88,
         "proxy_kind": "Physical gold",
-        "voo_return_6m_pct": -0.73
+        "voo_return_6m_pct": -1.93
       },
       "sources": [
         {
@@ -665,7 +339,7 @@
       ],
       "investment_role": "Portfolio-diversification research, not a commodity spot-price prediction.",
       "qualitative_context": {
-        "asof_utc": "2026-12-05T09:48:21.121602+00:00",
+        "asof_utc": "2026-12-08T12:23:17.454592+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22gold%20prices%20ETF%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [],
@@ -678,6 +352,6 @@
   "excluded": "All cryptocurrency, tokens and crypto-exposed businesses; no crypto recommendations.",
   "benchmark": "VOO after costs where comparable",
   "diagnostics": [],
-  "qualitative_asof_utc": "2026-12-05T09:48:21.121602+00:00",
+  "qualitative_asof_utc": "2026-12-08T12:23:17.454592+00:00",
   "qualitative_method": "Dated headline watch + SEC filings; causal implications are conditional, not sentiment forecasts."
 }

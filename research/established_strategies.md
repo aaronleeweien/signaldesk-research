@@ -1,18 +1,18 @@
 # SignalDesk — Implemented Strategies Comparison
 
 **Status: REAL ETF HISTORIES, NOT AN AUTOMATIC TRADING SIGNAL**
-Data through 2026-12-04.
+Data through 2026-12-07.
 Same US trading dates, starting US$2,000, monthly US$100, 10 bps per purchase, adjusted prices.
 
 | ETF | Fund strategy | From 2019 annual % | Since 2022 annual % | Worst 2022+ drawdown % | Beats VOO both periods? |
 |---|---|---:|---:|---:|---|
-| VOO | S&P 500 baseline | 14.55 | 10.43 | -24.56 | no |
-| SPMO | Systematic large-cap momentum | 17.75 | 16.15 | -26.82 | yes |
-| XMMO | Systematic mid-cap momentum | 12.54 | 9.27 | -29.05 | no |
-| QQQ | Concentrated Nasdaq-100 index | 18.81 | 11.17 | -34.88 | yes |
-| SMH | Concentrated semiconductor industry | 33.49 | 24.14 | -45.08 | yes |
-| MTUM | Alternate rules-based momentum | 12.56 | 9.23 | -30.0 | no |
-| MDY | S&P MidCap 400 benchmark | 10.35 | 6.61 | -24.03 | no |
+| VOO | S&P 500 baseline | 14.38 | 10.2 | -24.56 | no |
+| SPMO | Systematic large-cap momentum | 17.42 | 15.66 | -26.82 | yes |
+| XMMO | Systematic mid-cap momentum | 12.17 | 8.73 | -29.05 | no |
+| QQQ | Concentrated Nasdaq-100 index | 18.53 | 10.8 | -34.88 | yes |
+| SMH | Concentrated semiconductor industry | 32.73 | 23.08 | -45.08 | yes |
+| MTUM | Alternate rules-based momentum | 12.19 | 8.69 | -30.0 | no |
+| MDY | S&P MidCap 400 benchmark | 10.1 | 6.26 | -24.03 | no |
 
 **Do not read XMMO 2016–2019 as its present index methodology.** Current index applied from 2019-06-21.
 QQQ/SMH are concentrated exposures, not tactical rules. No guarantee that historical winners continue to lead.

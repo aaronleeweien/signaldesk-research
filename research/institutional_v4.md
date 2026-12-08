@@ -3,25 +3,25 @@
 ## Decision
 **EXPLORATORY / NOT APPROVED FOR REAL TRADING.**
 Strategy: Top-5 cross-sectional momentum, equal 20% weights, monthly ranking of a fixed survivor-stock list.
-Data through: 2026-12-04
+Data through: 2026-12-07
 
 ## Return and risk evidence: 2019 to latest
 
 | Model | Annual TWR % | Worst fall % | Daily volatility % | Beta to VOO | Simulated orders | Fees USD |
 |---|---:|---:|---:|---:|---:|---:|
-| VOO DCA | 16.35 | -34.01 | 19.39 | 1.00 | 96 | 11.49 |
-| QQQ DCA | 20.99 | -35.14 | 24.23 | 1.17 | 96 | 11.49 |
-| Top-5 Momentum | 20.59 | -34.09 | 27.57 | 1.12 | 583 | 633.14 |
-| Top-5 Trend Filter | 18.20 | -33.83 | 26.86 | 1.08 | 592 | 654.93 |
-| Top-5 Defensive | 9.15 | -22.11 | 16.12 | 0.56 | 685 | 400.96 |
-| Static Equal Weight | 18.85 | -33.17 | 19.28 | 0.96 | 2877 | 72.44 |
+| VOO DCA | 16.19 | -34.01 | 19.38 | 1.00 | 96 | 11.49 |
+| QQQ DCA | 20.73 | -35.14 | 24.23 | 1.17 | 96 | 11.49 |
+| Top-5 Momentum | 20.30 | -34.09 | 27.57 | 1.12 | 583 | 633.14 |
+| Top-5 Trend Filter | 18.15 | -33.83 | 26.85 | 1.08 | 592 | 654.93 |
+| Top-5 Defensive | 9.13 | -22.11 | 16.11 | 0.56 | 685 | 400.96 |
+| Static Equal Weight | 18.68 | -33.17 | 19.28 | 0.96 | 2877 | 72.44 |
 
 ## Statistical evidence: monthly factor-aware diagnostics
 
 | Test | Estimated annual alpha % | Monthly beta | HAC t-stat | Approx p | Bootstrap 90% annual active-return CI |
 |---|---:|---:|---:|---:|---|
-| vs VOO | 3.9756 | 1.0637 | 0.6696 | 0.5031 | [-5.0783, 15.1194]% |
-| vs QQQ | 2.8953 | 0.8797 | 0.5246 | 0.5998 | [-9.1284, 10.0608]% |
+| vs VOO | 3.8655 | 1.0646 | 0.6488 | 0.5165 | [-5.1573, 15.0662]% |
+| vs QQQ | 2.8356 | 0.8802 | 0.5135 | 0.6076 | [-9.1562, 10.0468]% |
 
 HAC uses Newey-West 3-lag standard errors. Approximate p-values use a normal approximation,
 bootstrap is a three-month circular block bootstrap over the same retrospective data.
@@ -31,9 +31,9 @@ Neither method corrects survivorship, data-snooping or regime selection bias.
 
 | Fee per side | Momentum annual % | VOO annual % | QQQ annual % |
 |---|---:|---:|---:|
-| 0 bps | 21.29 | 16.39 | 21.03 |
-| 10 bps | 20.59 | 16.35 | 20.99 |
-| 30 bps | 19.23 | 16.29 | 20.93 |
+| 0 bps | 20.99 | 16.23 | 20.76 |
+| 10 bps | 20.3 | 16.19 | 20.73 |
+| 30 bps | 18.93 | 16.13 | 20.66 |
 
 ## Next paper targets, not brokerage instructions
 

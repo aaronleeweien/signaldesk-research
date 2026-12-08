@@ -2,7 +2,7 @@
 
 **This is NOT a validated or live-trading signal.**
 
-Last completed session: 2026-12-04
+Last completed session: 2026-12-07
 
 3/6/12-month momentum, 200-day trend filter, monthly next-open rebalancing, one/two/diversified ETFs
 
@@ -10,10 +10,10 @@ Last completed session: 2026-12-04
 
 | Model | 2013–21 annual return | 2022+ annual return | 2022+ worst decline | 2022+ end value | 2022+ trading costs |
 |---|---:|---:|---:|---:|---:|
-| VOO DCA | 16.22% | 10.43% | -24.56% | USD 11,856 | USD 8 |
-| Top 1 | 13.49% | 8.36% | -34.08% | USD 10,735 | USD 287 |
-| Top 2 | 13.13% | 7.37% | -20.96% | USD 10,970 | USD 182 |
-| Diversified | 8.18% | 6.63% | -20.84% | USD 10,322 | USD 183 |
+| VOO DCA | 16.22% | 10.2% | -24.56% | USD 11,741 | USD 8 |
+| Top 1 | 13.49% | 8.35% | -34.08% | USD 10,737 | USD 287 |
+| Top 2 | 13.13% | 7.36% | -20.96% | USD 10,971 | USD 182 |
+| Diversified | 8.18% | 6.62% | -20.84% | USD 10,323 | USD 183 |
 
 ## Model allocations (research only)
 

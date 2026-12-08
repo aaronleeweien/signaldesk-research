@@ -3,8 +3,8 @@
   "live_trades_authorized": false,
   "started_utc": "2026-10-24 02:28 UTC",
   "first_trading_session": "2026-10-26",
-  "last_completed_us_close": "2026-12-04",
-  "valid_forward_sessions": 17,
+  "last_completed_us_close": "2026-12-07",
+  "valid_forward_sessions": 18,
   "missed_or_invalid_sessions": 6,
   "signal_history": [
     {
@@ -678,6 +678,35 @@
       "decision_close": "2026-12-04",
       "estimated_next_us_business_day": "2026-12-07",
       "recorded_utc": "2026-12-05 09:48:12 UTC",
+      "before_estimated_next_open": true,
+      "targets": {
+        "Daily Breakout Top2": {
+          "XLP": 0.5,
+          "XLU": 0.5
+        },
+        "SPMO SMA200": {
+          "SHY": 1.0
+        },
+        "VOO SMA200": {
+          "SHY": 1.0
+        },
+        "SPMO SMA200 Buffer": {
+          "SHY": 1.0
+        },
+        "VOO DCA": {
+          "VOO": 1.0
+        },
+        "SPMO DCA": {
+          "SPMO": 1.0
+        }
+      },
+      "trading_authorized": false,
+      "status": "PROSPECTIVE_PAPER_SIGNAL"
+    },
+    {
+      "decision_close": "2026-12-07",
+      "estimated_next_us_business_day": "2026-12-08",
+      "recorded_utc": "2026-12-08 12:23:10 UTC",
       "before_estimated_next_open": true,
       "targets": {
         "Daily Breakout Top2": {
@@ -2143,6 +2172,133 @@
       "status": "SKIPPED: no valid preceding pre-open signal or market data gap",
       "pending_signal_date": "2026-12-02",
       "missing_sessions": 1
+    },
+    {
+      "session": "2026-12-07",
+      "orders": [
+        {
+          "model": "Daily Breakout Top2",
+          "ticker": "SHY",
+          "side": "SELL",
+          "quantity": 12.35050016,
+          "price_usd": 81.239998,
+          "notional_usd": 1003.3546,
+          "cost_usd": 1.0034
+        },
+        {
+          "model": "Daily Breakout Top2",
+          "ticker": "XLP",
+          "side": "BUY",
+          "quantity": 0.46688376,
+          "price_usd": 93.470001,
+          "notional_usd": 43.6396,
+          "cost_usd": 0.0436
+        },
+        {
+          "model": "Daily Breakout Top2",
+          "ticker": "XLU",
+          "side": "BUY",
+          "quantity": 23.81468993,
+          "price_usd": 44.41,
+          "notional_usd": 1057.6104,
+          "cost_usd": 1.0576
+        },
+        {
+          "model": "SPMO SMA200",
+          "ticker": "SHY",
+          "side": "BUY",
+          "quantity": 1.22969107,
+          "price_usd": 81.239998,
+          "notional_usd": 99.9001,
+          "cost_usd": 0.0999
+        },
+        {
+          "model": "VOO SMA200",
+          "ticker": "SHY",
+          "side": "BUY",
+          "quantity": 1.22969107,
+          "price_usd": 81.239998,
+          "notional_usd": 99.9001,
+          "cost_usd": 0.0999
+        },
+        {
+          "model": "SPMO SMA200 Buffer",
+          "ticker": "SHY",
+          "side": "BUY",
+          "quantity": 1.22969107,
+          "price_usd": 81.239998,
+          "notional_usd": 99.9001,
+          "cost_usd": 0.0999
+        },
+        {
+          "model": "VOO DCA",
+          "ticker": "VOO",
+          "side": "BUY",
+          "quantity": 0.14994386,
+          "price_usd": 666.25,
+          "notional_usd": 99.9001,
+          "cost_usd": 0.0999
+        },
+        {
+          "model": "SPMO DCA",
+          "ticker": "SPMO",
+          "side": "BUY",
+          "quantity": 0.78969291,
+          "price_usd": 126.504997,
+          "notional_usd": 99.9001,
+          "cost_usd": 0.0999
+        }
+      ],
+      "accounts": {
+        "Daily Breakout Top2": {
+          "nav_usd": 2099.8074,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -4.554,
+          "fees_usd": 10.4047,
+          "orders": 40
+        },
+        "SPMO SMA200": {
+          "nav_usd": 2145.1019,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -2.495,
+          "fees_usd": 6.1024,
+          "orders": 4
+        },
+        "VOO SMA200": {
+          "nav_usd": 2084.2989,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -5.259,
+          "fees_usd": 6.1823,
+          "orders": 5
+        },
+        "SPMO SMA200 Buffer": {
+          "nav_usd": 2092.4893,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -4.887,
+          "fees_usd": 6.1973,
+          "orders": 5
+        },
+        "VOO DCA": {
+          "nav_usd": 2084.5549,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -5.248,
+          "fees_usd": 2.1978,
+          "orders": 3
+        },
+        "SPMO DCA": {
+          "nav_usd": 1988.2373,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -9.626,
+          "fees_usd": 2.1978,
+          "orders": 3
+        }
+      }
     }
   ],
   "order_history": [
@@ -2717,75 +2873,163 @@
       "price_usd": 81.529999,
       "notional_usd": 3.8669,
       "cost_usd": 0.0039
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "Daily Breakout Top2",
+      "ticker": "SHY",
+      "side": "SELL",
+      "quantity": 12.35050016,
+      "price_usd": 81.239998,
+      "notional_usd": 1003.3546,
+      "cost_usd": 1.0034
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "Daily Breakout Top2",
+      "ticker": "XLP",
+      "side": "BUY",
+      "quantity": 0.46688376,
+      "price_usd": 93.470001,
+      "notional_usd": 43.6396,
+      "cost_usd": 0.0436
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "Daily Breakout Top2",
+      "ticker": "XLU",
+      "side": "BUY",
+      "quantity": 23.81468993,
+      "price_usd": 44.41,
+      "notional_usd": 1057.6104,
+      "cost_usd": 1.0576
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "SPMO SMA200",
+      "ticker": "SHY",
+      "side": "BUY",
+      "quantity": 1.22969107,
+      "price_usd": 81.239998,
+      "notional_usd": 99.9001,
+      "cost_usd": 0.0999
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "VOO SMA200",
+      "ticker": "SHY",
+      "side": "BUY",
+      "quantity": 1.22969107,
+      "price_usd": 81.239998,
+      "notional_usd": 99.9001,
+      "cost_usd": 0.0999
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "SPMO SMA200 Buffer",
+      "ticker": "SHY",
+      "side": "BUY",
+      "quantity": 1.22969107,
+      "price_usd": 81.239998,
+      "notional_usd": 99.9001,
+      "cost_usd": 0.0999
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "VOO DCA",
+      "ticker": "VOO",
+      "side": "BUY",
+      "quantity": 0.14994386,
+      "price_usd": 666.25,
+      "notional_usd": 99.9001,
+      "cost_usd": 0.0999
+    },
+    {
+      "executed_market_date": "2026-12-07",
+      "decision_recorded_utc": "2026-12-05 09:48:12 UTC",
+      "model": "SPMO DCA",
+      "ticker": "SPMO",
+      "side": "BUY",
+      "quantity": 0.78969291,
+      "price_usd": 126.504997,
+      "notional_usd": 99.9001,
+      "cost_usd": 0.0999
     }
   ],
   "accounts": {
     "Daily Breakout Top2": {
-      "cash_usd": -4.440892098500626e-16,
+      "cash_usd": -2.2737367544323206e-13,
       "shares": {
-        "XLP": 10.870603849076886,
-        "SHY": 12.350500163246249
+        "XLP": 11.337487612293753,
+        "XLU": 23.81468993437264
       },
-      "nav_usd": 1998.4440303551403,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 8.300122800715076,
-      "orders": 37,
-      "last_trade_month": "2026-11"
+      "nav_usd": 2099.8073990253533,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 10.40472740986315,
+      "orders": 40,
+      "last_trade_month": "2026-12"
     },
     "SPMO SMA200": {
-      "cash_usd": -4.547473508864641e-13,
+      "cash_usd": -1.4210854715202004e-14,
       "shares": {
-        "SHY": 25.171563670470807
+        "SHY": 26.401254740473306
       },
-      "nav_usd": 2052.237555326478,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 6.002454018306965,
-      "orders": 3,
-      "last_trade_month": "2026-11"
+      "nav_usd": 2145.101947663456,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 6.102354118207065,
+      "orders": 4,
+      "last_trade_month": "2026-12"
     },
     "VOO SMA200": {
-      "cash_usd": -2.2737367544323206e-13,
+      "cash_usd": -1.4210854715202004e-14,
       "shares": {
-        "SHY": 24.42321835388473
+        "SHY": 25.652909423887234
       },
-      "nav_usd": 1991.224962578723,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 6.082382601374458,
-      "orders": 4,
-      "last_trade_month": "2026-11"
+      "nav_usd": 2084.2988906908377,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 6.182282701274557,
+      "orders": 5,
+      "last_trade_month": "2026-12"
     },
     "SPMO SMA200 Buffer": {
-      "cash_usd": -2.2737367544323206e-13,
+      "cash_usd": -1.4210854715202004e-14,
       "shares": {
-        "SHY": 24.524022785943345
+        "SHY": 25.753713855945847
       },
-      "nav_usd": 1999.4435478014093,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 6.097355298483742,
-      "orders": 4,
-      "last_trade_month": "2026-11"
+      "nav_usd": 2092.4892507956,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 6.197255398383842,
+      "orders": 5,
+      "last_trade_month": "2026-12"
     },
     "VOO DCA": {
       "cash_usd": -1.4210854715202004e-14,
       "shares": {
-        "VOO": 2.994702881978196
+        "VOO": 3.1446467467438244
       },
-      "nav_usd": 2014.9559675343592,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 2.097902097902098,
-      "orders": 2,
-      "last_trade_month": "2026-11"
+      "nav_usd": 2084.554928013175,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 2.197802197802198,
+      "orders": 3,
+      "last_trade_month": "2026-12"
     },
     "SPMO DCA": {
       "cash_usd": -1.4210854715202004e-14,
       "shares": {
-        "SPMO": 15.036441892139813
+        "SPMO": 15.826134806009275
       },
-      "nav_usd": 1900.4558815700352,
-      "deposits_usd": 2100.0,
-      "fees_paid_usd": 2.097902097902098,
-      "orders": 2,
-      "last_trade_month": "2026-11"
+      "nav_usd": 1988.2372722111677,
+      "deposits_usd": 2200.0,
+      "fees_paid_usd": 2.197802197802198,
+      "orders": 3,
+      "last_trade_month": "2026-12"
     }
   }
 }
