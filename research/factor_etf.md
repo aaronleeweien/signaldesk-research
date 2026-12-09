@@ -1,38 +1,38 @@
 # SignalDesk — Institutional-Style Implemented Momentum ETF Report
 
 **Live-history systematic strategy:** SPMO buy-and-hold / monthly accumulation.
-Latest complete US market session: 2026-12-07
+Latest complete US market session: 2026-12-08
 **RESEARCH ONLY; NOT A GUARANTEED OR APPROVED LIVE TRADE.**
 
 ## Actual-ETF price backtest on matched market days, 2016–2026
 
 | Method | Annual return | Worst drawdown | Beta to VOO | Simulated orders | Fees USD |
 |---|---:|---:|---:|---:|---:|
-| VOO DCA | 14.36% | -34.00% | 1.00 | 123 | 14.19 |
-| SPMO DCA | 17.49% | -30.96% | 1.04 | 123 | 14.19 |
-| QQQ DCA | 18.83% | -35.13% | 1.18 | 123 | 14.19 |
-| MTUM DCA | 13.99% | -34.08% | 1.08 | 123 | 14.19 |
-| SPMO/VOO 50-50 | 16.04% | -32.48% | 1.02 | 246 | 29.12 |
-| SPMO-VOO 6M Rotation | 15.94% | -34.00% | 1.03 | 141 | 495.18 |
+| VOO DCA | 14.41% | -34.00% | 1.00 | 123 | 14.19 |
+| SPMO DCA | 17.48% | -30.96% | 1.04 | 123 | 14.19 |
+| QQQ DCA | 18.93% | -35.13% | 1.18 | 123 | 14.19 |
+| MTUM DCA | 14.05% | -34.08% | 1.08 | 123 | 14.19 |
+| SPMO/VOO 50-50 | 16.06% | -32.48% | 1.02 | 246 | 29.12 |
+| SPMO-VOO 6M Rotation | 15.99% | -34.00% | 1.03 | 141 | 495.18 |
 | SPMO Trend + SHY | 13.85% | -20.97% | 0.47 | 138 | 517.43 |
 
 ## Distinct retrospective windows
 
 | Model | 2016–2020 annual % | 2021–2023 annual % | 2024–latest annual % |
 |---|---:|---:|---:|
-| VOO DCA | 16.0 | 9.75 | 16.84 |
-| SPMO DCA | 18.38 | 8.65 | 25.91 |
-| QQQ DCA | 26.68 | 9.7 | 17.59 |
-| MTUM DCA | 20.39 | 0.03 | 20.36 |
-| SPMO/VOO 50-50 | 17.25 | 9.3 | 21.54 |
-| SPMO-VOO 6M Rotation | 15.77 | 8.15 | 24.88 |
-| SPMO Trend + SHY | 15.34 | 5.52 | 20.82 |
+| VOO DCA | 16.0 | 9.75 | 17.0 |
+| SPMO DCA | 18.38 | 8.65 | 25.89 |
+| QQQ DCA | 26.68 | 9.7 | 17.92 |
+| MTUM DCA | 20.39 | 0.03 | 20.57 |
+| SPMO/VOO 50-50 | 17.25 | 9.3 | 21.61 |
+| SPMO-VOO 6M Rotation | 15.77 | 8.15 | 25.05 |
+| SPMO Trend + SHY | 15.34 | 5.52 | 20.8 |
 
 ## Monthly factor-aware risk diagnostics
 
-- SPMO DCA, vs VOO: estimated beta 1.0082, alpha 3.0756%/year, HAC statistic 1.03, bootstrap 90% annual active-return interval [-1.9019, 8.5279]%.
-- SPMO-VOO 6M Rotation, vs VOO: estimated beta 1.027, alpha 1.3987%/year, HAC statistic 0.5927, bootstrap 90% annual active-return interval [-2.4063, 6.0226]%.
-- SPMO Trend + SHY, vs VOO: estimated beta 0.5422, alpha 6.0905%/year, HAC statistic 1.9438, bootstrap 90% annual active-return interval [-6.0894, 4.9571]%.
+- SPMO DCA, vs VOO: estimated beta 1.0087, alpha 3.0257%/year, HAC statistic 1.0085, bootstrap 90% annual active-return interval [-1.9731, 8.4974]%.
+- SPMO-VOO 6M Rotation, vs VOO: estimated beta 1.027, alpha 1.3976%/year, HAC statistic 0.5922, bootstrap 90% annual active-return interval [-2.4063, 6.0226]%.
+- SPMO Trend + SHY, vs VOO: estimated beta 0.5424, alpha 6.0624%/year, HAC statistic 1.9317, bootstrap 90% annual active-return interval [-6.1328, 4.9165]%.
 
 ## Model target exposures for estimated next session (PAPER ONLY)
 
