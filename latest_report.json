@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-10 15:59 UTC",
-  "last_market_session": "2026-12-09",
+  "generated_at_utc": "2026-12-11 17:08 UTC",
+  "last_market_session": "2026-12-10",
   "research_only": true,
   "approved_for_live_trading": false,
   "selected_strategy": "200-day trend",
   "historical_hurdle_passed": false,
   "current_model_position": "CASH",
-  "interpretation": "The chosen model ended USD 1,693.66 below regular VOO investing on the later test period. Its worst percentage fall was 20.3%, versus 24.6% for DCA. The historical hurdle failed; do NOT use this model to replace DCA.",
+  "interpretation": "The chosen model ended USD 1,350.92 below regular VOO investing on the later test period. Its worst percentage fall was 20.3%, versus 24.6% for DCA. The historical hurdle failed; do NOT use this model to replace DCA.",
   "assumptions": {
     "initial_usd": 2000.0,
     "monthly_contribution_usd": 100.0,
@@ -17,7 +17,7 @@
   },
   "development": {
     "DCA": {
-      "end": 31190.19,
+      "end": 31190.18,
       "deposited": 12700.0,
       "annual": 16.22,
       "drawdown": -34.0,
@@ -44,7 +44,7 @@
       "cost": 135.16
     },
     "6-month momentum": {
-      "end": 19114.06,
+      "end": 19114.05,
       "deposited": 12700.0,
       "annual": 7.82,
       "drawdown": -23.4,
@@ -53,7 +53,7 @@
       "cost": 239.51
     },
     "20-day breakout": {
-      "end": 16275.25,
+      "end": 16275.28,
       "deposited": 12700.0,
       "annual": 3.66,
       "drawdown": -14.59,
@@ -64,16 +64,16 @@
   },
   "holdout": {
     "DCA": {
-      "end": 11797.63,
+      "end": 11454.9,
       "deposited": 7900.0,
-      "annual": 10.29,
+      "annual": 9.63,
       "drawdown": -24.56,
-      "sharpe": 0.655,
+      "sharpe": 0.619,
       "orders": 60,
       "cost": 7.89
     },
     "200-day trend": {
-      "end": 10103.97,
+      "end": 10103.98,
       "deposited": 7900.0,
       "annual": 6.08,
       "drawdown": -20.26,
@@ -82,16 +82,16 @@
       "cost": 142.9
     },
     "10-month trend": {
-      "end": 9238.56,
+      "end": 8970.17,
       "deposited": 7900.0,
-      "annual": 2.62,
+      "annual": 2.01,
       "drawdown": -26.71,
-      "sharpe": 0.27,
+      "sharpe": 0.221,
       "orders": 59,
       "cost": 58.77
     },
     "6-month momentum": {
-      "end": 10049.75,
+      "end": 10049.76,
       "deposited": 7900.0,
       "annual": 5.79,
       "drawdown": -17.68,
@@ -102,9 +102,9 @@
     "20-day breakout": {
       "end": 9570.35,
       "deposited": 7900.0,
-      "annual": 5.33,
+      "annual": 5.32,
       "drawdown": -10.99,
-      "sharpe": 0.717,
+      "sharpe": 0.716,
       "orders": 84,
       "cost": 324.36
     }
@@ -113,20 +113,20 @@
     {
       "cost_bps": 0,
       "model_annual_return_pct": 6.83,
-      "dca_annual_return_pct": 10.34,
-      "model_minus_dca_final_usd": -1520.0100000000002
+      "dca_annual_return_pct": 9.68,
+      "model_minus_dca_final_usd": -1176.9400000000005
     },
     {
       "cost_bps": 10,
       "model_annual_return_pct": 6.08,
-      "dca_annual_return_pct": 10.29,
-      "model_minus_dca_final_usd": -1693.6599999999999
+      "dca_annual_return_pct": 9.63,
+      "model_minus_dca_final_usd": -1350.92
     },
     {
       "cost_bps": 30,
       "model_annual_return_pct": 4.59,
-      "dca_annual_return_pct": 10.19,
-      "model_minus_dca_final_usd": -2027.33
+      "dca_annual_return_pct": 9.53,
+      "model_minus_dca_final_usd": -1685.2699999999986
     }
   ]
 }

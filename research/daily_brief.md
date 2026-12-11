@@ -1,6 +1,6 @@
 # SignalDesk | Investment Research Desk
 
-US market close: 2026-12-09
+US market close: 2026-12-10
 
 **VOO remains the default; investigate only a few clearly defined alternatives.**
 
@@ -22,19 +22,19 @@ No independently verified 3–6-month excess-return advantage is established for
 
 - The last fiscal-year revenue changed +60.1%; annual free cash flow changed +436.8% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 7.89 billion USD; historical FCF yield: +1.7%. [S1][S2]
+- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.07 billion USD; historical FCF yield: +1.7%. [S1][S2]
 
-- Screened forward price/earnings multiple: 49.9 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 51.1 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 81.7 million USD; reported long-term-debt tag: unavailable. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
-- The stock's preceding one-year price return exceeded VOO by +159.7 percentage points as of 2026-12-09. This historical period is not a 3–6-month forecast. [S2]
+- The stock's preceding one-year price return exceeded VOO by +141.8 percentage points as of 2026-12-10. This historical period is not a 3–6-month forecast. [S2]
 
 ### Economic and price mechanism
 
 KNSA has reported business fundamentals, but an investable 3–6-month edge requires an earnings surprise beyond what investors currently expect. The retrieved evidence does not establish that surprise.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 46.5% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.2% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** Investors can already have priced in the reported business improvement; market returns depend on changes in expectations, not only growing revenue.
 
@@ -52,17 +52,9 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-10T16:02:10.180579+00:00
+News monitoring timestamp: 2026-12-11T17:09:36.935859+00:00
 
-**2026-12-09 · Yahoo Finance:** ARCALYST Sales, Raised Guidance Lift Kiniksa Pharmaceuticals Shares
-
-Conditional economic path: If this reflects real changes in customer spending, it could change future sales and cash generation.
-
-Alternative reading: A strong headline may describe an already expected development, or orders that are not yet profitable.
-
-Evidence needed before treating this as fact: Compare the next reported sales and customer guidance with the previous filing and market expectations.
-
-Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsUnE0UUJ0ZFRzbHVKWDk3WkpTTTZabmlEVnBfbzZPSmkyUzZMcnQ3QnFsTVl6dVcxZWh5M2RoeWlHRVo0bzFYaXZQVVVfZGlhQ0p5QmlyQ05FTndPV1I1dUxDclVwcDlaWmJvaEVvWlN3OTg1cXFmbG0wdnJPVDJGV2ZWZ3ZqellzMUpUWHZXV2xkcGo?oc=5
+No representative verified narrative sample was available; no sentiment score was invented.
 
 ### Evidence audit and research gaps
 
@@ -100,17 +92,17 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 
 - [S11] 8-K read passages, filed 2026-10-27: https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-20261027x8k.htm
 
-- [S12] News-index headline · GlobeNewswire · 2026-12-10: https://news.google.com/rss/articles/CBMimgJBVV95cUxOTFdqRG9YWVhWT3pvOEVDbHpKSGEzTXh2WG5rU2t0YjA0Vi1QWnkwSzZLSTZaWVNNejRJS3dfMFViWkhlNm9JNkNMdF94bEpYcUo2QWZ3b3NnYU1CWW42T2N6MVN1YjRyZE16akszT1VIT2RJb3J5QWZjYUl6b1hmMlRiVHJ4OG1QZk5kWG4wTkxrVFFPdGRmRlJoMTc0cEJwMVZlZWJXZkU4T01RMzlOWFpLZXFqWHRpR2pxQjNGWXMxQ1o1NnhibExZd2VpbTFrMS1YTklRQ3lUXzI0TmJlLXhSbzAwSmJ1YUxqekUzTTlrUEJiUVB4S0F5VWNpZnFrUWxCVkZNT0NJb3RTZ0NLcW1JeHRsWkVmdkE?oc=5
+- [S12] News-index headline · Quantisnow · 2026-12-11: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0xnREhqc0g1Ql93TXljcV9EWnVxbUI5VVgwVFJTUGZvYU4tX20yb2dkcEJBRmZMSGo3c196MDlRUWxLTDFKeUhiSnJma3FUTlUzMzlfZlF0ck1XQTlvbnA1U29oZUJiWTB6UkVreEhGc0d2STVPaEhsdUxZUUxSOF9kY25VYnpKUFlEQTJheS1ubDRLN051T3c5cHNETzJtZ1RmM2RoRy0?oc=5
 
-- [S13] News-index headline · StockTitan · 2026-12-10: https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGdTaEQ5Yy1fTG01aDM1LXRfcU5oMW1LNjNidHBoUUNGblZVT05rNVduXzdsTWtwSkJ6Smk5S19OWnlFUjdZZ0VnU1EzWVdmRXpqeHMzY2hzMmdEVjRUUjY5WEVuSEFHd0hreTJtc25nbU5ITWt1cFF1YTZfR0U2aVk4WUZPR0dJd1BCUnhfUmRsOFpzellZOVotMU1iQTRhUGlwMWxnYVcyN1RfRGNtYm93WFRQWVY5VHc?oc=5
+- [S13] News-index headline · Investing.com India · 2026-12-11: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1ZSaVNNVXFJckpqRmpqSUQyT0I4elkwdzUtMktQcTk2RmhmX3FFVUdYaWZQM0xzZ2tFWTNiVUIxclpsQnMydTQwQXdwVUx5Y2hHNFZUdFlIcVVTMFREWjJBd2xrcEVOLUZEY0NQdjU0b2V0c21uUTFUODVXa0ZGNEJSWExxbk5EVWNhcWtkX2VMQ0paMXpBTk5leVdOTlVCeEQxSDYzYmxfVzVUengzMFdhRmV5bjVmVlJJUG5Tbk1hZXRWazh4T1Foend4REdoN1E?oc=5
 
-- [S14] News-index headline · Yahoo Finance Australia · 2026-12-10: https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYbHFZLW1zWVltSkdMR1FfTkFWQnRuWWNZMnl5MlFVSWtHdHU0TGpnV04wMU5MYUR1VVhRZWRQVFVZNzlSdktMNUMxQkl6bzExSEE?oc=5
+- [S14] News-index headline · GuruFocus · 2026-12-10: https://news.google.com/rss/articles/CBMivgFBVV95cUxNRk94ZFB1bHAzdmJxb2JqZFVSZVQ1OVhFZ29QSWt6S3p2OTVMaUhqeFBkQkhYcUZQR1ZaMlgyWjNudlZQYmJ4RUdtYk9MSWQ0V0VBdnlGajhqZk5iQVlabWZxRnhwaEpFWW5HRE10N193a2dNVEpzbTczRG5ZdS05N21lLUZxa0g1VEhIcmNVb2I5LXBuSUlQNUg5VXlWcDM0Z3d0VGVXUU14MEk2T3l4RmpJSWhRRkJkSnNTQV9n?oc=5
 
-- [S15] News-index headline · Yahoo! Finance Canada · 2026-12-10: https://news.google.com/rss/articles/CBMiUkFVX3lxTE41RFI5aF9vSTFuN0dudGpiZXRrZHVqZjlkWGZrak51OGR5SmgwX0NHaUlPaWtnWHVMVFR3YThRdTJKSHJtSjlEYU9sYTJhS0w5OEE?oc=5
+- [S15] News-index headline · MarketBeat · 2026-12-10: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHNtdF9HdHdTcGN6Rk1VcXlfM3BIRG42RHRzQWpZVG1OVmpSR3VCOXMwTmZmRVFlX29RV25HcHFTOEZ3aXRpMHdRbGlaMlZ5Wml6clBqa2VNMFhOMVhWT0Flc3JrNkduTXhBYnZXMmxiYnlZUVd5T0wtT0cyRkViMlJ2THdjaXctT3dhTXNadkF2Y2Y1bVB5dzRZS1RPeG5UbHZtWGRqUU1OSF9YSHpjSWpTUk14cUU3bno0Vjd5Q0RsU0xDSzF2Um1VdnZSYXFTMzdGMFpSVXhBNXM?oc=5
 
-- [S16] News-index headline · Yahoo Finance · 2026-12-09: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsUnE0UUJ0ZFRzbHVKWDk3WkpTTTZabmlEVnBfbzZPSmkyUzZMcnQ3QnFsTVl6dVcxZWh5M2RoeWlHRVo0bzFYaXZQVVVfZGlhQ0p5QmlyQ05FTndPV1I1dUxDclVwcDlaWmJvaEVvWlN3OTg1cXFmbG0wdnJPVDJGV2ZWZ3ZqellzMUpUWHZXV2xkcGo?oc=5
+- [S16] News-index headline · GlobeNewswire · 2026-12-10: https://news.google.com/rss/articles/CBMimgJBVV95cUxOTFdqRG9YWVhWT3pvOEVDbHpKSGEzTXh2WG5rU2t0YjA0Vi1QWnkwSzZLSTZaWVNNejRJS3dfMFViWkhlNm9JNkNMdF94bEpYcUo2QWZ3b3NnYU1CWW42T2N6MVN1YjRyZE16akszT1VIT2RJb3J5QWZjYUl6b1hmMlRiVHJ4OG1QZk5kWG4wTkxrVFFPdGRmRlJoMTc0cEJwMVZlZWJXZkU4T01RMzlOWFpLZXFqWHRpR2pxQjNGWXMxQ1o1NnhibExZd2VpbTFrMS1YTklRQ3lUXzI0TmJlLXhSbzAwSmJ1YUxqekUzTTlrUEJiUVB4S0F5VWNpZnFrUWxCVkZNT0NJb3RTZ0NLcW1JeHRsWkVmdkE?oc=5
 
-- [S17] News-index headline · Investing.com UK · 2026-12-09: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUktZZk0yTEZhLXFEY09xblNLV0ZXRmVtYWFNQVFVVGpWU3lUcThzWUd3eXYzZGd4REtGMDdFTTNRZzl2Zi1DUUpCa21vMkJSbEZSVEt2SFpERDNEZEN1Y2FWV3lqeHVPR3VoTFFoSUoza0thb1VvYlpQQWV1Nnc4S3dsNTNVWUN3MnN1RUpwMmZEcUw2Qmt2Y2xITjlGTnU0Z3R0eWdxcGZqU1BkUU9Sc21Pc2cyZGstVkcxNi1LaVJDMF81ZVZGVW84Rlh4R1RnOWp6TkRXZ21VRE44eC13SlJ3bHhhOC11eFdNWmp1dl92X1E?oc=5
+- [S17] News-index headline · StockTitan · 2026-12-10: https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGdTaEQ5Yy1fTG01aDM1LXRfcU5oMW1LNjNidHBoUUNGblZVT05rNVduXzdsTWtwSkJ6Smk5S19OWnlFUjdZZ0VnU1EzWVdmRXpqeHMzY2hzMmdEVjRUUjY5WEVuSEFHd0hreTJtc25nbU5ITWt1cFF1YTZfR0U2aVk4WUZPR0dJd1BCUnhfUmRsOFpzellZOVotMU1iQTRhUGlwMWxnYVcyN1RfRGNtYm93WFRQWVY5VHc?oc=5
 
 ## 2. CROX — CROCS, INC.
 
@@ -122,19 +114,19 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 
 - The last fiscal-year revenue changed -1.5%; annual free cash flow changed -28.6% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.94 billion USD; historical FCF yield: +9.5%. [S1][S2]
+- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 7.24 billion USD; historical FCF yield: +9.1%. [S1][S2]
 
-- Screened forward price/earnings multiple: 9.4 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 9.8 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 163.5 million USD; reported long-term-debt tag: 1.29 billion USD. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
-- The stock's preceding one-year price return exceeded VOO by +74.4 percentage points as of 2026-12-09. This historical period is not a 3–6-month forecast. [S2]
+- The stock's preceding one-year price return exceeded VOO by +75.1 percentage points as of 2026-12-10. This historical period is not a 3–6-month forecast. [S2]
 
 ### Economic and price mechanism
 
 CROX is a potential earnings-recovery candidate, not an established growth winner: reported sales declined. A recovery could surprise investors, but the reported annual cash flow cannot prove when it will occur.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 0.2% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 1.2% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** A cyclical high in margins or cash flow could reverse before the market's expected recovery. Historical profitability may therefore overstate value.
 
@@ -152,9 +144,27 @@ CROX is a potential earnings-recovery candidate, not an established growth winne
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-10T16:02:10.180579+00:00
+News monitoring timestamp: 2026-12-11T17:09:36.935859+00:00
 
-No representative verified narrative sample was available; no sentiment score was invented.
+**2026-12-07 · kalkine.ca:** Why Is Crocs (NASDAQ:CROX) Trading Softer on Friday Even After Its Outlook Was Lifted, With a 12.03 Multiple?
+
+Conditional economic path: If this reflects real changes in customer spending, it could change future sales and cash generation.
+
+Alternative reading: A strong headline may describe an already expected development, or orders that are not yet profitable.
+
+Evidence needed before treating this as fact: Compare the next reported sales and customer guidance with the previous filing and market expectations.
+
+Coverage URL: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORUNnWVpKcnowRkFhWWF5dl9MaG9BSkJkS2h0bGpoTVgtRmtua0k4UGw4b01RblJuakJaMG1hZEpjZWp3RC1pUDZhLXc0OGRWelhFLU9CejViNmgzRk9IdnZtWUtKOGxweVJpVTY2d3I0WXdqT1Fub1dTV2h6Y0IxTVBrb0ZHT0NNRVVxTkhQX2p3dXpVUjN6RVBUSG0taldMbEl1X0I5LTRjUGNfMXIwYWVuUHBfUWl1dTRGRlAwR2FUb1ZscWdETWdydzNybjM0X1E?oc=5
+
+**2026-12-07 · kalkine.ca:** Top 5 Apparel, Footwear and Home Brands Trading Near Highs at Modest Multiples: Levi Strauss (NYSE:LEVI), Columbia Sportswear (NASDAQ:COLM), Crocs (NASDAQ:CROX), Wolverine World Wide (NYSE:WWW), Standard Motor 
+
+Conditional economic path: A lasting competitive change could alter future demand or the prices the company can charge.
+
+Alternative reading: A competitor announcement does not itself prove customers will switch.
+
+Evidence needed before treating this as fact: Look for customer wins, product economics and margin changes in company filings.
+
+Coverage URL: https://news.google.com/rss/articles/CBMihwNBVV95cUxQVmxLSDVycmdsNkZkOEtoTmN6V0VDYTBfLTRGdDJpX0lCOWlvYVBmeVphMk1iSnZDdkx1OUx1ME5INEtzQjlvMVZTQ2wzek5MMUN5VTVzU2VsaGgxUUpHTElSdU55aHJ0eDRtMFNKSlR5dVZPSlpzdkRlYUdQeHlhR05lRkdEMUIzR0kwM3pwVVltRVlabS11YnktVmFidHNCS0I1anFxbnlsYWdYMmdXdGxQaXU1ZE9kR3k3QngxU2FZN0JySDJCWGRtZFRSRGxCVHRhcmVpaDFqaGhZeDRaaDFTYTJGdzRySU1pdmRnaGx4QUxudl85Q0QtT0d1a2NRT3RvY0NhRmFUN0xXOGZTZXlFY20xNTFpWmZJSGMzLWktczRJckdlYk80V2M2aG5kYnQyUXJuSzVuS1V2TExKU2JmeXJVSHQxb2g1SzVEbk4tZHdham00aDFHN0hxM1pkMlgzZUZoajU3SFRUckRmLVR5UUNEcDFDbUZsZnJvd0h2aFl3TEp3?oc=5
 
 ### Evidence audit and research gaps
 
@@ -166,7 +176,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 0; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 6; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -191,6 +201,18 @@ No representative verified narrative sample was available; no sentiment score wa
 - [S10] 10-Q read passages, filed 2026-10-29: https://www.sec.gov/Archives/edgar/data/1334036/000133403626000060/crox-20260930.htm
 
 - [S11] 8-K read passages, filed 2026-12-09: https://www.sec.gov/Archives/edgar/data/1334036/000133403626000061/crox-20261209.htm
+
+- [S12] News-index headline · Yahoo Finance · 2026-12-11: https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmJpM2RZb3pMeTFBcTFHUXN0TklJWVdyTEFXbl9hemdpRkFyeDYzRjBIekgtVi1RYm5yTlR5Nzk5bHZhU1ZpSlI4c1pLT0ZjV2ZhamV1cEZOSk9qakJPTDlsMWMyQ1ZTdV9SUzhjZWpqRmpJMld0U01oTFlXU25nY0tRb05OejBsaVhsbFpVX1FDeENrQldSajlBVDFQZng2?oc=5
+
+- [S13] News-index headline · MarketBeat · 2026-12-10: https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlFGLXBHenFXVkl3S08wR1FSS2ZXY2xEVVhVTkdxVktHajlPRS1Sc1VreDllVGE2RnN3VVNLWmtEMzRDSDREV01fY1hzSXFpV1BVTjZNbU1neGI4UUgzSFJTRVpqc0Nfd2Y3bGZIOTVuNGZKckZkR0M2Z3RoWXVVYjJlYVlYaFhhdFRYY0lBcUJweGdBeDNnVHg0QjZudXlHTlR4dUhvUElUa1ZV?oc=5
+
+- [S14] News-index headline · Quantisnow · 2026-12-09: https://news.google.com/rss/articles/CBMikwFBVV95cUxNX243RTliemF4cHlYd0VtenJPN3ZXSmJQYW94QkFjdVFmOE1FUWRhZGNTTUhQUkcwSXRzWUpFVFJLZHVaV3NEY0tIQUFmZFJ3SGNXa3NzM05sWFYtaVZIYk9jQlc2akRuSXo5QUpmVlF6Z0pOX19YUDV5Z0NYUnBIWUVRejNJT0dfTUN4TlpFQjRzYWs?oc=5
+
+- [S15] News-index headline · StockTitan · 2026-12-08: https://news.google.com/rss/articles/CBMijwFBVV95cUxObXZxUXFjZXV3SS01U3g2Qjd2a1lVcUVmSVlYRlVtRWhGcFQ5X1pLaWZFVTFreUZEbklwNE4wOHBINjhRWEVlNFpjY040WFpFYmRoXzJ3T25qVnVnckRSaHdYR2xQcjZmMHpnbUx6Zk44a2VGQmRQSll5cllZWFFXcVJzLVVsdTZvcVlPOGYtdw?oc=5
+
+- [S16] News-index headline · kalkine.ca · 2026-12-07: https://news.google.com/rss/articles/CBMi0gFBVV95cUxORUNnWVpKcnowRkFhWWF5dl9MaG9BSkJkS2h0bGpoTVgtRmtua0k4UGw4b01RblJuakJaMG1hZEpjZWp3RC1pUDZhLXc0OGRWelhFLU9CejViNmgzRk9IdnZtWUtKOGxweVJpVTY2d3I0WXdqT1Fub1dTV2h6Y0IxTVBrb0ZHT0NNRVVxTkhQX2p3dXpVUjN6RVBUSG0taldMbEl1X0I5LTRjUGNfMXIwYWVuUHBfUWl1dTRGRlAwR2FUb1ZscWdETWdydzNybjM0X1E?oc=5
+
+- [S17] News-index headline · kalkine.ca · 2026-12-07: https://news.google.com/rss/articles/CBMihwNBVV95cUxQVmxLSDVycmdsNkZkOEtoTmN6V0VDYTBfLTRGdDJpX0lCOWlvYVBmeVphMk1iSnZDdkx1OUx1ME5INEtzQjlvMVZTQ2wzek5MMUN5VTVzU2VsaGgxUUpHTElSdU55aHJ0eDRtMFNKSlR5dVZPSlpzdkRlYUdQeHlhR05lRkdEMUIzR0kwM3pwVVltRVlabS11YnktVmFidHNCS0I1anFxbnlsYWdYMmdXdGxQaXU1ZE9kR3k3QngxU2FZN0JySDJCWGRtZFRSRGxCVHRhcmVpaDFqaGhZeDRaaDFTYTJGdzRySU1pdmRnaGx4QUxudl85Q0QtT0d1a2NRT3RvY0NhRmFUN0xXOGZTZXlFY20xNTFpWmZJSGMzLWktczRJckdlYk80V2M2aG5kYnQyUXJuSzVuS1V2TExKU2JmeXJVSHQxb2g1SzVEbk4tZHdham00aDFHN0hxM1pkMlgzZUZoajU3SFRUckRmLVR5UUNEcDFDbUZsZnJvd0h2aFl3TEp3?oc=5
 
 ## Method and limits
 
