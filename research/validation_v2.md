@@ -1,7 +1,7 @@
 # SignalDesk Objective Strategy Validation — Protocol V2
 
 **Status: REJECT LIVE TRADING; RESEARCH/PAPER ONLY**
-Market close: 2026-12-10
+Market close: 2026-12-11
 
 **Important:** These historical windows have already been inspected. They are NOT clean unseen out-of-sample data.
 
@@ -9,13 +9,13 @@ Market close: 2026-12-10
 
 | Strategy | 2017–21 annual % | 2022+ annual % | 2022+ drawdown % | 2022+ orders/year | 2022+ annual after 30bps % |
 |---|---:|---:|---:|---:|---:|
-| Daily Breakout Top2 | 8.25 | 3.41 | -24.17 | 83.7 | -1.39 |
-| SPMO SMA200 | 12.62 | 9.46 | -26.9 | 25.7 | 6.3 |
-| VOO SMA200 | 12.7 | 5.28 | -23.33 | 25.1 | 2.4 |
-| SPMO SMA200 Buffer | 15.79 | 9.73 | -27.69 | 17.2 | 8.48 |
-| VOO DCA | 18.19 | 9.63 | -24.56 | 12.2 | — |
-| SPMO DCA | 20.16 | 15.05 | -26.82 | 12.2 | — |
-| QQQ DCA | 28.12 | 10.37 | -34.88 | 12.2 | — |
+| Daily Breakout Top2 | 8.25 | 3.35 | -24.38 | 83.7 | -1.44 |
+| SPMO SMA200 | 12.62 | 9.49 | -26.9 | 25.7 | 6.33 |
+| VOO SMA200 | 12.7 | 5.3 | -23.33 | 25.1 | 2.43 |
+| SPMO SMA200 Buffer | 15.79 | 9.75 | -27.69 | 17.2 | 8.5 |
+| VOO DCA | 18.19 | 9.68 | -24.56 | 12.2 | — |
+| SPMO DCA | 20.16 | 15.14 | -26.82 | 12.2 | — |
+| QQQ DCA | 28.12 | 10.64 | -34.88 | 12.2 | — |
 
 ## Objective strategy gates
 At least VOO and SPMO net returns, drawdown controls, low turnover, 30bps cost stress and bootstrap confidence must pass before further consideration.
