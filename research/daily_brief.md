@@ -10,7 +10,7 @@ We keep a diversified VOO base. Today we concentrate on a few public-company and
 
 No independently verified 3–6-month excess-return advantage is established for these candidates. Keep VOO as the default; do not switch solely on price screens or headlines.
 
-**Research status:** 0 of 2 candidates had a complete two-pass AI investigation. All candidates receive automated source-bounded financial assessment. An absence of AI review or verified forward expectations is not concealed.
+**Research status:** 0 of 3 candidates had a complete two-pass AI investigation. All candidates receive automated source-bounded financial assessment. An absence of AI review or verified forward expectations is not concealed.
 
 ## 1. KNSA — Kiniksa Pharmaceuticals International, plc
 
@@ -22,9 +22,9 @@ No independently verified 3–6-month excess-return advantage is established for
 
 - The last fiscal-year revenue changed +60.1%; annual free cash flow changed +436.8% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.24 billion USD; historical FCF yield: +1.7%. [S1][S2]
+- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.17 billion USD; historical FCF yield: +1.7%. [S1][S2]
 
-- Screened forward price/earnings multiple: 52.2 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 52.5 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 81.7 million USD; reported long-term-debt tag: unavailable. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
@@ -34,7 +34,7 @@ No independently verified 3–6-month excess-return advantage is established for
 
 KNSA has reported business fundamentals, but an investable 3–6-month edge requires an earnings surprise beyond what investors currently expect. The retrieved evidence does not establish that surprise.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.9% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.6% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** Investors can already have priced in the reported business improvement; market returns depend on changes in expectations, not only growing revenue.
 
@@ -52,7 +52,17 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-15T20:54:29.292610+00:00
+News monitoring timestamp: 2026-12-16T12:54:53.609202+00:00
+
+**2026-12-14 · TradingView:** Weekly Recap: Kiniksa licenses NLRP3 drugs and expects $220-$230 million in 2026 expenses
+
+Conditional economic path: Changes in selling prices or operating costs affect the fraction of sales that becomes profit and cash.
+
+Alternative reading: A temporary price or cost improvement may disappear when conditions normalize.
+
+Evidence needed before treating this as fact: Check reported operating margins, cash conversion and the reasons for changes.
+
+Coverage URL: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUNiZ0VYbDQtaTQydnFEZTdSXzQ3bHhJcnU5RVhsejlqbFJHeFdON3RJZ0RiUWNUTGhwUkFRWXhNd0xTMjBVS25TUzk0RzBnTS1iRHBEMFhCQVBRT3NhU0JkVWNQbURwYzZhTWg2UE5uQXY4MEpiY1JsenN0WG9adHdrbnQxYWhUbkRXeDZuVTJBVXl5aWMtN1poTUVwZ241TktZWGhXNUltaVhvdHpValpJQnpKb3lJZGNUZnAwQ3JVSFVsUkl6NWU5V29HSnlSWUtYWHlkNDVFTGdDQXAzZW1R?oc=5
 
 **2026-12-09 · Yahoo Finance:** ARCALYST Sales, Raised Guidance Lift Kiniksa Pharmaceuticals Shares
 
@@ -74,7 +84,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 6; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 5; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -100,7 +110,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 
 - [S11] 8-K read passages, filed 2026-10-27: https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-20261027x8k.htm
 
-- [S12] News-index headline · Yahoo! Finance Canada · 2026-12-12: https://news.google.com/rss/articles/CBMiUkFVX3lxTE41RFI5aF9vSTFuN0dudGpiZXRrZHVqZjlkWGZrak51OGR5SmgwX0NHaUlPaWtnWHVMVFR3YThRdTJKSHJtSjlEYU9sYTJhS0w5OEE?oc=5
+- [S12] News-index headline · TradingView · 2026-12-14: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZUNiZ0VYbDQtaTQydnFEZTdSXzQ3bHhJcnU5RVhsejlqbFJHeFdON3RJZ0RiUWNUTGhwUkFRWXhNd0xTMjBVS25TUzk0RzBnTS1iRHBEMFhCQVBRT3NhU0JkVWNQbURwYzZhTWg2UE5uQXY4MEpiY1JsenN0WG9adHdrbnQxYWhUbkRXeDZuVTJBVXl5aWMtN1poTUVwZ241TktZWGhXNUltaVhvdHpValpJQnpKb3lJZGNUZnAwQ3JVSFVsUkl6NWU5V29HSnlSWUtYWHlkNDVFTGdDQXAzZW1R?oc=5
 
 - [S13] News-index headline · www.marketscreener.com · 2026-12-10: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY1U2VmJJWVJIR2o0Ymk2TXY0VjY4VmFLajN2eEVWMXdTWmFuWW40cEZCUl9kTF8tY2p5OHBfYXE2NlgtNWx6d0lhUEZHeVdnUkxwOUU1V29LcFVkaXV2WkVoem92RUVtVnpBdEZNVk9iLW9VTlduRVJKU1BxQUFaX0xrZVJadjY2ZUthU0ZJWTRZaWl1b1BXUjJKNGpyZFUyTV9pd003SUdXWmdvY3Z1TEZMVlZ3WlgxNlI4enBWYzZES1JxajFmalpXaEUzd2RmaWZabkN2NjBVUVVwaFV0S3oxdUk?oc=5
 
@@ -109,8 +119,6 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 - [S15] News-index headline · Yahoo Finance · 2026-12-10: https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmducTd4Q05WQ1lsTThheXFPWGx1a1p5Y1VyallCTTB2SlJyYk1jQW9Eb1NyTU5NSm9qQnd5SjVGLTkyLThhYl9KX1dnOWJEcDYweHVUZTdqVzdlUll0Uk56bExVc2dHS21nWW10Mjl5RGRlTkdkNG9OOG1qcUgzLVI2QWpKTUx6QnZWMzlkMGlHY1BYdW8yNEJ1ZmtyMXprUjdjZTNQRE9ZS0RTQzJUbQ?oc=5
 
 - [S16] News-index headline · Yahoo Finance · 2026-12-09: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsUnE0UUJ0ZFRzbHVKWDk3WkpTTTZabmlEVnBfbzZPSmkyUzZMcnQ3QnFsTVl6dVcxZWh5M2RoeWlHRVo0bzFYaXZQVVVfZGlhQ0p5QmlyQ05FTndPV1I1dUxDclVwcDlaWmJvaEVvWlN3OTg1cXFmbG0wdnJPVDJGV2ZWZ3ZqellzMUpUWHZXV2xkcGo?oc=5
-
-- [S17] News-index headline · StockTitan · 2026-12-08: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkpsNkZIdUowb2hvZ2NueC13YWpLVWpya3ZQa3ExQi0xU1RMTEpTZWcxMGtiNEN3M1V6ODJQNGJCZ29lUkZrTmdsSWFtSG5WblR5WXBJZHZtSV96Y0p0RnI4bGF4RUwyQ2dPdjJxTFhIcl9QdDJYc0o0OHJNTU1VRm9nTlZJXzZaVVRJZDM5M19aT3RfU1BCa25iLXdra1lNZGF5MWU0b19yV2NvOFp1UmdmWk1fRU9oX3ZXVUdGczdkLU9kTHpKck5ySQ?oc=5
 
 ## 2. CROX — CROCS, INC.
 
@@ -122,7 +130,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsU
 
 - The last fiscal-year revenue changed -1.5%; annual free cash flow changed -28.6% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.51 billion USD; historical FCF yield: +10.1%. [S1][S2]
+- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.50 billion USD; historical FCF yield: +10.1%. [S1][S2]
 
 - Screened forward price/earnings multiple: 8.8 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
@@ -152,17 +160,9 @@ CROX is a potential earnings-recovery candidate, not an established growth winne
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-15T20:54:29.292610+00:00
+News monitoring timestamp: 2026-12-16T12:54:53.609202+00:00
 
-**2026-12-11 · Yahoo Finance:** Crocs (CROX) Could Be 90% Undervalued As It Extends Its $1.5b Credit Facility
-
-Conditional economic path: Borrowing costs or capital allocation can affect how much future cash ultimately belongs to shareholders.
-
-Alternative reading: Higher dividends or buybacks can be funded by debt and are not automatically value creation.
-
-Evidence needed before treating this as fact: Check the balance sheet, debt maturities and cash available after capital spending.
-
-Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxONkJLLWl4RUZ2NWZzaEJaSDZhYTBoUk00REZucGpWT1dVNjhxZ3YxRno0U0liQmhXTFBCNUVUNzhLRW5aVjNXTktocHJXVFliQWFNaWRoUHJ2aXZzWldrbkttS2IxSE5NNmpIeThER21nRjRrelpCQ3V6X24tLVl5aHVhRm9Lc3BBLWE5UDZPZE5qa2lDUnF6UjJqTFM?oc=5
+No representative verified narrative sample was available; no sentiment score was invented.
 
 ### Evidence audit and research gaps
 
@@ -208,9 +208,61 @@ Coverage URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxONkJLLWl4RUZ2N
 
 - [S15] News-index headline · Kalkine Media · 2026-12-14: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGVwZGJSc3BjeDMxY0FLUlhFalRLZ1BIczlzQzBRWmlHNThrNEVwNTROeVZmMmlyNWxkSWpKeWZKUXNXZjRsSEt5TW9yRHRtc1FtVHc2bUMtbW5NUVJjNE0zVEdkTGp5Y1R0WEJjQkxfM1RPVnItT3RhQ1ZvTnBpWk1tdHcyTEdIckpPb255a2dvb1RmN3ZBaXZ6bmhHNjRmNlM4d0tKcFFXZGdRTUNaYm9zVDV3WlRYTjg1ZjByMVpDWjA?oc=5
 
-- [S16] News-index headline · Simply Wall St · 2026-12-12: https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVhXNnp6X2lvUlY2WVlvaGZqcUZSanF2U3JkT2YzQXpoR0dkMzlISWZ5emVTRzVaYkc3aDFRall1NXpfUVNldEFxU3JicWVDTnRsOXJiQ25QVVQ2R205RWl2LWJOT0drUEhNUUw3RVgta1FfVzhXQVhiU3RqdFRNdHJqVnIyUXA1RjRQa0ZXNzF2SU9fSU1VSFVNSkstSlIxQlNkaWVpNDlWcDVJSEhXUXUzeGtLa2VCZElYM3RxXzdfbjRwOGRRTVN4VTlHZw?oc=5
+- [S16] News-index headline · MarketBeat · 2026-12-12: https://news.google.com/rss/articles/CBMiekFVX3lxTE1rcWJ3ZW9EYWhldVFGOFNBeGF6OTQ0ZDYzVkI5WjZiZ0RENEVQYjRnSGpHeHVRLTcwTUEzdFg1a1J1WHZJZWNEZnZWM1g1V2lfZFdPa19RRV9UY0ptVTFBMUwybkFGTTJKenJUTk01Wjd3MGwzaXJTcWVB?oc=5
 
-- [S17] News-index headline · Yahoo Finance · 2026-12-11: https://news.google.com/rss/articles/CBMinAFBVV95cUxONkJLLWl4RUZ2NWZzaEJaSDZhYTBoUk00REZucGpWT1dVNjhxZ3YxRno0U0liQmhXTFBCNUVUNzhLRW5aVjNXTktocHJXVFliQWFNaWRoUHJ2aXZzWldrbkttS2IxSE5NNmpIeThER21nRjRrelpCQ3V6X24tLVl5aHVhRm9Lc3BBLWE5UDZPZE5qa2lDUnF6UjJqTFM?oc=5
+- [S17] News-index headline · Simply Wall St · 2026-12-12: https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVhXNnp6X2lvUlY2WVlvaGZqcUZSanF2U3JkT2YzQXpoR0dkMzlISWZ5emVTRzVaYkc3aDFRall1NXpfUVNldEFxU3JicWVDTnRsOXJiQ25QVVQ2R205RWl2LWJOT0drUEhNUUw3RVgta1FfVzhXQVhiU3RqdFRNdHJqVnIyUXA1RjRQa0ZXNzF2SU9fSU1VSFVNSkstSlIxQlNkaWVpNDlWcDVJSEhXUXUzeGtLa2VCZElYM3RxXzdfbjRwOGRRTVN4VTlHZw?oc=5
+
+## 3. GLD — Physical gold
+
+**3–6-month decision:** NO SWITCH FROM VOO for 3–6-month outperformance; diversification is a separate investment decision.
+
+**Evidence completeness:** PARTIAL — fund prices quantified; future drivers and valuation not independently resolved
+
+### What the recorded data actually establish
+
+- Adjusted ETF-price return through 2026-12-14: three months -14.9%, six months -15.4%. [S2]
+
+- Six-month adjusted ETF-price return relative to VOO: -8.3 percentage points. Backward-looking price returns are not a future return forecast. [S2]
+
+### Economic and price mechanism
+
+Commodity ETFs may react to real yields, the currency, underlying supply and demand, and ETF structure; these drivers cannot establish future price moves by themselves.
+
+**Valuation and implied assumptions:** A commodity has no corporate free cash flow to discount. Fund structure, tracking and costs matter; no forward price target has been established.
+
+**Strongest opposing interpretation:** The commodity's attractive narrative may be already priced in or reverse, causing losses while VOO performs better.
+
+**Catalyst and time evidence:** Future monetary and physical supply/demand developments over three to six months; neither timing nor surprise magnitude is verified.
+
+**VOO comparison:** A diversification rationale is not proof of positive return versus VOO over the same next six months.
+
+### Bull, base and bear outcomes (conditional, not price forecasts)
+
+- Bull (conditional): an unexpectedly favourable supply/demand shock moves prices above what was already expected.
+
+- Base (unverified): anticipated conditions remain priced in; there is no established excess-return advantage.
+
+- Bear (conditional): real yields, currencies or physical supply move adversely; the ETF underperforms VOO.
+
+### Dated headline leads — not verified company events
+
+News monitoring timestamp: 2026-12-16T12:54:53.609202+00:00
+
+No representative verified narrative sample was available; no sentiment score was invented.
+
+### Evidence audit and research gaps
+
+- Issuer description and dated adjusted ETF prices available
+
+- Future macroeconomic expectations and current issuer tracking costs not fully verified
+
+- Recent news-index headlines: 0; article text and investor-sentiment distribution NOT independently verified
+
+### Sources used or identified
+
+- [S1] Fund issuer: https://www.spdrgoldshares.com/usa/
+
+- [S2] Historical adjusted ETF prices: https://finance.yahoo.com/quote/GLD/history/
 
 ## Method and limits
 
