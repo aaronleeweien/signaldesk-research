@@ -1,6 +1,6 @@
 # SignalDesk Quant Lab V3
-Updated: 2026-12-16 12:53 UTC
-Latest complete trading session: 2026-12-14
+Updated: 2026-12-17 07:46 UTC
+Latest complete trading session: 2026-12-16
 **RESEARCH ONLY — NOT APPROVED FOR REAL MONEY TRADING**
 
 Strategy selected using 2019–2022 only: None
@@ -10,13 +10,13 @@ Historical 2023+ performance beat VOO: NO
 
 | Strategy | Validation annual % | Diagnostic annual % | Diagnostic drawdown % | Diagnostic net end USD | Diagnostic trades |
 |---|---:|---:|---:|---:|---:|
-| VOO DCA | 13.50 | 17.75 | -18.69 | 9,853 | 48 |
-| QQQ DCA | 15.90 | 24.84 | -22.77 | 11,098 | 48 |
-| Sector Top 2 | 13.40 | 6.59 | -18.12 | 7,488 | 123 |
-| Core + Sector | 10.78 | 10.35 | -19.45 | 7,950 | 107 |
-| Sector Risk Weighted | 11.84 | 8.90 | -17.28 | 7,979 | 123 |
-| VOO Volatility Target | 7.21 | 14.88 | -13.96 | 9,300 | 86 |
-| VOO Pullback | 6.51 | 10.25 | -12.70 | 8,249 | 528 |
+| VOO DCA | 13.50 | 17.66 | -18.69 | 9,835 | 48 |
+| QQQ DCA | 15.90 | 25.15 | -22.77 | 11,223 | 48 |
+| Sector Top 2 | 13.40 | 6.18 | -18.12 | 7,375 | 123 |
+| Core + Sector | 10.78 | 10.05 | -19.45 | 7,869 | 107 |
+| Sector Risk Weighted | 11.84 | 8.48 | -17.28 | 7,862 | 123 |
+| VOO Volatility Target | 7.21 | 14.85 | -13.96 | 9,297 | 86 |
+| VOO Pullback | 6.51 | 10.21 | -12.70 | 8,242 | 528 |
 
 ## Model holdings (hypothetical research exposures)
 

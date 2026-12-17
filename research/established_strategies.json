@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-16 12:54 UTC",
-  "latest_completed_us_market_day": "2026-12-14",
+  "generated_utc": "2026-12-17 07:46 UTC",
+  "latest_completed_us_market_day": "2026-12-16",
   "objective": "Search among actual operated investment funds for implemented selection strategies beating S&P 500 after common-sample execution costs.",
   "hard_gate": "No fund or copied trading rule is approved as an automatic real-money BUY/SELL signal.",
   "ticker_metadata": {
@@ -76,16 +76,16 @@
     "common_2016": {
       "label": "Common 2016\u2013latest (XMMO mixes earlier index history)",
       "start": "2016-10-03",
-      "end": "2026-12-14",
+      "end": "2026-12-16",
       "returns": {
         "VOO": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 13.96,
+          "end": "2026-12-16",
+          "annual_twr_pct": 13.93,
           "max_drawdown_pct": -34.0,
           "volatility_pct": 18.1,
           "sharpe_zero_rf": 0.81,
-          "ending_usd": 32556.42,
+          "ending_usd": 32495.98,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -100,17 +100,17 @@
             "2023": 26.31,
             "2024": 24.96,
             "2025": 17.83,
-            "2026": 3.1
+            "2026": 2.9
           }
         },
         "SPMO": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 17.08,
+          "end": "2026-12-16",
+          "annual_twr_pct": 17.26,
           "max_drawdown_pct": -30.96,
-          "volatility_pct": 21.52,
-          "sharpe_zero_rf": 0.84,
-          "ending_usd": 40700.61,
+          "volatility_pct": 21.53,
+          "sharpe_zero_rf": 0.85,
+          "ending_usd": 41386.37,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -125,17 +125,17 @@
             "2023": 17.53,
             "2024": 45.79,
             "2025": 26.59,
-            "2026": 2.59
+            "2026": 4.32
           }
         },
         "XMMO": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 15.49,
+          "end": "2026-12-16",
+          "annual_twr_pct": 15.58,
           "max_drawdown_pct": -36.74,
-          "volatility_pct": 22.77,
+          "volatility_pct": 22.78,
           "sharpe_zero_rf": 0.75,
-          "ending_usd": 32839.05,
+          "ending_usd": 33125.6,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -150,24 +150,24 @@
             "2023": 20.38,
             "2024": 38.02,
             "2025": 13.06,
-            "2026": -6.01
+            "2026": -5.19
           }
         },
         "QQQ": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 18.57,
+          "end": "2026-12-16",
+          "annual_twr_pct": 18.69,
           "max_drawdown_pct": -35.13,
-          "volatility_pct": 22.86,
-          "sharpe_zero_rf": 0.86,
-          "ending_usd": 41956.71,
+          "volatility_pct": 22.87,
+          "sharpe_zero_rf": 0.87,
+          "ending_usd": 42430.87,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
           "annual_by_calendar_year_pct": {
             "2016": 0.1,
             "2017": 32.45,
-            "2018": -0.17,
+            "2018": -0.16,
             "2019": 38.92,
             "2020": 48.38,
             "2021": 27.35,
@@ -175,17 +175,17 @@
             "2023": 54.84,
             "2024": 25.57,
             "2025": 20.78,
-            "2026": 3.2
+            "2026": 4.36
           }
         },
         "SMH": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 28.66,
+          "end": "2026-12-16",
+          "annual_twr_pct": 29.16,
           "max_drawdown_pct": -45.3,
-          "volatility_pct": 34.59,
-          "sharpe_zero_rf": 0.9,
-          "ending_usd": 85730.94,
+          "volatility_pct": 34.62,
+          "sharpe_zero_rf": 0.91,
+          "ending_usd": 89328.56,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -200,17 +200,17 @@
             "2023": 73.34,
             "2024": 39.1,
             "2025": 49.18,
-            "2026": 15.2
+            "2026": 20.04
           }
         },
         "MTUM": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 13.57,
+          "end": "2026-12-16",
+          "annual_twr_pct": 13.78,
           "max_drawdown_pct": -34.08,
-          "volatility_pct": 22.39,
-          "sharpe_zero_rf": 0.68,
-          "ending_usd": 30520.78,
+          "volatility_pct": 22.4,
+          "sharpe_zero_rf": 0.69,
+          "ending_usd": 31127.95,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -225,17 +225,17 @@
             "2023": 9.14,
             "2024": 32.87,
             "2025": 22.16,
-            "2026": 1.55
+            "2026": 3.57
           }
         },
         "MDY": {
           "start": "2016-10-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 9.66,
+          "end": "2026-12-16",
+          "annual_twr_pct": 9.59,
           "max_drawdown_pct": -42.23,
           "volatility_pct": 21.12,
           "sharpe_zero_rf": 0.54,
-          "ending_usd": 24845.29,
+          "ending_usd": 24712.51,
           "total_deposits_usd": 14200.0,
           "orders": 123,
           "trading_fees_usd": 14.19,
@@ -250,7 +250,7 @@
             "2023": 16.07,
             "2024": 13.63,
             "2025": 7.21,
-            "2026": 6.85
+            "2026": 6.28
           }
         }
       },
@@ -261,163 +261,163 @@
           "beta_to_voo": 1.0,
           "paired_active_uncertainty": null,
           "returns_30bps": {
-            "annual_twr_pct": 13.91,
-            "ending_usd": 32491.5,
+            "annual_twr_pct": 13.88,
+            "ending_usd": 32431.18,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 13.99,
-            "ending_usd": 32588.97,
+            "annual_twr_pct": 13.96,
+            "ending_usd": 32528.47,
             "trading_fees_usd": 0.0
           }
         },
         "SPMO": {
-          "annual_advantage_over_voo_pp": 3.12,
+          "annual_advantage_over_voo_pp": 3.33,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.04,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": 3.21,
-            "ci90_lower": -1.75,
-            "ci90_upper": 8.74,
+            "observed_average_active_pp_ann": 3.38,
+            "ci90_lower": -1.53,
+            "ci90_upper": 8.77,
             "fraction_months_ahead_pct": 55.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 17.03,
-            "ending_usd": 40619.46,
+            "annual_twr_pct": 17.21,
+            "ending_usd": 41303.85,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 17.11,
-            "ending_usd": 40741.31,
+            "annual_twr_pct": 17.29,
+            "ending_usd": 41427.76,
             "trading_fees_usd": 0.0
           }
         },
         "XMMO": {
-          "annual_advantage_over_voo_pp": 1.53,
+          "annual_advantage_over_voo_pp": 1.65,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.07,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": 2.04,
-            "ci90_lower": -3.35,
-            "ci90_upper": 7.59,
+            "observed_average_active_pp_ann": 2.14,
+            "ci90_lower": -3.25,
+            "ci90_upper": 7.72,
             "fraction_months_ahead_pct": 48.8,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 15.44,
-            "ending_usd": 32773.57,
+            "annual_twr_pct": 15.53,
+            "ending_usd": 33059.55,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 15.52,
-            "ending_usd": 32871.89,
+            "annual_twr_pct": 15.61,
+            "ending_usd": 33158.73,
             "trading_fees_usd": 0.0
           }
         },
         "QQQ": {
-          "annual_advantage_over_voo_pp": 4.61,
+          "annual_advantage_over_voo_pp": 4.76,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.18,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": 4.63,
-            "ci90_lower": 0.44,
-            "ci90_upper": 8.77,
+            "observed_average_active_pp_ann": 4.75,
+            "ci90_lower": 0.59,
+            "ci90_upper": 8.85,
             "fraction_months_ahead_pct": 59.3,
             "zero_in_ci90": false,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 18.51,
-            "ending_usd": 41873.05,
+            "annual_twr_pct": 18.63,
+            "ending_usd": 42346.26,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 18.59,
-            "ending_usd": 41998.67,
+            "annual_twr_pct": 18.71,
+            "ending_usd": 42473.3,
             "trading_fees_usd": 0.0
           }
         },
         "SMH": {
-          "annual_advantage_over_voo_pp": 14.7,
+          "annual_advantage_over_voo_pp": 15.23,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.53,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": 15.38,
-            "ci90_lower": 5.69,
-            "ci90_upper": 25.06,
-            "fraction_months_ahead_pct": 56.9,
+            "observed_average_active_pp_ann": 15.77,
+            "ci90_lower": 6.17,
+            "ci90_upper": 25.43,
+            "fraction_months_ahead_pct": 57.7,
             "zero_in_ci90": false,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 28.6,
-            "ending_usd": 85560.0,
+            "annual_twr_pct": 29.1,
+            "ending_usd": 89150.44,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 28.68,
-            "ending_usd": 85816.68,
+            "annual_twr_pct": 29.19,
+            "ending_usd": 89417.89,
             "trading_fees_usd": 0.0
           }
         },
         "MTUM": {
-          "annual_advantage_over_voo_pp": -0.39,
+          "annual_advantage_over_voo_pp": -0.15,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.08,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": 0.2,
-            "ci90_lower": -4.89,
-            "ci90_upper": 5.24,
+            "observed_average_active_pp_ann": 0.4,
+            "ci90_lower": -4.61,
+            "ci90_upper": 5.34,
             "fraction_months_ahead_pct": 52.8,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 13.52,
-            "ending_usd": 30459.92,
+            "annual_twr_pct": 13.73,
+            "ending_usd": 31065.88,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 13.6,
-            "ending_usd": 30551.3,
+            "annual_twr_pct": 13.81,
+            "ending_usd": 31159.08,
             "trading_fees_usd": 0.0
           }
         },
         "MDY": {
-          "annual_advantage_over_voo_pp": -4.3,
+          "annual_advantage_over_voo_pp": -4.34,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.05,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 123,
-            "observed_average_active_pp_ann": -3.32,
-            "ci90_lower": -7.19,
-            "ci90_upper": 0.84,
+            "observed_average_active_pp_ann": -3.36,
+            "ci90_lower": -7.23,
+            "ci90_upper": 0.77,
             "fraction_months_ahead_pct": 42.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 9.6,
-            "ending_usd": 24795.75,
+            "annual_twr_pct": 9.54,
+            "ending_usd": 24663.23,
             "trading_fees_usd": 42.47
           },
           "returns_0bps": {
-            "annual_twr_pct": 9.68,
-            "ending_usd": 24870.14,
+            "annual_twr_pct": 9.62,
+            "ending_usd": 24737.22,
             "trading_fees_usd": 0.0
           }
         }
@@ -426,16 +426,16 @@
     "current_xmmo": {
       "label": "Since current XMMO index adoption (2019\u2013latest)",
       "start": "2019-06-24",
-      "end": "2026-12-14",
+      "end": "2026-12-16",
       "returns": {
         "VOO": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 13.83,
+          "end": "2026-12-16",
+          "annual_twr_pct": 13.79,
           "max_drawdown_pct": -34.01,
           "volatility_pct": 19.73,
-          "sharpe_zero_rf": 0.76,
-          "ending_usd": 20288.14,
+          "sharpe_zero_rf": 0.75,
+          "ending_usd": 20250.48,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -447,17 +447,17 @@
             "2023": 26.31,
             "2024": 24.96,
             "2025": 17.84,
-            "2026": 3.09
+            "2026": 2.9
           }
         },
         "SPMO": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 16.87,
+          "end": "2026-12-16",
+          "annual_twr_pct": 17.12,
           "max_drawdown_pct": -30.97,
-          "volatility_pct": 23.24,
-          "sharpe_zero_rf": 0.79,
-          "ending_usd": 24235.46,
+          "volatility_pct": 23.25,
+          "sharpe_zero_rf": 0.8,
+          "ending_usd": 24643.8,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -469,17 +469,17 @@
             "2023": 17.51,
             "2024": 45.78,
             "2025": 26.6,
-            "2026": 2.59
+            "2026": 4.32
           }
         },
         "XMMO": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 11.76,
+          "end": "2026-12-16",
+          "annual_twr_pct": 11.88,
           "max_drawdown_pct": -36.75,
           "volatility_pct": 24.35,
           "sharpe_zero_rf": 0.58,
-          "ending_usd": 18288.36,
+          "ending_usd": 18447.95,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -491,17 +491,17 @@
             "2023": 20.37,
             "2024": 38.01,
             "2025": 13.07,
-            "2026": -6.02
+            "2026": -5.2
           }
         },
         "QQQ": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 18.17,
+          "end": "2026-12-16",
+          "annual_twr_pct": 18.34,
           "max_drawdown_pct": -35.15,
           "volatility_pct": 24.6,
-          "sharpe_zero_rf": 0.8,
-          "ending_usd": 23571.89,
+          "sharpe_zero_rf": 0.81,
+          "ending_usd": 23838.28,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -513,17 +513,17 @@
             "2023": 54.83,
             "2024": 25.56,
             "2025": 20.78,
-            "2026": 3.2
+            "2026": 4.36
           }
         },
         "SMH": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 32.28,
+          "end": "2026-12-16",
+          "annual_twr_pct": 32.98,
           "max_drawdown_pct": -45.29,
-          "volatility_pct": 37.8,
-          "sharpe_zero_rf": 0.93,
-          "ending_usd": 44716.42,
+          "volatility_pct": 37.83,
+          "sharpe_zero_rf": 0.94,
+          "ending_usd": 46592.89,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -535,17 +535,17 @@
             "2023": 73.29,
             "2024": 39.1,
             "2025": 49.19,
-            "2026": 15.21
+            "2026": 20.04
           }
         },
         "MTUM": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 11.63,
+          "end": "2026-12-16",
+          "annual_twr_pct": 11.91,
           "max_drawdown_pct": -34.09,
-          "volatility_pct": 24.48,
-          "sharpe_zero_rf": 0.57,
-          "ending_usd": 18628.76,
+          "volatility_pct": 24.49,
+          "sharpe_zero_rf": 0.58,
+          "ending_usd": 18999.35,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -557,17 +557,17 @@
             "2023": 9.13,
             "2024": 32.86,
             "2025": 22.17,
-            "2026": 1.55
+            "2026": 3.57
           }
         },
         "MDY": {
           "start": "2019-06-24",
-          "end": "2026-12-14",
-          "annual_twr_pct": 9.58,
+          "end": "2026-12-16",
+          "annual_twr_pct": 9.49,
           "max_drawdown_pct": -42.24,
           "volatility_pct": 23.29,
           "sharpe_zero_rf": 0.51,
-          "ending_usd": 16796.95,
+          "ending_usd": 16707.18,
           "total_deposits_usd": 11000.0,
           "orders": 91,
           "trading_fees_usd": 10.99,
@@ -579,7 +579,7 @@
             "2023": 16.06,
             "2024": 13.62,
             "2025": 7.22,
-            "2026": 6.85
+            "2026": 6.28
           }
         }
       },
@@ -590,163 +590,163 @@
           "beta_to_voo": 1.0,
           "paired_active_uncertainty": null,
           "returns_30bps": {
-            "annual_twr_pct": 13.76,
-            "ending_usd": 20247.68,
+            "annual_twr_pct": 13.72,
+            "ending_usd": 20210.1,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 13.87,
-            "ending_usd": 20308.43,
+            "annual_twr_pct": 13.83,
+            "ending_usd": 20270.73,
             "trading_fees_usd": 0.0
           }
         },
         "SPMO": {
-          "annual_advantage_over_voo_pp": 3.04,
+          "annual_advantage_over_voo_pp": 3.33,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.04,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": 3.24,
-            "ci90_lower": -3.35,
-            "ci90_upper": 10.3,
+            "observed_average_active_pp_ann": 3.47,
+            "ci90_lower": -3.05,
+            "ci90_upper": 10.46,
             "fraction_months_ahead_pct": 53.8,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 16.8,
-            "ending_usd": 24187.14,
+            "annual_twr_pct": 17.05,
+            "ending_usd": 24594.66,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 16.91,
-            "ending_usd": 24259.7,
+            "annual_twr_pct": 17.15,
+            "ending_usd": 24668.44,
             "trading_fees_usd": 0.0
           }
         },
         "XMMO": {
-          "annual_advantage_over_voo_pp": -2.07,
+          "annual_advantage_over_voo_pp": -1.91,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.05,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": -1.19,
-            "ci90_lower": -7.68,
-            "ci90_upper": 5.54,
+            "observed_average_active_pp_ann": -1.06,
+            "ci90_lower": -7.53,
+            "ci90_upper": 5.6,
             "fraction_months_ahead_pct": 41.8,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 11.69,
-            "ending_usd": 18251.9,
+            "annual_twr_pct": 11.81,
+            "ending_usd": 18411.16,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 11.8,
-            "ending_usd": 18306.65,
+            "annual_twr_pct": 11.92,
+            "ending_usd": 18466.39,
             "trading_fees_usd": 0.0
           }
         },
         "QQQ": {
-          "annual_advantage_over_voo_pp": 4.34,
+          "annual_advantage_over_voo_pp": 4.55,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.16,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": 4.46,
-            "ci90_lower": -1.1,
-            "ci90_upper": 9.82,
+            "observed_average_active_pp_ann": 4.62,
+            "ci90_lower": -0.91,
+            "ci90_upper": 9.94,
             "fraction_months_ahead_pct": 58.2,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 18.1,
-            "ending_usd": 23524.89,
+            "annual_twr_pct": 18.27,
+            "ending_usd": 23790.75,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 18.21,
-            "ending_usd": 23595.46,
+            "annual_twr_pct": 18.37,
+            "ending_usd": 23862.12,
             "trading_fees_usd": 0.0
           }
         },
         "SMH": {
-          "annual_advantage_over_voo_pp": 18.45,
+          "annual_advantage_over_voo_pp": 19.19,
           "historically_exceeds_voo_after_10bps": true,
-          "beta_to_voo": 1.54,
+          "beta_to_voo": 1.55,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": 18.63,
-            "ci90_lower": 5.6,
-            "ci90_upper": 31.82,
-            "fraction_months_ahead_pct": 57.1,
+            "observed_average_active_pp_ann": 19.17,
+            "ci90_lower": 6.6,
+            "ci90_upper": 32.25,
+            "fraction_months_ahead_pct": 58.2,
             "zero_in_ci90": false,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 32.21,
-            "ending_usd": 44627.25,
+            "annual_twr_pct": 32.91,
+            "ending_usd": 46499.99,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 32.31,
-            "ending_usd": 44761.13,
+            "annual_twr_pct": 33.01,
+            "ending_usd": 46639.49,
             "trading_fees_usd": 0.0
           }
         },
         "MTUM": {
-          "annual_advantage_over_voo_pp": -2.2,
+          "annual_advantage_over_voo_pp": -1.88,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.07,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": -1.23,
-            "ci90_lower": -7.61,
-            "ci90_upper": 5.24,
+            "observed_average_active_pp_ann": -0.95,
+            "ci90_lower": -7.32,
+            "ci90_upper": 5.57,
             "fraction_months_ahead_pct": 51.6,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 11.55,
-            "ending_usd": 18591.62,
+            "annual_twr_pct": 11.84,
+            "ending_usd": 18961.47,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 11.66,
-            "ending_usd": 18647.39,
+            "annual_twr_pct": 11.95,
+            "ending_usd": 19018.35,
             "trading_fees_usd": 0.0
           }
         },
         "MDY": {
-          "annual_advantage_over_voo_pp": -4.25,
+          "annual_advantage_over_voo_pp": -4.3,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.06,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 91,
-            "observed_average_active_pp_ann": -3.22,
-            "ci90_lower": -8.39,
-            "ci90_upper": 1.81,
+            "observed_average_active_pp_ann": -3.26,
+            "ci90_lower": -8.46,
+            "ci90_upper": 1.76,
             "fraction_months_ahead_pct": 46.2,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 9.51,
-            "ending_usd": 16763.46,
+            "annual_twr_pct": 9.42,
+            "ending_usd": 16673.87,
             "trading_fees_usd": 32.9
           },
           "returns_0bps": {
-            "annual_twr_pct": 9.61,
-            "ending_usd": 16813.75,
+            "annual_twr_pct": 9.53,
+            "ending_usd": 16723.89,
             "trading_fees_usd": 0.0
           }
         }
@@ -755,16 +755,16 @@
     "recent_2022": {
       "label": "Recent 2022\u2013latest",
       "start": "2022-01-03",
-      "end": "2026-12-14",
+      "end": "2026-12-16",
       "returns": {
         "VOO": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 9.41,
+          "end": "2026-12-16",
+          "annual_twr_pct": 9.36,
           "max_drawdown_pct": -24.56,
-          "volatility_pct": 17.3,
-          "sharpe_zero_rf": 0.61,
-          "ending_usd": 11353.77,
+          "volatility_pct": 17.31,
+          "sharpe_zero_rf": 0.6,
+          "ending_usd": 11332.69,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -773,17 +773,17 @@
             "2023": 26.28,
             "2024": 24.94,
             "2025": 17.85,
-            "2026": 3.08
+            "2026": 2.89
           }
         },
         "SPMO": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 14.85,
+          "end": "2026-12-16",
+          "annual_twr_pct": 15.22,
           "max_drawdown_pct": -26.82,
-          "volatility_pct": 21.94,
-          "sharpe_zero_rf": 0.74,
-          "ending_usd": 13425.92,
+          "volatility_pct": 21.96,
+          "sharpe_zero_rf": 0.76,
+          "ending_usd": 13652.13,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -792,17 +792,17 @@
             "2023": 17.45,
             "2024": 45.73,
             "2025": 26.62,
-            "2026": 2.6
+            "2026": 4.33
           }
         },
         "XMMO": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 8.15,
+          "end": "2026-12-16",
+          "annual_twr_pct": 8.34,
           "max_drawdown_pct": -29.05,
           "volatility_pct": 22.55,
-          "sharpe_zero_rf": 0.46,
-          "ending_usd": 10532.47,
+          "sharpe_zero_rf": 0.47,
+          "ending_usd": 10624.37,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -811,17 +811,17 @@
             "2023": 20.35,
             "2024": 37.99,
             "2025": 13.09,
-            "2026": -6.02
+            "2026": -5.2
           }
         },
         "QQQ": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 10.32,
+          "end": "2026-12-16",
+          "annual_twr_pct": 10.56,
           "max_drawdown_pct": -34.88,
           "volatility_pct": 23.8,
-          "sharpe_zero_rf": 0.53,
-          "ending_usd": 12100.89,
+          "sharpe_zero_rf": 0.54,
+          "ending_usd": 12237.65,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -830,17 +830,17 @@
             "2023": 54.78,
             "2024": 25.54,
             "2025": 20.79,
-            "2026": 3.19
+            "2026": 4.36
           }
         },
         "SMH": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 22.48,
+          "end": "2026-12-16",
+          "annual_twr_pct": 23.47,
           "max_drawdown_pct": -45.08,
-          "volatility_pct": 39.02,
-          "sharpe_zero_rf": 0.72,
-          "ending_usd": 18445.84,
+          "volatility_pct": 39.07,
+          "sharpe_zero_rf": 0.74,
+          "ending_usd": 19219.9,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -849,17 +849,17 @@
             "2023": 73.1,
             "2024": 39.1,
             "2025": 49.22,
-            "2026": 15.21
+            "2026": 20.04
           }
         },
         "MTUM": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 7.89,
+          "end": "2026-12-16",
+          "annual_twr_pct": 8.31,
           "max_drawdown_pct": -30.0,
-          "volatility_pct": 23.27,
-          "sharpe_zero_rf": 0.44,
-          "ending_usd": 11155.95,
+          "volatility_pct": 23.28,
+          "sharpe_zero_rf": 0.46,
+          "ending_usd": 11377.88,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -868,17 +868,17 @@
             "2023": 9.11,
             "2024": 32.84,
             "2025": 22.18,
-            "2026": 1.56
+            "2026": 3.58
           }
         },
         "MDY": {
           "start": "2022-01-03",
-          "end": "2026-12-14",
-          "annual_twr_pct": 5.51,
+          "end": "2026-12-16",
+          "annual_twr_pct": 5.39,
           "max_drawdown_pct": -24.03,
           "volatility_pct": 19.77,
-          "sharpe_zero_rf": 0.37,
-          "ending_usd": 9950.88,
+          "sharpe_zero_rf": 0.36,
+          "ending_usd": 9897.7,
           "total_deposits_usd": 7900.0,
           "orders": 60,
           "trading_fees_usd": 7.89,
@@ -887,7 +887,7 @@
             "2023": 16.04,
             "2024": 13.6,
             "2025": 7.25,
-            "2026": 6.84
+            "2026": 6.27
           }
         }
       },
@@ -898,163 +898,163 @@
           "beta_to_voo": 1.0,
           "paired_active_uncertainty": null,
           "returns_30bps": {
-            "annual_twr_pct": 9.31,
-            "ending_usd": 11331.13,
+            "annual_twr_pct": 9.26,
+            "ending_usd": 11310.09,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 9.46,
-            "ending_usd": 11365.12,
+            "annual_twr_pct": 9.41,
+            "ending_usd": 11344.02,
             "trading_fees_usd": 0.0
           }
         },
         "SPMO": {
-          "annual_advantage_over_voo_pp": 5.44,
+          "annual_advantage_over_voo_pp": 5.86,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.08,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": 5.86,
-            "ci90_lower": -3.02,
-            "ci90_upper": 15.22,
+            "observed_average_active_pp_ann": 6.22,
+            "ci90_lower": -2.4,
+            "ci90_upper": 15.47,
             "fraction_months_ahead_pct": 60.0,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 14.75,
-            "ending_usd": 13399.15,
+            "annual_twr_pct": 15.12,
+            "ending_usd": 13624.91,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 14.9,
-            "ending_usd": 13439.35,
+            "annual_twr_pct": 15.27,
+            "ending_usd": 13665.79,
             "trading_fees_usd": 0.0
           }
         },
         "XMMO": {
-          "annual_advantage_over_voo_pp": -1.26,
+          "annual_advantage_over_voo_pp": -1.02,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.08,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": -0.2,
-            "ci90_lower": -8.77,
-            "ci90_upper": 8.81,
+            "observed_average_active_pp_ann": 0.0,
+            "ci90_lower": -8.63,
+            "ci90_upper": 8.96,
             "fraction_months_ahead_pct": 46.7,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 8.06,
-            "ending_usd": 10511.47,
+            "annual_twr_pct": 8.24,
+            "ending_usd": 10603.19,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 8.2,
-            "ending_usd": 10543.0,
+            "annual_twr_pct": 8.38,
+            "ending_usd": 10635.0,
             "trading_fees_usd": 0.0
           }
         },
         "QQQ": {
-          "annual_advantage_over_voo_pp": 0.91,
+          "annual_advantage_over_voo_pp": 1.2,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.31,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": 1.83,
-            "ci90_lower": -4.82,
-            "ci90_upper": 8.75,
+            "observed_average_active_pp_ann": 2.08,
+            "ci90_lower": -4.5,
+            "ci90_upper": 8.92,
             "fraction_months_ahead_pct": 53.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 10.22,
-            "ending_usd": 12076.76,
+            "annual_twr_pct": 10.45,
+            "ending_usd": 12213.24,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 10.37,
-            "ending_usd": 12112.99,
+            "annual_twr_pct": 10.61,
+            "ending_usd": 12249.88,
             "trading_fees_usd": 0.0
           }
         },
         "SMH": {
-          "annual_advantage_over_voo_pp": 13.07,
+          "annual_advantage_over_voo_pp": 14.11,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.84,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": 16.44,
-            "ci90_lower": -1.57,
-            "ci90_upper": 34.88,
-            "fraction_months_ahead_pct": 51.7,
+            "observed_average_active_pp_ann": 17.25,
+            "ci90_lower": -0.27,
+            "ci90_upper": 35.47,
+            "fraction_months_ahead_pct": 53.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 22.37,
-            "ending_usd": 18409.06,
+            "annual_twr_pct": 23.36,
+            "ending_usd": 19181.58,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 22.53,
-            "ending_usd": 18464.29,
+            "annual_twr_pct": 23.53,
+            "ending_usd": 19239.12,
             "trading_fees_usd": 0.0
           }
         },
         "MTUM": {
-          "annual_advantage_over_voo_pp": -1.52,
+          "annual_advantage_over_voo_pp": -1.05,
           "historically_exceeds_voo_after_10bps": false,
-          "beta_to_voo": 1.12,
+          "beta_to_voo": 1.13,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": -0.34,
-            "ci90_lower": -8.34,
-            "ci90_upper": 8.37,
+            "observed_average_active_pp_ann": 0.08,
+            "ci90_lower": -7.91,
+            "ci90_upper": 8.53,
             "fraction_months_ahead_pct": 55.0,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 7.79,
-            "ending_usd": 11133.7,
+            "annual_twr_pct": 8.21,
+            "ending_usd": 11355.19,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 7.94,
-            "ending_usd": 11167.1,
+            "annual_twr_pct": 8.36,
+            "ending_usd": 11389.25,
             "trading_fees_usd": 0.0
           }
         },
         "MDY": {
-          "annual_advantage_over_voo_pp": -3.9,
+          "annual_advantage_over_voo_pp": -3.97,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.01,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 60,
-            "observed_average_active_pp_ann": -3.25,
-            "ci90_lower": -8.89,
-            "ci90_upper": 2.35,
+            "observed_average_active_pp_ann": -3.31,
+            "ci90_lower": -8.93,
+            "ci90_upper": 2.29,
             "fraction_months_ahead_pct": 48.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 5.41,
-            "ending_usd": 9931.04,
+            "annual_twr_pct": 5.29,
+            "ending_usd": 9877.96,
             "trading_fees_usd": 23.63
           },
           "returns_0bps": {
-            "annual_twr_pct": 5.56,
-            "ending_usd": 9960.83,
+            "annual_twr_pct": 5.44,
+            "ending_usd": 9907.6,
             "trading_fees_usd": 0.0
           }
         }
@@ -1063,125 +1063,125 @@
     "recent_2024": {
       "label": "Recent 2024\u2013latest",
       "start": "2024-01-02",
-      "end": "2026-12-14",
+      "end": "2026-12-16",
       "returns": {
         "VOO": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 15.4,
+          "end": "2026-12-16",
+          "annual_twr_pct": 15.29,
           "max_drawdown_pct": -18.69,
-          "volatility_pct": 15.69,
+          "volatility_pct": 15.7,
           "sharpe_zero_rf": 0.99,
-          "ending_usd": 7062.54,
+          "ending_usd": 7049.43,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 25.56,
             "2025": 17.86,
-            "2026": 3.07
+            "2026": 2.88
           }
         },
         "SPMO": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 24.36,
+          "end": "2026-12-16",
+          "annual_twr_pct": 25.02,
           "max_drawdown_pct": -26.81,
-          "volatility_pct": 23.94,
-          "sharpe_zero_rf": 1.03,
-          "ending_usd": 7918.15,
+          "volatility_pct": 23.97,
+          "sharpe_zero_rf": 1.05,
+          "ending_usd": 8051.56,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
-            "2024": 46.35,
+            "2024": 46.36,
             "2025": 26.65,
-            "2026": 2.61
+            "2026": 4.34
           }
         },
         "XMMO": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 14.23,
+          "end": "2026-12-16",
+          "annual_twr_pct": 14.54,
           "max_drawdown_pct": -29.04,
           "volatility_pct": 22.77,
-          "sharpe_zero_rf": 0.7,
-          "ending_usd": 6510.71,
+          "sharpe_zero_rf": 0.71,
+          "ending_usd": 6567.52,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 39.27,
             "2025": 13.13,
-            "2026": -6.03
+            "2026": -5.21
           }
         },
         "QQQ": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 16.69,
+          "end": "2026-12-16",
+          "annual_twr_pct": 17.11,
           "max_drawdown_pct": -22.78,
-          "volatility_pct": 22.09,
-          "sharpe_zero_rf": 0.81,
-          "ending_usd": 7231.99,
+          "volatility_pct": 22.1,
+          "sharpe_zero_rf": 0.83,
+          "ending_usd": 7313.72,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 26.47,
             "2025": 20.81,
-            "2026": 3.19
+            "2026": 4.36
           }
         },
         "SMH": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 35.01,
+          "end": "2026-12-16",
+          "annual_twr_pct": 36.83,
           "max_drawdown_pct": -40.17,
-          "volatility_pct": 40.97,
-          "sharpe_zero_rf": 0.94,
-          "ending_usd": 9763.07,
+          "volatility_pct": 41.04,
+          "sharpe_zero_rf": 0.97,
+          "ending_usd": 10172.77,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 40.9,
             "2025": 49.28,
-            "2026": 15.22
+            "2026": 20.05
           }
         },
         "MTUM": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 18.79,
+          "end": "2026-12-16",
+          "annual_twr_pct": 19.55,
           "max_drawdown_pct": -29.99,
-          "volatility_pct": 25.14,
-          "sharpe_zero_rf": 0.81,
-          "ending_usd": 7238.96,
+          "volatility_pct": 25.16,
+          "sharpe_zero_rf": 0.84,
+          "ending_usd": 7382.97,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 33.86,
             "2025": 22.2,
-            "2026": 1.57
+            "2026": 3.59
           }
         },
         "MDY": {
           "start": "2024-01-02",
-          "end": "2026-12-14",
-          "annual_twr_pct": 9.57,
+          "end": "2026-12-16",
+          "annual_twr_pct": 9.35,
           "max_drawdown_pct": -24.02,
           "volatility_pct": 18.0,
-          "sharpe_zero_rf": 0.6,
-          "ending_usd": 6472.64,
+          "sharpe_zero_rf": 0.59,
+          "ending_usd": 6438.04,
           "total_deposits_usd": 5500.0,
           "orders": 36,
           "trading_fees_usd": 5.49,
           "annual_by_calendar_year_pct": {
             "2024": 14.22,
             "2025": 7.29,
-            "2026": 6.84
+            "2026": 6.27
           }
         }
       },
@@ -1192,163 +1192,163 @@
           "beta_to_voo": 1.0,
           "paired_active_uncertainty": null,
           "returns_30bps": {
-            "annual_twr_pct": 15.25,
-            "ending_usd": 7048.46,
+            "annual_twr_pct": 15.15,
+            "ending_usd": 7035.37,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 15.47,
-            "ending_usd": 7069.6,
+            "annual_twr_pct": 15.37,
+            "ending_usd": 7056.48,
             "trading_fees_usd": 0.0
           }
         },
         "SPMO": {
-          "annual_advantage_over_voo_pp": 8.96,
+          "annual_advantage_over_voo_pp": 9.73,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.34,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": 9.12,
-            "ci90_lower": -3.43,
-            "ci90_upper": 22.31,
+            "observed_average_active_pp_ann": 9.72,
+            "ci90_lower": -2.69,
+            "ci90_upper": 22.75,
             "fraction_months_ahead_pct": 61.1,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 24.22,
-            "ending_usd": 7902.36,
+            "annual_twr_pct": 24.87,
+            "ending_usd": 8035.51,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 24.43,
-            "ending_usd": 7926.07,
+            "annual_twr_pct": 25.09,
+            "ending_usd": 8059.61,
             "trading_fees_usd": 0.0
           }
         },
         "XMMO": {
-          "annual_advantage_over_voo_pp": -1.17,
+          "annual_advantage_over_voo_pp": -0.75,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 1.18,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": 0.09,
-            "ci90_lower": -13.61,
-            "ci90_upper": 14.49,
+            "observed_average_active_pp_ann": 0.44,
+            "ci90_lower": -13.33,
+            "ci90_upper": 14.9,
             "fraction_months_ahead_pct": 47.2,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 14.1,
-            "ending_usd": 6497.73,
+            "annual_twr_pct": 14.41,
+            "ending_usd": 6554.42,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 14.3,
-            "ending_usd": 6517.22,
+            "annual_twr_pct": 14.61,
+            "ending_usd": 6574.09,
             "trading_fees_usd": 0.0
           }
         },
         "QQQ": {
-          "annual_advantage_over_voo_pp": 1.29,
+          "annual_advantage_over_voo_pp": 1.82,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.34,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": 1.87,
-            "ci90_lower": -4.65,
-            "ci90_upper": 9.34,
+            "observed_average_active_pp_ann": 2.29,
+            "ci90_lower": -4.13,
+            "ci90_upper": 9.74,
             "fraction_months_ahead_pct": 55.6,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 16.55,
-            "ending_usd": 7217.57,
+            "annual_twr_pct": 16.96,
+            "ending_usd": 7299.14,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 16.77,
-            "ending_usd": 7239.22,
+            "annual_twr_pct": 17.18,
+            "ending_usd": 7321.03,
             "trading_fees_usd": 0.0
           }
         },
         "SMH": {
-          "annual_advantage_over_voo_pp": 19.61,
+          "annual_advantage_over_voo_pp": 21.54,
           "historically_exceeds_voo_after_10bps": true,
-          "beta_to_voo": 2.11,
+          "beta_to_voo": 2.12,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": 20.78,
-            "ci90_lower": -5.17,
-            "ci90_upper": 47.29,
-            "fraction_months_ahead_pct": 55.6,
+            "observed_average_active_pp_ann": 22.13,
+            "ci90_lower": -3.16,
+            "ci90_upper": 48.63,
+            "fraction_months_ahead_pct": 58.3,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 34.86,
-            "ending_usd": 9743.6,
+            "annual_twr_pct": 36.67,
+            "ending_usd": 10152.48,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 35.09,
-            "ending_usd": 9772.83,
+            "annual_twr_pct": 36.9,
+            "ending_usd": 10182.94,
             "trading_fees_usd": 0.0
           }
         },
         "MTUM": {
-          "annual_advantage_over_voo_pp": 3.39,
+          "annual_advantage_over_voo_pp": 4.26,
           "historically_exceeds_voo_after_10bps": true,
           "beta_to_voo": 1.35,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": 4.52,
-            "ci90_lower": -7.27,
-            "ci90_upper": 17.84,
+            "observed_average_active_pp_ann": 5.23,
+            "ci90_lower": -6.57,
+            "ci90_upper": 18.51,
             "fraction_months_ahead_pct": 55.6,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 18.65,
-            "ending_usd": 7224.52,
+            "annual_twr_pct": 19.4,
+            "ending_usd": 7368.24,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 18.86,
-            "ending_usd": 7246.2,
+            "annual_twr_pct": 19.62,
+            "ending_usd": 7390.35,
             "trading_fees_usd": 0.0
           }
         },
         "MDY": {
-          "annual_advantage_over_voo_pp": -5.83,
+          "annual_advantage_over_voo_pp": -5.94,
           "historically_exceeds_voo_after_10bps": false,
           "beta_to_voo": 0.98,
           "paired_active_uncertainty": {
             "enough_months": true,
             "months": 36,
-            "observed_average_active_pp_ann": -4.91,
-            "ci90_lower": -11.97,
-            "ci90_upper": 2.14,
+            "observed_average_active_pp_ann": -5.03,
+            "ci90_lower": -12.0,
+            "ci90_upper": 2.02,
             "fraction_months_ahead_pct": 41.7,
             "zero_in_ci90": true,
             "limitations": "Retrospective, selected fund universe; no adjustment for searching multiple alternatives"
           },
           "returns_30bps": {
-            "annual_twr_pct": 9.43,
-            "ending_usd": 6459.73,
+            "annual_twr_pct": 9.21,
+            "ending_usd": 6425.21,
             "trading_fees_usd": 16.45
           },
           "returns_0bps": {
-            "annual_twr_pct": 9.64,
-            "ending_usd": 6479.11,
+            "annual_twr_pct": 9.42,
+            "ending_usd": 6444.48,
             "trading_fees_usd": 0.0
           }
         }
@@ -1370,9 +1370,9 @@
         "ticker": "SMH",
         "beats_voo_2019_onwards": true,
         "beats_voo_2022_onwards": true,
-        "extra_vs_voo_2019_pp": 18.45,
-        "extra_vs_voo_2022_pp": 13.07,
-        "annual_2022_pct": 22.48,
+        "extra_vs_voo_2019_pp": 19.19,
+        "extra_vs_voo_2022_pp": 14.11,
+        "annual_2022_pct": 23.47,
         "max_dd_2022_pct": -45.08,
         "status": "CONCENTRATED EXPOSURE / NOT ENTRY SIGNAL"
       },
@@ -1380,9 +1380,9 @@
         "ticker": "QQQ",
         "beats_voo_2019_onwards": true,
         "beats_voo_2022_onwards": true,
-        "extra_vs_voo_2019_pp": 4.34,
-        "extra_vs_voo_2022_pp": 0.91,
-        "annual_2022_pct": 10.32,
+        "extra_vs_voo_2019_pp": 4.55,
+        "extra_vs_voo_2022_pp": 1.2,
+        "annual_2022_pct": 10.56,
         "max_dd_2022_pct": -34.88,
         "status": "CONCENTRATED EXPOSURE / NOT ENTRY SIGNAL"
       },
@@ -1390,39 +1390,39 @@
         "ticker": "SPMO",
         "beats_voo_2019_onwards": true,
         "beats_voo_2022_onwards": true,
-        "extra_vs_voo_2019_pp": 3.04,
-        "extra_vs_voo_2022_pp": 5.44,
-        "annual_2022_pct": 14.85,
+        "extra_vs_voo_2019_pp": 3.33,
+        "extra_vs_voo_2022_pp": 5.86,
+        "annual_2022_pct": 15.22,
         "max_dd_2022_pct": -26.82,
-        "status": "HISTORICAL FACTOR CANDIDATE / NOT PREDICTIVE TRADING APPROVAL"
-      },
-      {
-        "ticker": "XMMO",
-        "beats_voo_2019_onwards": false,
-        "beats_voo_2022_onwards": false,
-        "extra_vs_voo_2019_pp": -2.07,
-        "extra_vs_voo_2022_pp": -1.26,
-        "annual_2022_pct": 8.15,
-        "max_dd_2022_pct": -29.05,
         "status": "HISTORICAL FACTOR CANDIDATE / NOT PREDICTIVE TRADING APPROVAL"
       },
       {
         "ticker": "MTUM",
         "beats_voo_2019_onwards": false,
         "beats_voo_2022_onwards": false,
-        "extra_vs_voo_2019_pp": -2.2,
-        "extra_vs_voo_2022_pp": -1.52,
-        "annual_2022_pct": 7.89,
+        "extra_vs_voo_2019_pp": -1.88,
+        "extra_vs_voo_2022_pp": -1.05,
+        "annual_2022_pct": 8.31,
         "max_dd_2022_pct": -30.0,
+        "status": "HISTORICAL FACTOR CANDIDATE / NOT PREDICTIVE TRADING APPROVAL"
+      },
+      {
+        "ticker": "XMMO",
+        "beats_voo_2019_onwards": false,
+        "beats_voo_2022_onwards": false,
+        "extra_vs_voo_2019_pp": -1.91,
+        "extra_vs_voo_2022_pp": -1.02,
+        "annual_2022_pct": 8.34,
+        "max_dd_2022_pct": -29.05,
         "status": "HISTORICAL FACTOR CANDIDATE / NOT PREDICTIVE TRADING APPROVAL"
       },
       {
         "ticker": "MDY",
         "beats_voo_2019_onwards": false,
         "beats_voo_2022_onwards": false,
-        "extra_vs_voo_2019_pp": -4.25,
-        "extra_vs_voo_2022_pp": -3.9,
-        "annual_2022_pct": 5.51,
+        "extra_vs_voo_2019_pp": -4.3,
+        "extra_vs_voo_2022_pp": -3.97,
+        "annual_2022_pct": 5.39,
         "max_dd_2022_pct": -24.03,
         "status": "CONCENTRATED EXPOSURE / NOT ENTRY SIGNAL"
       }

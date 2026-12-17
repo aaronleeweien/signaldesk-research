@@ -3,9 +3,9 @@
   "live_trades_authorized": false,
   "started_utc": "2026-10-24 02:28 UTC",
   "first_trading_session": "2026-10-26",
-  "last_completed_us_close": "2026-12-14",
+  "last_completed_us_close": "2026-12-16",
   "valid_forward_sessions": 21,
-  "missed_or_invalid_sessions": 8,
+  "missed_or_invalid_sessions": 9,
   "signal_history": [
     {
       "decision_close": "2026-10-23",
@@ -874,6 +874,34 @@
       },
       "trading_authorized": false,
       "status": "LATE_NOT_PROSPECTIVE"
+    },
+    {
+      "decision_close": "2026-12-16",
+      "estimated_next_us_business_day": "2026-12-17",
+      "recorded_utc": "2026-12-17 07:46:43 UTC",
+      "before_estimated_next_open": true,
+      "targets": {
+        "Daily Breakout Top2": {
+          "SHY": 1.0
+        },
+        "SPMO SMA200": {
+          "SHY": 1.0
+        },
+        "VOO SMA200": {
+          "SHY": 1.0
+        },
+        "SPMO SMA200 Buffer": {
+          "SHY": 1.0
+        },
+        "VOO DCA": {
+          "VOO": 1.0
+        },
+        "SPMO DCA": {
+          "SPMO": 1.0
+        }
+      },
+      "trading_authorized": false,
+      "status": "PROSPECTIVE_PAPER_SIGNAL"
     }
   ],
   "session_history": [
@@ -2682,6 +2710,12 @@
           "orders": 3
         }
       }
+    },
+    {
+      "session": "2026-12-16",
+      "status": "SKIPPED: no valid preceding pre-open signal or market data gap",
+      "pending_signal_date": "2026-12-14",
+      "missing_sessions": 1
     }
   ],
   "order_history": [
