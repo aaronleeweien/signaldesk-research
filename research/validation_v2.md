@@ -1,7 +1,7 @@
 # SignalDesk Objective Strategy Validation — Protocol V2
 
 **Status: REJECT LIVE TRADING; RESEARCH/PAPER ONLY**
-Market close: 2026-12-16
+Market close: 2026-12-17
 
 **Important:** These historical windows have already been inspected. They are NOT clean unseen out-of-sample data.
 
@@ -9,21 +9,21 @@ Market close: 2026-12-16
 
 | Strategy | 2017–21 annual % | 2022+ annual % | 2022+ drawdown % | 2022+ orders/year | 2022+ annual after 30bps % |
 |---|---:|---:|---:|---:|---:|
-| Daily Breakout Top2 | 8.25 | 3.42 | -24.38 | 83.8 | -1.41 |
-| SPMO SMA200 | 12.62 | 9.48 | -26.9 | 25.7 | 6.33 |
-| VOO SMA200 | 12.7 | 5.31 | -23.33 | 25.1 | 2.44 |
-| SPMO SMA200 Buffer | 15.79 | 9.74 | -27.69 | 17.2 | 8.5 |
-| VOO DCA | 18.19 | 9.36 | -24.56 | 12.1 | — |
-| SPMO DCA | 20.16 | 15.22 | -26.82 | 12.1 | — |
-| QQQ DCA | 28.12 | 10.56 | -34.88 | 12.1 | — |
+| Daily Breakout Top2 | 8.25 | 3.38 | -24.38 | 83.8 | -1.44 |
+| SPMO SMA200 | 12.62 | 9.43 | -26.9 | 25.6 | 6.29 |
+| VOO SMA200 | 12.7 | 5.27 | -23.33 | 25.0 | 2.4 |
+| SPMO SMA200 Buffer | 15.79 | 9.7 | -27.69 | 17.2 | 8.45 |
+| VOO DCA | 18.19 | 10.07 | -24.56 | 12.1 | — |
+| SPMO DCA | 20.16 | 16.21 | -26.82 | 12.1 | — |
+| QQQ DCA | 28.12 | 11.53 | -34.88 | 12.1 | — |
 
 ## Objective strategy gates
 At least VOO and SPMO net returns, drawdown controls, low turnover, 30bps cost stress and bootstrap confidence must pass before further consideration.
 
 - **Daily Breakout Top2**: historical score **FAIL**; failed checks: stress_return_above_VOO, stress_return_above_SPMO, trades_under_52_a_year, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
-- **SPMO SMA200**: historical score **FAIL**; failed checks: stress_return_above_SPMO, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
+- **SPMO SMA200**: historical score **FAIL**; failed checks: stress_return_above_VOO, stress_return_above_SPMO, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
 - **VOO SMA200**: historical score **FAIL**; failed checks: stress_return_above_VOO, stress_return_above_SPMO, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
-- **SPMO SMA200 Buffer**: historical score **FAIL**; failed checks: stress_return_above_SPMO, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
+- **SPMO SMA200 Buffer**: historical score **FAIL**; failed checks: stress_return_above_VOO, stress_return_above_SPMO, positive_relative_to_VOO_at_30bps, bootstrap_lower_excess_above_zero, clean_independent_holdout_available, live_forward_paper_record_long_enough
 
 **Paper-only even if all historical checks pass.** No reliable future trading edge has been verified.
 
