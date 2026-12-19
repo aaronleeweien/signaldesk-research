@@ -1,7 +1,7 @@
 # SignalDesk Objective Strategy Validation — Protocol V2
 
 **Status: REJECT LIVE TRADING; RESEARCH/PAPER ONLY**
-Market close: 2026-12-17
+Market close: 2026-12-18
 
 **Important:** These historical windows have already been inspected. They are NOT clean unseen out-of-sample data.
 
@@ -9,13 +9,13 @@ Market close: 2026-12-17
 
 | Strategy | 2017–21 annual % | 2022+ annual % | 2022+ drawdown % | 2022+ orders/year | 2022+ annual after 30bps % |
 |---|---:|---:|---:|---:|---:|
-| Daily Breakout Top2 | 8.25 | 3.38 | -24.38 | 83.8 | -1.44 |
+| Daily Breakout Top2 | 8.25 | 3.38 | -24.38 | 83.7 | -1.44 |
 | SPMO SMA200 | 12.62 | 9.43 | -26.9 | 25.6 | 6.29 |
 | VOO SMA200 | 12.7 | 5.27 | -23.33 | 25.0 | 2.4 |
 | SPMO SMA200 Buffer | 15.79 | 9.7 | -27.69 | 17.2 | 8.45 |
-| VOO DCA | 18.19 | 10.07 | -24.56 | 12.1 | — |
-| SPMO DCA | 20.16 | 16.21 | -26.82 | 12.1 | — |
-| QQQ DCA | 28.12 | 11.53 | -34.88 | 12.1 | — |
+| VOO DCA | 18.19 | 10.39 | -24.56 | 12.1 | — |
+| SPMO DCA | 20.16 | 16.29 | -26.82 | 12.1 | — |
+| QQQ DCA | 28.12 | 11.87 | -34.88 | 12.1 | — |
 
 ## Objective strategy gates
 At least VOO and SPMO net returns, drawdown controls, low turnover, 30bps cost stress and bootstrap confidence must pass before further consideration.
