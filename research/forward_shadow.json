@@ -3,8 +3,8 @@
   "live_trades_authorized": false,
   "started_utc": "2026-10-24 02:28 UTC",
   "first_trading_session": "2026-10-26",
-  "last_completed_us_close": "2026-12-18",
-  "valid_forward_sessions": 23,
+  "last_completed_us_close": "2026-12-21",
+  "valid_forward_sessions": 24,
   "missed_or_invalid_sessions": 9,
   "signal_history": [
     {
@@ -935,6 +935,34 @@
       "decision_close": "2026-12-18",
       "estimated_next_us_business_day": "2026-12-21",
       "recorded_utc": "2026-12-19 06:59:52 UTC",
+      "before_estimated_next_open": true,
+      "targets": {
+        "Daily Breakout Top2": {
+          "SHY": 1.0
+        },
+        "SPMO SMA200": {
+          "SHY": 1.0
+        },
+        "VOO SMA200": {
+          "SHY": 1.0
+        },
+        "SPMO SMA200 Buffer": {
+          "SHY": 1.0
+        },
+        "VOO DCA": {
+          "VOO": 1.0
+        },
+        "SPMO DCA": {
+          "SPMO": 1.0
+        }
+      },
+      "trading_authorized": false,
+      "status": "PROSPECTIVE_PAPER_SIGNAL"
+    },
+    {
+      "decision_close": "2026-12-21",
+      "estimated_next_us_business_day": "2026-12-22",
+      "recorded_utc": "2026-12-22 07:57:40 UTC",
       "before_estimated_next_open": true,
       "targets": {
         "Daily Breakout Top2": {
@@ -2880,6 +2908,60 @@
           "orders": 3
         }
       }
+    },
+    {
+      "session": "2026-12-21",
+      "orders": [],
+      "accounts": {
+        "Daily Breakout Top2": {
+          "nav_usd": 2046.982,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -6.955,
+          "fees_usd": 14.521,
+          "orders": 47
+        },
+        "SPMO SMA200": {
+          "nav_usd": 2139.8218,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -2.735,
+          "fees_usd": 6.1024,
+          "orders": 4
+        },
+        "VOO SMA200": {
+          "nav_usd": 2079.1684,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -5.492,
+          "fees_usd": 6.1823,
+          "orders": 5
+        },
+        "SPMO SMA200 Buffer": {
+          "nav_usd": 2087.3386,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -5.121,
+          "fees_usd": 6.1973,
+          "orders": 5
+        },
+        "VOO DCA": {
+          "nav_usd": 2114.7749,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -3.874,
+          "fees_usd": 2.1978,
+          "orders": 3
+        },
+        "SPMO DCA": {
+          "nav_usd": 2051.3835,
+          "cash_usd": -0.0,
+          "deposits_usd": 2200.0,
+          "total_return_on_deposits_pct": -6.755,
+          "fees_usd": 2.1978,
+          "orders": 3
+        }
+      }
     }
   ],
   "order_history": [
@@ -3627,7 +3709,7 @@
       "shares": {
         "SHY": 25.255791886374425
       },
-      "nav_usd": 2048.4972953187416,
+      "nav_usd": 2046.9820094652073,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 14.5210278890118,
       "orders": 47,
@@ -3638,7 +3720,7 @@
       "shares": {
         "SHY": 26.401254740473306
       },
-      "nav_usd": 2141.405788113837,
+      "nav_usd": 2139.821777285597,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 6.102354118207065,
       "orders": 4,
@@ -3649,7 +3731,7 @@
       "shares": {
         "SHY": 25.652909423887234
       },
-      "nav_usd": 2080.707499028787,
+      "nav_usd": 2079.168387092527,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 6.182282701274557,
       "orders": 5,
@@ -3660,7 +3742,7 @@
       "shares": {
         "SHY": 25.753713855945847
       },
-      "nav_usd": 2088.8837465745873,
+      "nav_usd": 2087.3385866185085,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 6.197255398383842,
       "orders": 5,
@@ -3671,7 +3753,7 @@
       "shares": {
         "VOO": 3.1446467467438244
       },
-      "nav_usd": 2109.114611427884,
+      "nav_usd": 2114.774937185222,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 2.197802197802198,
       "orders": 3,
@@ -3682,7 +3764,7 @@
       "shares": {
         "SPMO": 15.826134806009275
       },
-      "nav_usd": 2050.9087515537053,
+      "nav_usd": 2051.3835162788732,
       "deposits_usd": 2200.0,
       "fees_paid_usd": 2.197802197802198,
       "orders": 3,
