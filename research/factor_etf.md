@@ -14,7 +14,7 @@ Latest complete US market session: 2026-12-21
 | MTUM DCA | 14.28% | -34.08% | 1.08 | 123 | 14.19 |
 | SPMO/VOO 50-50 | 16.26% | -32.48% | 1.02 | 246 | 29.12 |
 | SPMO-VOO 6M Rotation | 16.07% | -34.00% | 1.03 | 141 | 495.18 |
-| SPMO Trend + SHY | 13.84% | -20.97% | 0.46 | 138 | 517.42 |
+| SPMO Trend + SHY | 13.84% | -20.97% | 0.46 | 138 | 517.43 |
 
 ## Distinct retrospective windows
 
@@ -32,7 +32,7 @@ Latest complete US market session: 2026-12-21
 
 - SPMO DCA, vs VOO: estimated beta 1.008, alpha 3.2374%/year, HAC statistic 1.0974, bootstrap 90% annual active-return interval [-1.621, 8.6172]%.
 - SPMO-VOO 6M Rotation, vs VOO: estimated beta 1.0269, alpha 1.3947%/year, HAC statistic 0.5908, bootstrap 90% annual active-return interval [-2.4063, 6.0226]%.
-- SPMO Trend + SHY, vs VOO: estimated beta 0.5424, alpha 6.0339%/year, HAC statistic 1.9176, bootstrap 90% annual active-return interval [-6.2016, 4.7882]%.
+- SPMO Trend + SHY, vs VOO: estimated beta 0.5424, alpha 6.0339%/year, HAC statistic 1.9176, bootstrap 90% annual active-return interval [-6.2015, 4.7882]%.
 
 ## Model target exposures for estimated next session (PAPER ONLY)
 

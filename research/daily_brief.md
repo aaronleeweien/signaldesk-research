@@ -22,9 +22,9 @@ No independently verified 3–6-month excess-return advantage is established for
 
 - The last fiscal-year revenue changed +60.1%; annual free cash flow changed +436.8% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.15 billion USD; historical FCF yield: +1.7%. [S1][S2]
+- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.20 billion USD; historical FCF yield: +1.7%. [S1][S2]
 
-- Screened forward price/earnings multiple: 52.3 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 52.6 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 81.7 million USD; reported long-term-debt tag: unavailable. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
@@ -34,7 +34,7 @@ No independently verified 3–6-month excess-return advantage is established for
 
 KNSA has reported business fundamentals, but an investable 3–6-month edge requires an earnings surprise beyond what investors currently expect. The retrieved evidence does not establish that surprise.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.5% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.7% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** Investors can already have priced in the reported business improvement; market returns depend on changes in expectations, not only growing revenue.
 
@@ -52,7 +52,7 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-22T07:57:48.131490+00:00
+News monitoring timestamp: 2026-12-23T07:51:46.059965+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 
@@ -66,7 +66,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 1; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 0; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -92,8 +92,6 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - [S11] 8-K read passages, filed 2026-10-27: https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-20261027x8k.htm
 
-- [S12] News-index headline · MarketBeat · 2026-12-19: https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLU95Z3liNUtxNGozUnczR2MzTUNuOVlYTE5UYVdWNzBsQkdOanQ3VkZYdG5GcjZJMTFqQld5clNpQU5fb3dOSEVpVVU5MDBuaUpfUjZIdGsxNm40QUp2ZDhPQmxHX2xBMEUyS3FGMGNuNXR1NnZXY051NlBhMUY0Q2FnREI5bVVZR3Fja3pBSWZyR0U2NlVOalMzbWR2RzZBcWpSZXI2RUMwR2dzSXpoaFFHYnFpbzRUTklZbnBja0xQRXpoWVVjVm1KTUlmM1VKVVZtMHNtX2loOW9UYzZWdUduSmtnS2JZ?oc=5
-
 ## 2. CROX — CROCS, INC.
 
 **3–6-month decision:** NO SWITCH FROM VOO: keep on research watchlist until an independently verified, priced catalyst and forward-earnings evidence exist.
@@ -104,7 +102,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - The last fiscal-year revenue changed -1.5%; annual free cash flow changed -28.6% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.59 billion USD; historical FCF yield: +10.0%. [S1][S2]
+- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.52 billion USD; historical FCF yield: +10.1%. [S1][S2]
 
 - Screened forward price/earnings multiple: 8.9 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
@@ -116,7 +114,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 CROX is a potential earnings-recovery candidate, not an established growth winner: reported sales declined. A recovery could surprise investors, but the reported annual cash flow cannot prove when it will occur.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies -1.0% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies -1.2% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** A cyclical high in margins or cash flow could reverse before the market's expected recovery. Historical profitability may therefore overstate value.
 
@@ -134,17 +132,9 @@ CROX is a potential earnings-recovery candidate, not an established growth winne
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-22T07:57:48.131490+00:00
+News monitoring timestamp: 2026-12-23T07:51:46.059965+00:00
 
-**2026-12-17 · Yahoo! Finance Canada:** Crocs, Inc. (CROX) Options Chain - Yahoo Finance
-
-Conditional economic path: Borrowing costs or capital allocation can affect how much future cash ultimately belongs to shareholders.
-
-Alternative reading: Higher dividends or buybacks can be funded by debt and are not automatically value creation.
-
-Evidence needed before treating this as fact: Check the balance sheet, debt maturities and cash available after capital spending.
-
-Coverage URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmNfNHpieGtRRmp0NkYwWkhEenlOc1RMSnM2QS0ySFlHSEROcEhWR21MSE5PbkprbkpnRVNacXJjU2JjWWdOZnFFeVRGbkx3bkI3VlhMS2hHaW00aVBWTlFRRnlQQk1BZ0NycEs4eGhSMEVXbEhEbUpSUUdwUW82a051RW5MT1RVVDlIeFhfNWZUQQ?oc=5
+No representative verified narrative sample was available; no sentiment score was invented.
 
 ### Evidence audit and research gaps
 
@@ -156,7 +146,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmNfNHpieGtRR
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 3; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 6; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -182,11 +172,17 @@ Coverage URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmNfNHpieGtRR
 
 - [S11] 8-K read passages, filed 2026-12-09: https://www.sec.gov/Archives/edgar/data/1334036/000133403626000061/crox-20261209.htm
 
-- [S12] News-index headline · Yahoo Finance · 2026-12-18: https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEdENTlaVHE3ODdKdEdyc0luaENTUG95Nmx5aHlWbUROOFRJY01zMl9EeUtFM0lQNTZxTWZxWHpjZUVDUk5ad2lSM2o5RG5QSUtUS1lMNTl1dTRnM1NTMDk0dVlWLVhzN3h5WTVqMXgydjRrazRqWkdmZ2NUaEFfdHZNSTFrT3pnZVJKUjJ6bGMyOGZRT2VfaUo4c25yY2c?oc=5
+- [S12] News-index headline · Yahoo Finance UK · 2026-12-22: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVZRQk9rMXZ2WVlMNXNBa0tGOFZvRGEzTkliTDdiaVZSN2thaXdxT3Aza2tiUTVIR1JRNTRnMWI0YUEtejhiUGt5QUp4R20xS2hCM0M5NGpCOHRLaVR3TEgtcEh0YTF6QmwwbjFZVXJOX290Ylp1SEtnTVJqbXBpM0doLUZoUFRo?oc=5
 
-- [S13] News-index headline · The Globe and Mail · 2026-12-17: https://news.google.com/rss/articles/CBMikwJBVV95cUxOeDJGclZtY2JVcHNqZmJYN0VYY0pPLVdieVh5VzNCME5XZkVFYUhsalVIUkdIZ0F4dWxhVktQZ1lGaTZsRGhsNktmdkhyc2lTdmdWVkcyYng3VVVLQXR3VjF1cnRsZ3VCV1hWNFlnbXdlWU9LWDJtVHpndTdFbVNDVXFvamxPV1AwNlVmNHlaWkpzSHpLZENDWWRENHdSaWhLMm5MRFVKVFVxdFVBeHdNMjVQQkdVZGprSFZ0bnh3ZHowbHFNdzhtWFhzd1FoQW5tOVFyaXI2ZGNVdkl3MlVSS0tlaVR0NHBhLTZFR29jMUE3SjBES25Lbm5lTnBPc1pjRXI1T3hQV1lwUU12a3NvNnNTTQ?oc=5
+- [S13] News-index headline · EduBourse · 2026-12-22: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LaUgzUURQTDR2cEtTa2x3eHdLWl9PYTE1RFkzT0RPbWJWSkh3bHVMVWNGSHdiWGdvYW84VVBHSF9rUHdBNk5LLUNMOHhpQQ?oc=5
 
-- [S14] News-index headline · Yahoo! Finance Canada · 2026-12-17: https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmNfNHpieGtRRmp0NkYwWkhEenlOc1RMSnM2QS0ySFlHSEROcEhWR21MSE5PbkprbkpnRVNacXJjU2JjWWdOZnFFeVRGbkx3bkI3VlhMS2hHaW00aVBWTlFRRnlQQk1BZ0NycEs4eGhSMEVXbEhEbUpSUUdwUW82a051RW5MT1RVVDlIeFhfNWZUQQ?oc=5
+- [S14] News-index headline · TradingView · 2026-12-22: https://news.google.com/rss/articles/CBMiekFVX3lxTFBqa2NBS2xfQ3lhQ0pzWWJBVjE5dHd1RkJTWlFUYVBfN3U3eXN2Q19KRXpCaDFvYk1NeS1qOEhyemtUWFk2UTBYMC1pbWlwRUhINXA1LXQ3cmhrRzNmcG54TEpGYjVkWXp6RHpzVkRsaF9IeldBRjdYOV9n?oc=5
+
+- [S15] News-index headline · TradingKey · 2026-12-21: https://news.google.com/rss/articles/CBMieEFVX3lxTFA0T2FLQTlIZENDQWdzaUhHMVNvQ1BfZ0gyeG9FX3F1b1dtMFVITjlnUDhwd085cGlPbXV4eUtMR2Z1M0cwRm94R2Vuc3MzWURFODBPSVRDSnJmbHNFYUs2M21iQnpSQVpSNGh5Y3EwOU0tcXZqOFhzbg?oc=5
+
+- [S16] News-index headline · StockInvest.us · 2026-12-18: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OZ2Q1VjB5NUk3WkJRYUhfYVNnZ1VVWFhQNHRBTGJWV2VwTG1mUk0yQU9RQ0t6M1BSbUNoOFRBTVRNcy1WOTRGdg?oc=5
+
+- [S17] News-index headline · Yahoo Finance · 2026-12-18: https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEdENTlaVHE3ODdKdEdyc0luaENTUG95Nmx5aHlWbUROOFRJY01zMl9EeUtFM0lQNTZxTWZxWHpjZUVDUk5ad2lSM2o5RG5QSUtUS1lMNTl1dTRnM1NTMDk0dVlWLVhzN3h5WTVqMXgydjRrazRqWkdmZ2NUaEFfdHZNSTFrT3pnZVJKUjJ6bGMyOGZRT2VfaUo4c25yY2c?oc=5
 
 ## 3. GLD — Physical gold
 
@@ -222,7 +218,7 @@ Commodity ETFs may react to real yields, the currency, underlying supply and dem
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-22T07:57:48.131490+00:00
+News monitoring timestamp: 2026-12-23T07:51:46.059965+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 

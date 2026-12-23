@@ -40,6 +40,7 @@
     "CROX",
     "CRWD",
     "CSCO",
+    "CVE",
     "CVS",
     "DELL",
     "DINO",
@@ -61,8 +62,8 @@
     "KOD",
     "KYMR",
     "LQDA",
+    "META",
     "MPC",
-    "MPWR",
     "MRNA",
     "MRVL",
     "MSFT",
@@ -91,7 +92,6 @@
     "STX",
     "SYRE",
     "TBBB",
-    "TH",
     "TWST",
     "TXG",
     "TXN",
@@ -170,15 +170,6 @@
       "voo_annual_pct": 14.53,
       "annual_excess_pp": -1.06,
       "recent_excess_pp": 8.61,
-      "historical_only_pass": false
-    },
-    {
-      "ticker": "MPWR",
-      "trades": 31,
-      "strategy_annual_pct": 11.62,
-      "voo_annual_pct": 14.53,
-      "annual_excess_pp": -2.91,
-      "recent_excess_pp": 5.56,
       "historical_only_pass": false
     },
     {
@@ -299,6 +290,24 @@
       "historical_only_pass": false
     },
     {
+      "ticker": "CVE",
+      "trades": 25,
+      "strategy_annual_pct": 4.0,
+      "voo_annual_pct": 14.53,
+      "annual_excess_pp": -10.53,
+      "recent_excess_pp": -5.9,
+      "historical_only_pass": false
+    },
+    {
+      "ticker": "META",
+      "trades": 27,
+      "strategy_annual_pct": 4.0,
+      "voo_annual_pct": 14.53,
+      "annual_excess_pp": -10.53,
+      "recent_excess_pp": -1.99,
+      "historical_only_pass": false
+    },
+    {
       "ticker": "DELL",
       "trades": 26,
       "strategy_annual_pct": 3.95,
@@ -368,15 +377,6 @@
       "voo_annual_pct": 14.53,
       "annual_excess_pp": -11.79,
       "recent_excess_pp": -6.24,
-      "historical_only_pass": false
-    },
-    {
-      "ticker": "S",
-      "trades": 22,
-      "strategy_annual_pct": -0.33,
-      "voo_annual_pct": 11.54,
-      "annual_excess_pp": -11.87,
-      "recent_excess_pp": -11.81,
       "historical_only_pass": false
     }
   ],
