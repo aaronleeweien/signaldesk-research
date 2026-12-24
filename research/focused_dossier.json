@@ -1,7 +1,7 @@
 {
   "version": "focused_dossier_v1",
-  "market_date": "2026-12-21",
-  "generated_utc": "2026-12-23T07:51:45.924791+00:00",
+  "market_date": "2026-12-23",
+  "generated_utc": "2026-12-24T07:54:29.311908+00:00",
   "screened_total": 752,
   "selected_equities": 2,
   "asset_count": 3,
@@ -14,37 +14,37 @@
         "ticker": "KNSA",
         "name": "Kiniksa Pharmaceuticals International, plc",
         "fiscal_year_end": "2025-12-31",
-        "market_cap_usd": 8196600320.0,
-        "forward_pe": 52.62043,
+        "market_cap_usd": 8248457728.0,
+        "forward_pe": 52.953346,
         "revenue_usd": 677564000.0,
         "revenue_growth_yoy_pct": 60.09,
         "net_income_usd": 59005000.0,
         "operating_cash_usd": 137985000.0,
         "capital_spending_usd": 1568000.0,
         "fcf_usd": 136417000.0,
-        "fcf_yield_pct": 1.66,
+        "fcf_yield_pct": 1.65,
         "fcf_positive_years": 3,
         "fcf_years_available": 3,
         "cash_usd": 81660000.0,
         "debt_usd": null,
-        "price_implied_fcf_growth_pct": 47.72,
+        "price_implied_fcf_growth_pct": 47.92,
         "reverse_model_required_return_pct": 11.0,
         "reverse_model_terminal_growth_pct": 2.0,
         "scenario_sensitivity": {
           "no_growth": {
             "annual_fcf_growth_assumed_pct": 0.0,
             "illustrative_equity_value_usd": 1421694148.08,
-            "value_as_pct_of_current_market_cap": 17.34
+            "value_as_pct_of_current_market_cap": 17.24
           },
           "moderate_growth": {
             "annual_fcf_growth_assumed_pct": 5.0,
             "illustrative_equity_value_usd": 1750134468.84,
-            "value_as_pct_of_current_market_cap": 21.35
+            "value_as_pct_of_current_market_cap": 21.22
           },
           "fast_growth": {
             "annual_fcf_growth_assumed_pct": 10.0,
             "illustrative_equity_value_usd": 2141530801.28,
-            "value_as_pct_of_current_market_cap": 26.13
+            "value_as_pct_of_current_market_cap": 25.96
           }
         },
         "annual_history": [
@@ -66,13 +66,13 @@
         ]
       },
       "price_context": {
-        "last_price_date": "2026-12-21",
-        "last_close_usd": 103.68,
-        "return_last_year_pct": 146.86,
-        "voo_same_year_pct": 9.7,
-        "relative_to_voo_year_pp": 137.16,
-        "momentum_3m_pct": 32.92,
-        "momentum_6m_pct": 74.28,
+        "last_price_date": "2026-12-23",
+        "last_close_usd": 104.98,
+        "return_last_year_pct": 141.22,
+        "voo_same_year_pct": 8.51,
+        "relative_to_voo_year_pp": 132.71,
+        "momentum_3m_pct": 39.34,
+        "momentum_6m_pct": 84.53,
         "above_200d_average": true
       },
       "sources": [
@@ -141,6 +141,18 @@
           "kind": "8-K read passages, filed 2026-10-27",
           "url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-20261027x8k.htm",
           "summary": "Filing excerpt: ​ ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 ​ FORM 8-K ​ CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 ​ Date of Report (Date of earliest event reported): October 27, 2026 ​ Kiniksa Pharmaceuticals International, plc (Exact name of Registrant as Specified in Its Charter) ​ ​ ​ ​ ​ ​ England and Wales ​ ​ ​ 001-730430 ​ ​ ​ 98-1795578 (State or other jurisdiction of incorporat"
+        },
+        {
+          "id": "S12",
+          "kind": "News-index headline · scanx.trade · 2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnVCX1dLTG1VTUczMUhJY214R0hDN2RXOGhlQzNUb2tJT1F3Mm9mVVN2QWgwMzVvRDc5V1NzRk9lT3dvX3pRdS1ZSEVGYmdnbGZJZ2pFWHExZ0ZERUVxZVVCd0xZZUtpTkNlWU5EbUtpb25KdjFEeklaZWxrRXYxdUl2eWRmMEVnYUJoYm91dXh1cFZOa2RjR2dTdndWY3NhYm9FTVd5Q1gxZVNsSXdwS3A0ejhESjF3SmptZE8yUVY?oc=5",
+          "summary": "Headline only, not checked article text: Wedbush raises Kiniksa Pharmaceuticals price target to $102"
+        },
+        {
+          "id": "S13",
+          "kind": "News-index headline · TradingView · 2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51OV9wa011TDRwLUEwVjA3UGVlMy1UZ2xxaWl3WGV2MVk2RkcxS0doY1ZWSEFyTkl2UzhCYy00ZW1Ld3Q5T09xSXl3cExnZG00QldNS0w5cDhkVmpuYlVJMm52bHE2Y0dnM3NTV3k3a1ZJaXdjQWJOZA?oc=5",
+          "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals International, plc Market Cap – BOATS:KNSA"
         }
       ],
       "filings": {
@@ -221,10 +233,25 @@
       },
       "investment_role": "Candidate for multi-year valuation research, not an approved trade.",
       "qualitative_context": {
-        "asof_utc": "2026-12-23T07:51:46.059965+00:00",
+        "asof_utc": "2026-12-24T07:54:29.459412+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22Kiniksa%20Pharmaceuticals%20International%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
-        "headline_sample": [],
+        "headline_sample": [
+          {
+            "title": "Wedbush raises Kiniksa Pharmaceuticals price target to $102",
+            "published_utc": "2026-12-23T18:34:31+00:00",
+            "publisher": "scanx.trade",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnVCX1dLTG1VTUczMUhJY214R0hDN2RXOGhlQzNUb2tJT1F3Mm9mVVN2QWgwMzVvRDc5V1NzRk9lT3dvX3pRdS1ZSEVGYmdnbGZJZ2pFWHExZ0ZERUVxZVVCd0xZZUtpTkNlWU5EbUtpb25KdjFEeklaZWxrRXYxdUl2eWRmMEVnYUJoYm91dXh1cFZOa2RjR2dTdndWY3NhYm9FTVd5Q1gxZVNsSXdwS3A0ejhESjF3SmptZE8yUVY?oc=5",
+            "topic": "other"
+          },
+          {
+            "title": "Kiniksa Pharmaceuticals International, plc Market Cap – BOATS:KNSA",
+            "published_utc": "2026-12-22T20:40:29+00:00",
+            "publisher": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51OV9wa011TDRwLUEwVjA3UGVlMy1UZ2xxaWl3WGV2MVk2RkcxS0doY1ZWSEFyTkl2UzhCYy00ZW1Ld3Q5T09xSXl3cExnZG00QldNS0w5cDhkVmpuYlVJMm52bHE2Y0dnM3NTV3k3a1ZJaXdjQWJOZA?oc=5",
+            "topic": "other"
+          }
+        ],
         "narratives": [],
         "coverage_limit": "An indexed RSS headline sample, not a full-text article review, verified event, consensus forecast, or investor sentiment poll.",
         "fetch_issues": []
@@ -238,37 +265,37 @@
         "ticker": "CROX",
         "name": "CROCS, INC.",
         "fiscal_year_end": "2025-12-31",
-        "market_cap_usd": 6517190144.0,
-        "forward_pe": 8.853361,
+        "market_cap_usd": 6486782976.0,
+        "forward_pe": 8.812055,
         "revenue_usd": 4040647000.0,
         "revenue_growth_yoy_pct": -1.5,
         "net_income_usd": -81198000.0,
         "operating_cash_usd": 710431000.0,
         "capital_spending_usd": 51231000.0,
         "fcf_usd": 659200000.0,
-        "fcf_yield_pct": 10.11,
+        "fcf_yield_pct": 10.16,
         "fcf_positive_years": 3,
         "fcf_years_available": 3,
         "cash_usd": 163457000.0,
         "debt_usd": 1289044000.0,
-        "price_implied_fcf_growth_pct": -1.25,
+        "price_implied_fcf_growth_pct": -1.36,
         "reverse_model_required_return_pct": 11.0,
         "reverse_model_terminal_growth_pct": 2.0,
         "scenario_sensitivity": {
           "no_growth": {
             "annual_fcf_growth_assumed_pct": 0.0,
             "illustrative_equity_value_usd": 6869970622.54,
-            "value_as_pct_of_current_market_cap": 105.41
+            "value_as_pct_of_current_market_cap": 105.91
           },
           "moderate_growth": {
             "annual_fcf_growth_assumed_pct": 5.0,
             "illustrative_equity_value_usd": 8457073838.73,
-            "value_as_pct_of_current_market_cap": 129.77
+            "value_as_pct_of_current_market_cap": 130.37
           },
           "fast_growth": {
             "annual_fcf_growth_assumed_pct": 10.0,
             "illustrative_equity_value_usd": 10348395758.63,
-            "value_as_pct_of_current_market_cap": 158.79
+            "value_as_pct_of_current_market_cap": 159.53
           }
         },
         "annual_history": [
@@ -290,13 +317,13 @@
         ]
       },
       "price_context": {
-        "last_price_date": "2026-12-21",
-        "last_close_usd": 144.07,
-        "return_last_year_pct": 61.04,
-        "voo_same_year_pct": 9.7,
-        "relative_to_voo_year_pp": 51.35,
-        "momentum_3m_pct": 15.64,
-        "momentum_6m_pct": 18.93,
+        "last_price_date": "2026-12-23",
+        "last_close_usd": 141.87,
+        "return_last_year_pct": 59.58,
+        "voo_same_year_pct": 8.51,
+        "relative_to_voo_year_pp": 51.07,
+        "momentum_3m_pct": 14.93,
+        "momentum_6m_pct": 19.34,
         "above_200d_average": true
       },
       "sources": [
@@ -368,8 +395,8 @@
         },
         {
           "id": "S12",
-          "kind": "News-index headline · Yahoo Finance UK · 2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVZRQk9rMXZ2WVlMNXNBa0tGOFZvRGEzTkliTDdiaVZSN2thaXdxT3Aza2tiUTVIR1JRNTRnMWI0YUEtejhiUGt5QUp4R20xS2hCM0M5NGpCOHRLaVR3TEgtcEh0YTF6QmwwbjFZVXJOX290Ylp1SEtnTVJqbXBpM0doLUZoUFRo?oc=5",
+          "kind": "News-index headline · Yahoo Finance · 2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzZXSUVQTXJ5MjBqUDV0MEE5WU1Yd2NSMWc5UktmTUdxb2d5VzNCSUFwLTNBVzhkbHJuaU1WWjg1THBQVVk2NGh4U2ZiZzZyUGU5MUhENndkOGV3b3lydFM1b1VNelZIbFJSd1lRNHRzOWkwSjBLNzlDcUpReHFDWHdsaHVDVUpZUnJsdTRISHFPRzB6alNWbkVPQkZjdw?oc=5",
           "summary": "Headline only, not checked article text: Crocs (CROX) Registers a Bigger Fall Than the Market: Important Facts to Note"
         },
         {
@@ -381,8 +408,8 @@
         {
           "id": "S14",
           "kind": "News-index headline · TradingView · 2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqa2NBS2xfQ3lhQ0pzWWJBVjE5dHd1RkJTWlFUYVBfN3U3eXN2Q19KRXpCaDFvYk1NeS1qOEhyemtUWFk2UTBYMC1pbWlwRUhINXA1LXQ3cmhrRzNmcG54TEpGYjVkWXp6RHpzVkRsaF9IeldBRjdYOV9n?oc=5",
-          "summary": "Headline only, not checked article text: Crocs, Inc. Market Cap – NASDAQ:CROX"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ObXFxOW1RSzExNWtkTWFIcldqeGtPS0JMM2hiRGQxUGRiclNxUU5mNHFBYnZPM1JDZGNFTmstUlFmUlkweWtPSlhRLW1vQkdmNzAzYm5WODU2NHNiRE95UTRIdEVPWnR1aTkyd0hiWVRQU1VIT0JB?oc=5",
+          "summary": "Headline only, not checked article text: Crocs, Inc. Market Cap – BIVA:CROX"
         },
         {
           "id": "S15",
@@ -392,15 +419,15 @@
         },
         {
           "id": "S16",
-          "kind": "News-index headline · StockInvest.us · 2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OZ2Q1VjB5NUk3WkJRYUhfYVNnZ1VVWFhQNHRBTGJWV2VwTG1mUk0yQU9RQ0t6M1BSbUNoOFRBTVRNcy1WOTRGdg?oc=5",
-          "summary": "Headline only, not checked article text: Crocs Stock Price Forecast. Should You Buy CROX?"
-        },
-        {
-          "id": "S17",
           "kind": "News-index headline · Yahoo Finance · 2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEdENTlaVHE3ODdKdEdyc0luaENTUG95Nmx5aHlWbUROOFRJY01zMl9EeUtFM0lQNTZxTWZxWHpjZUVDUk5ad2lSM2o5RG5QSUtUS1lMNTl1dTRnM1NTMDk0dVlWLVhzN3h5WTVqMXgydjRrazRqWkdmZ2NUaEFfdHZNSTFrT3pnZVJKUjJ6bGMyOGZRT2VfaUo4c25yY2c?oc=5",
           "summary": "Headline only, not checked article text: What Is Crocs (CROX) Signaling With Ballet Flats And Recovery Sneakers?"
+        },
+        {
+          "id": "S17",
+          "kind": "News-index headline · The Globe and Mail · 2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOTZGWDdWWnhLUS1sQ053R2ZXTkJGRjJzamZuRk9JVUpXZlFTWV9BTE1hV2NUM3F3bk5lbWxjcEhOOGJZbldvLWhzTGx4RU9lZVJLV2ozUFRxRWR1TlNCSmtPWTJrcFQ3TlZROUVlWnJWNjk5eDhHMWpSVzVXS2JXbjlwbHlSZmNYR0h2bWE3UUtScGdJcUgwZU5zM2JxMUpldmk3QXZzQ3pLVHVuWkRaYmdSaVZOZ3VUMUwyVEQ4cnlIMmEyaXoySlBRWGoxZnVXU3VwTTRMWF8zUENERjRhdWRnQXVwTFo5dHBVekpQcVNDUVZDbmxFYzVlbm1MMjRVdUtweWZjcDdyMVQzb2wzZA?oc=5",
+          "summary": "Headline only, not checked article text: Analysts Offer Insights on Consumer Cyclical Companies: Crocs (CROX) and Life Time Group Holdings (LTH)"
         }
       ],
       "filings": {
@@ -481,15 +508,15 @@
       },
       "investment_role": "Candidate for multi-year valuation research, not an approved trade.",
       "qualitative_context": {
-        "asof_utc": "2026-12-23T07:51:46.059965+00:00",
+        "asof_utc": "2026-12-24T07:54:29.459412+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22CROCS%2C%C2%A0%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [
           {
             "title": "Crocs (CROX) Registers a Bigger Fall Than the Market: Important Facts to Note",
             "published_utc": "2026-12-22T22:15:04+00:00",
-            "publisher": "Yahoo Finance UK",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVZRQk9rMXZ2WVlMNXNBa0tGOFZvRGEzTkliTDdiaVZSN2thaXdxT3Aza2tiUTVIR1JRNTRnMWI0YUEtejhiUGt5QUp4R20xS2hCM0M5NGpCOHRLaVR3TEgtcEh0YTF6QmwwbjFZVXJOX290Ylp1SEtnTVJqbXBpM0doLUZoUFRo?oc=5",
+            "publisher": "Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzZXSUVQTXJ5MjBqUDV0MEE5WU1Yd2NSMWc5UktmTUdxb2d5VzNCSUFwLTNBVzhkbHJuaU1WWjg1THBQVVk2NGh4U2ZiZzZyUGU5MUhENndkOGV3b3lydFM1b1VNelZIbFJSd1lRNHRzOWkwSjBLNzlDcUpReHFDWHdsaHVDVUpZUnJsdTRISHFPRzB6alNWbkVPQkZjdw?oc=5",
             "topic": "other"
           },
           {
@@ -500,10 +527,10 @@
             "topic": "other"
           },
           {
-            "title": "Crocs, Inc. Market Cap – NASDAQ:CROX",
-            "published_utc": "2026-12-22T14:17:58+00:00",
+            "title": "Crocs, Inc. Market Cap – BIVA:CROX",
+            "published_utc": "2026-12-22T13:18:51+00:00",
             "publisher": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqa2NBS2xfQ3lhQ0pzWWJBVjE5dHd1RkJTWlFUYVBfN3U3eXN2Q19KRXpCaDFvYk1NeS1qOEhyemtUWFk2UTBYMC1pbWlwRUhINXA1LXQ3cmhrRzNmcG54TEpGYjVkWXp6RHpzVkRsaF9IeldBRjdYOV9n?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ObXFxOW1RSzExNWtkTWFIcldqeGtPS0JMM2hiRGQxUGRiclNxUU5mNHFBYnZPM1JDZGNFTmstUlFmUlkweWtPSlhRLW1vQkdmNzAzYm5WODU2NHNiRE95UTRIdEVPWnR1aTkyd0hiWVRQU1VIT0JB?oc=5",
             "topic": "other"
           },
           {
@@ -514,17 +541,17 @@
             "topic": "other"
           },
           {
-            "title": "Crocs Stock Price Forecast. Should You Buy CROX?",
-            "published_utc": "2026-12-18T22:19:38+00:00",
-            "publisher": "StockInvest.us",
-            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OZ2Q1VjB5NUk3WkJRYUhfYVNnZ1VVWFhQNHRBTGJWV2VwTG1mUk0yQU9RQ0t6M1BSbUNoOFRBTVRNcy1WOTRGdg?oc=5",
-            "topic": "other"
-          },
-          {
             "title": "What Is Crocs (CROX) Signaling With Ballet Flats And Recovery Sneakers?",
             "published_utc": "2026-12-18T04:25:00+00:00",
             "publisher": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEdENTlaVHE3ODdKdEdyc0luaENTUG95Nmx5aHlWbUROOFRJY01zMl9EeUtFM0lQNTZxTWZxWHpjZUVDUk5ad2lSM2o5RG5QSUtUS1lMNTl1dTRnM1NTMDk0dVlWLVhzN3h5WTVqMXgydjRrazRqWkdmZ2NUaEFfdHZNSTFrT3pnZVJKUjJ6bGMyOGZRT2VfaUo4c25yY2c?oc=5",
+            "topic": "other"
+          },
+          {
+            "title": "Analysts Offer Insights on Consumer Cyclical Companies: Crocs (CROX) and Life Time Group Holdings (LTH)",
+            "published_utc": "2026-12-17T16:23:22+00:00",
+            "publisher": "The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOTZGWDdWWnhLUS1sQ053R2ZXTkJGRjJzamZuRk9JVUpXZlFTWV9BTE1hV2NUM3F3bk5lbWxjcEhOOGJZbldvLWhzTGx4RU9lZVJLV2ozUFRxRWR1TlNCSmtPWTJrcFQ3TlZROUVlWnJWNjk5eDhHMWpSVzVXS2JXbjlwbHlSZmNYR0h2bWE3UUtScGdJcUgwZU5zM2JxMUpldmk3QXZzQ3pLVHVuWkRaYmdSaVZOZ3VUMUwyVEQ4cnlIMmEyaXoySlBRWGoxZnVXU3VwTTRMWF8zUENERjRhdWRnQXVwTFo5dHBVekpQcVNDUVZDbmxFYzVlbm1MMjRVdUtweWZjcDdyMVQzb2wzZA?oc=5",
             "topic": "other"
           }
         ],
@@ -538,14 +565,14 @@
       "ticker": "GLD",
       "name": "Physical gold",
       "metrics": {
-        "price_usd": 331.29,
-        "return_3m_pct": -17.19,
-        "return_6m_pct": -12.2,
-        "asof": "2026-12-21",
+        "price_usd": 331.31,
+        "return_3m_pct": -15.42,
+        "return_6m_pct": -10.33,
+        "asof": "2026-12-23",
         "source": "https://finance.yahoo.com/quote/GLD/history/",
-        "relative_6m_to_voo_pp": -12.48,
+        "relative_6m_to_voo_pp": -11.14,
         "proxy_kind": "Physical gold",
-        "voo_return_6m_pct": 0.28
+        "voo_return_6m_pct": 0.81
       },
       "sources": [
         {
@@ -563,7 +590,7 @@
       ],
       "investment_role": "Portfolio-diversification research, not a commodity spot-price prediction.",
       "qualitative_context": {
-        "asof_utc": "2026-12-23T07:51:46.059965+00:00",
+        "asof_utc": "2026-12-24T07:54:29.459412+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22gold%20prices%20ETF%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [],
@@ -576,6 +603,6 @@
   "excluded": "All cryptocurrency, tokens and crypto-exposed businesses; no crypto recommendations.",
   "benchmark": "VOO after costs where comparable",
   "diagnostics": [],
-  "qualitative_asof_utc": "2026-12-23T07:51:46.059965+00:00",
+  "qualitative_asof_utc": "2026-12-24T07:54:29.459412+00:00",
   "qualitative_method": "Dated headline watch + SEC filings; causal implications are conditional, not sentiment forecasts."
 }
