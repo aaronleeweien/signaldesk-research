@@ -1,14 +1,14 @@
 {
   "version": "sec_primary_source_v1",
-  "generated_utc": "2026-12-24T07:54:22.413974+00:00",
-  "source_market_date": "2026-12-23",
+  "generated_utc": "2026-12-25T08:06:44.245404+00:00",
+  "source_market_date": "2026-12-24",
   "research_only": true,
   "source_catalogue": "https://www.sec.gov/files/company_tickers.json",
   "selected_screened_tickers": [
     "FTNT",
     "KNSA",
     "CROX",
-    "CSCO"
+    "SU"
   ],
   "companies": [
     {
@@ -50,7 +50,7 @@
       "fcf_years_available": 0,
       "cash_conversion_operating_to_net_income": 1.4,
       "free_cash_flow_margin_pct": null,
-      "market_cap_at_screen_usd": 146508480512.0,
+      "market_cap_at_screen_usd": 148514226176.0,
       "free_cash_flow_yield_pct": null,
       "reverse_cash_flow_valuation": {
         "illustrative_only": true,
@@ -127,29 +127,29 @@
       "fcf_years_available": 3,
       "cash_conversion_operating_to_net_income": 2.34,
       "free_cash_flow_margin_pct": 20.13,
-      "market_cap_at_screen_usd": 8248457728.0,
+      "market_cap_at_screen_usd": 8279885824.0,
       "free_cash_flow_yield_pct": 1.65,
       "reverse_cash_flow_valuation": {
         "illustrative_only": true,
         "required_return_assumed_pct": 11,
         "terminal_perpetual_growth_assumed_pct": 2,
         "years_of_projected_cash_flow": 5,
-        "implied_growth_needed_by_stock_price_pct": 47.92,
+        "implied_growth_needed_by_stock_price_pct": 48.04,
         "fixed_assumption_scenarios": {
           "no_growth": {
             "annual_fcf_growth_assumed_pct": 0.0,
             "illustrative_equity_value_usd": 1421694148.08,
-            "value_as_pct_of_current_market_cap": 17.24
+            "value_as_pct_of_current_market_cap": 17.17
           },
           "moderate_growth": {
             "annual_fcf_growth_assumed_pct": 5.0,
             "illustrative_equity_value_usd": 1750134468.84,
-            "value_as_pct_of_current_market_cap": 21.22
+            "value_as_pct_of_current_market_cap": 21.14
           },
           "fast_growth": {
             "annual_fcf_growth_assumed_pct": 10.0,
             "illustrative_equity_value_usd": 2141530801.28,
-            "value_as_pct_of_current_market_cap": 25.96
+            "value_as_pct_of_current_market_cap": 25.86
           }
         },
         "methodology": "Discount annual equity-like operating cash flow minus capital spending with no net new borrowing. Simplified fixed assumptions are NOT forecasts, calibrated costs of capital or defensible price targets."
@@ -215,29 +215,29 @@
       "fcf_years_available": 3,
       "cash_conversion_operating_to_net_income": null,
       "free_cash_flow_margin_pct": 16.31,
-      "market_cap_at_screen_usd": 6486782976.0,
-      "free_cash_flow_yield_pct": 10.16,
+      "market_cap_at_screen_usd": 6498442240.0,
+      "free_cash_flow_yield_pct": 10.14,
       "reverse_cash_flow_valuation": {
         "illustrative_only": true,
         "required_return_assumed_pct": 11,
         "terminal_perpetual_growth_assumed_pct": 2,
         "years_of_projected_cash_flow": 5,
-        "implied_growth_needed_by_stock_price_pct": -1.36,
+        "implied_growth_needed_by_stock_price_pct": -1.31,
         "fixed_assumption_scenarios": {
           "no_growth": {
             "annual_fcf_growth_assumed_pct": 0.0,
             "illustrative_equity_value_usd": 6869970622.54,
-            "value_as_pct_of_current_market_cap": 105.91
+            "value_as_pct_of_current_market_cap": 105.72
           },
           "moderate_growth": {
             "annual_fcf_growth_assumed_pct": 5.0,
             "illustrative_equity_value_usd": 8457073838.73,
-            "value_as_pct_of_current_market_cap": 130.37
+            "value_as_pct_of_current_market_cap": 130.14
           },
           "fast_growth": {
             "annual_fcf_growth_assumed_pct": 10.0,
             "illustrative_equity_value_usd": 10348395758.63,
-            "value_as_pct_of_current_market_cap": 159.53
+            "value_as_pct_of_current_market_cap": 159.24
           }
         },
         "methodology": "Discount annual equity-like operating cash flow minus capital spending with no net new borrowing. Simplified fixed assumptions are NOT forecasts, calibrated costs of capital or defensible price targets."
@@ -269,86 +269,39 @@
       ]
     },
     {
-      "ticker": "CSCO",
-      "company_sec_name": "CISCO SYSTEMS, INC.",
-      "company_screen_name": "Cisco Systems, Inc.",
-      "cik": 858877,
-      "status": "independent_annual_fundamentals_verified",
-      "fiscal_year_ended": "2026-07-25",
-      "filing_dates": {
-        "revenue": "2026-09-02",
-        "operating_cash": "2026-09-02",
-        "capital_spending": "2026-09-02",
-        "net_income": "2026-09-02"
-      },
-      "revenue_usd": 63325000000.0,
-      "revenue_growth_yoy_pct": 11.77,
-      "net_income_usd": 13267000000.0,
-      "operating_cash_usd": 14177000000.0,
-      "capital_spending_usd": 1410000000.0,
-      "free_cash_flow_usd": 12767000000.0,
-      "annual_history_latest_three": [
-        {
-          "fiscal_year_ended": "2026-07-25",
-          "revenue_usd": 63325000000.0,
-          "free_cash_flow_usd": 12767000000.0
-        },
-        {
-          "fiscal_year_ended": "2025-07-26",
-          "revenue_usd": 56654000000.0,
-          "free_cash_flow_usd": 13288000000.0
-        },
-        {
-          "fiscal_year_ended": "2024-07-27",
-          "revenue_usd": 53803000000.0,
-          "free_cash_flow_usd": 10210000000.0
-        }
-      ],
-      "positive_fcf_years": 3,
-      "fcf_years_available": 3,
-      "cash_conversion_operating_to_net_income": 1.07,
-      "free_cash_flow_margin_pct": 20.16,
-      "market_cap_at_screen_usd": 516815519744.0,
-      "free_cash_flow_yield_pct": 2.47,
+      "ticker": "SU",
+      "company_sec_name": "SUNCOR ENERGY INC",
+      "company_screen_name": "Suncor Energy  Inc.",
+      "cik": 311337,
+      "status": "partial_filing_data",
+      "fiscal_year_ended": null,
+      "filing_dates": {},
+      "revenue_usd": null,
+      "revenue_growth_yoy_pct": null,
+      "net_income_usd": null,
+      "operating_cash_usd": null,
+      "capital_spending_usd": null,
+      "free_cash_flow_usd": null,
+      "annual_history_latest_three": [],
+      "positive_fcf_years": 0,
+      "fcf_years_available": 0,
+      "cash_conversion_operating_to_net_income": null,
+      "free_cash_flow_margin_pct": null,
+      "market_cap_at_screen_usd": 78053007360.0,
+      "free_cash_flow_yield_pct": null,
       "reverse_cash_flow_valuation": {
         "illustrative_only": true,
         "required_return_assumed_pct": 11,
         "terminal_perpetual_growth_assumed_pct": 2,
         "years_of_projected_cash_flow": 5,
-        "implied_growth_needed_by_stock_price_pct": 35.72,
-        "fixed_assumption_scenarios": {
-          "no_growth": {
-            "annual_fcf_growth_assumed_pct": 0.0,
-            "illustrative_equity_value_usd": 133053572418.0,
-            "value_as_pct_of_current_market_cap": 25.74
-          },
-          "moderate_growth": {
-            "annual_fcf_growth_assumed_pct": 5.0,
-            "illustrative_equity_value_usd": 163791659130.85,
-            "value_as_pct_of_current_market_cap": 31.69
-          },
-          "fast_growth": {
-            "annual_fcf_growth_assumed_pct": 10.0,
-            "illustrative_equity_value_usd": 200421675743.93,
-            "value_as_pct_of_current_market_cap": 38.78
-          }
-        },
+        "implied_growth_needed_by_stock_price_pct": null,
+        "fixed_assumption_scenarios": {},
         "methodology": "Discount annual equity-like operating cash flow minus capital spending with no net new borrowing. Simplified fixed assumptions are NOT forecasts, calibrated costs of capital or defensible price targets."
       },
-      "cash_balance": {
-        "value_usd": 7778000000.0,
-        "period_end": "2026-10-24",
-        "filed": "2026-11-17",
-        "tag": "CashAndCashEquivalentsAtCarryingValue"
-      },
-      "long_term_debt_tag": {
-        "value_usd": 21375000000.0,
-        "period_end": "2026-10-24",
-        "filed": "2026-11-17",
-        "tag": "LongTermDebt"
-      },
-      "primary_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json",
-      "company_filings": "https://www.sec.gov/edgar/browse/?CIK=858877",
+      "cash_balance": null,
+      "long_term_debt_tag": null,
+      "primary_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000311337.json",
+      "company_filings": "https://www.sec.gov/edgar/browse/?CIK=311337",
       "data_limitations": [
         "Annual 10-K figures may be several quarters old; balances can be from a newer 10-Q.",
         "Free cash flow = operating cash flow minus reported property/equipment purchases; it is not a forecast.",

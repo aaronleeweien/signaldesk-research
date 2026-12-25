@@ -1,19 +1,19 @@
 # SignalDesk Daily Investor / Trader Decisions
-Latest completed market close: 2026-12-23
+Latest completed market close: 2026-12-24
 **NO APPROVED LIVE TRADES**
 
 ## Historic ETF investment candidates
 
-- SMH: HIGH-RISK WATCH — INDUSTRY CONCENTRATION. Annualised advantage vs VOO 2019+ +19.09pp, 2022+ +13.94pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee. Semiconductor concentration caused substantially larger historical losses.
-- SPMO: WATCH — PRICE TREND WEAK. Annualised advantage vs VOO 2019+ +3.11pp, 2022+ +5.55pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee.
-- QQQ: WATCH — PRICE TREND WEAK. Annualised advantage vs VOO 2019+ +4.62pp, 2022+ +1.27pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee.
-- MTUM: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -2.07pp, 2022+ -1.34pp. This fund did not consistently beat VOO in the two historical windows we checked.
-- XMMO: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -2.25pp, 2022+ -1.53pp. This fund did not consistently beat VOO in the two historical windows we checked.
-- MDY: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -4.71pp, 2022+ -4.58pp. This fund did not consistently beat VOO in the two historical windows we checked.
+- SMH: HIGH-RISK WATCH — INDUSTRY CONCENTRATION. Annualised advantage vs VOO 2019+ +18.83pp, 2022+ +13.60pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee. Semiconductor concentration caused substantially larger historical losses.
+- SPMO: WATCH — PRICE TREND WEAK. Annualised advantage vs VOO 2019+ +3.01pp, 2022+ +5.42pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee.
+- QQQ: WATCH — PRICE TREND WEAK. Annualised advantage vs VOO 2019+ +4.57pp, 2022+ +1.22pp. This actual ETF historically grew faster than VOO in both inspected periods after the same estimated purchase fee.
+- MTUM: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -2.14pp, 2022+ -1.43pp. This fund did not consistently beat VOO in the two historical windows we checked.
+- XMMO: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -2.34pp, 2022+ -1.64pp. This fund did not consistently beat VOO in the two historical windows we checked.
+- MDY: NOT QUALIFIED — BELOW VOO IN SOME PERIODS. Annualised advantage vs VOO 2019+ -4.76pp, 2022+ -4.64pp. This fund did not consistently beat VOO in the two historical windows we checked.
 
 ## Current ETF setups (PAPER ONLY)
 
-- No fresh ETF breakouts on the last completed close.
+- CSCO breakout observed on 2026-12-24, next estimated US open 2026-12-25, max planned exit 2027-01-15; stop/exit rules are CONDITIONAL. 2018+ historical trade count 58, observed average matched excess 0.23pp.
 
 The system provides research watches, NOT a real-money trading instruction.
 All figures historical; fixed ETF universe; not a guaranteed profitable strategy.

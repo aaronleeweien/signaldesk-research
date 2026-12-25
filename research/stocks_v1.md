@@ -1,5 +1,5 @@
 # SignalDesk Individual-Stock Opportunity Research
-Last completed market session: 2026-12-23
+Last completed market session: 2026-12-24
 **RESEARCH ONLY — NEVER A LIVE BUY/SELL INSTRUCTION.**
 
 **IMPORTANT**: Fixed surviving stock universe creates material survivorship bias; apparent outperformance is not validated.
@@ -9,12 +9,12 @@ Diagnostic annual return exceeds VOO: False
 
 | Model | 2019–22 return % | 2023+ return % | 2023+ drawdown % | 2023+ beta | 2023+ orders |
 |---|---:|---:|---:|---:|---:|
-| VOO DCA | 13.50 | 19.28 | -18.69 | 1.00 | 48 |
-| QQQ DCA | 15.90 | 26.92 | -22.77 | 1.32 | 48 |
-| Static Equal Weight | 16.45 | 21.09 | -18.20 | 0.88 | 1440 |
-| Top-5 Momentum | 21.80 | 19.02 | -35.58 | 1.32 | 292 |
-| Top-5 Trend Filter | 18.07 | 17.39 | -32.08 | 1.23 | 299 |
-| Top-5 Defensive | 8.58 | 9.19 | -23.04 | 0.76 | 347 |
+| VOO DCA | 13.50 | 19.50 | -18.69 | 1.00 | 48 |
+| QQQ DCA | 15.90 | 27.07 | -22.77 | 1.32 | 48 |
+| Static Equal Weight | 16.45 | 21.33 | -18.20 | 0.88 | 1440 |
+| Top-5 Momentum | 21.80 | 19.03 | -35.58 | 1.31 | 292 |
+| Top-5 Trend Filter | 18.07 | 17.56 | -32.08 | 1.23 | 299 |
+| Top-5 Defensive | 8.58 | 9.30 | -23.04 | 0.76 | 347 |
 
 ## Indicative paper positions for the next session
 
