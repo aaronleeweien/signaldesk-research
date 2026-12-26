@@ -52,7 +52,7 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-25T08:06:50.813784+00:00
+News monitoring timestamp: 2026-12-26T07:49:49.113557+00:00
 
 **2026-12-25 · Yahoo Finance:** Is Kiniksa Pharmaceuticals International (KNSA) Already Overvalued On Earnings?
 
@@ -104,7 +104,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlkNlpVQXBIT
 
 - [S13] News-index headline · scanx.trade · 2026-12-23: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMnVCX1dLTG1VTUczMUhJY214R0hDN2RXOGhlQzNUb2tJT1F3Mm9mVVN2QWgwMzVvRDc5V1NzRk9lT3dvX3pRdS1ZSEVGYmdnbGZJZ2pFWHExZ0ZERUVxZVVCd0xZZUtpTkNlWU5EbUtpb25KdjFEeklaZWxrRXYxdUl2eWRmMEVnYUJoYm91dXh1cFZOa2RjR2dTdndWY3NhYm9FTVd5Q1gxZVNsSXdwS3A0ejhESjF3SmptZE8yUVY?oc=5
 
-- [S14] News-index headline · TradingView · 2026-12-22: https://news.google.com/rss/articles/CBMieEFVX3lxTE51OV9wa011TDRwLUEwVjA3UGVlMy1UZ2xxaWl3WGV2MVk2RkcxS0doY1ZWSEFyTkl2UzhCYy00ZW1Ld3Q5T09xSXl3cExnZG00QldNS0w5cDhkVmpuYlVJMm52bHE2Y0dnM3NTV3k3a1ZJaXdjQWJOZA?oc=5
+- [S14] News-index headline · TradingView · 2026-12-22: https://news.google.com/rss/articles/CBMiekFVX3lxTE5SYklESWhpWVFxTHJVWGhqVW5VYWdoZGMtdTlCVVJoOXBuNE1aQkg0Vk9xbTlsVXo4SS00TDVpTXJnSXpaRFhCMGtQWHlGZHlzWEZoWHZRdkRmSVJKVGN0ak1VYUJNX09vWEozMlBKTnZsaVVMUHBvNDVR?oc=5
 
 ## 2. CROX — CROCS, INC.
 
@@ -146,7 +146,7 @@ CROX is a potential earnings-recovery candidate, not an established growth winne
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-25T08:06:50.813784+00:00
+News monitoring timestamp: 2026-12-26T07:49:49.113557+00:00
 
 **2026-12-21 · TipRanks:** Crocs (CROX) Earnings Dates, Call Summary & Reports
 
@@ -168,7 +168,7 @@ Coverage URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsT
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 5; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 4; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -196,13 +196,11 @@ Coverage URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsT
 
 - [S12] News-index headline · Yahoo Finance · 2026-12-22: https://news.google.com/rss/articles/CBMingFBVV95cUxOXzZXSUVQTXJ5MjBqUDV0MEE5WU1Yd2NSMWc5UktmTUdxb2d5VzNCSUFwLTNBVzhkbHJuaU1WWjg1THBQVVk2NGh4U2ZiZzZyUGU5MUhENndkOGV3b3lydFM1b1VNelZIbFJSd1lRNHRzOWkwSjBLNzlDcUpReHFDWHdsaHVDVUpZUnJsdTRISHFPRzB6alNWbkVPQkZjdw?oc=5
 
-- [S13] News-index headline · EduBourse · 2026-12-22: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LaUgzUURQTDR2cEtTa2x3eHdLWl9PYTE1RFkzT0RPbWJWSkh3bHVMVWNGSHdiWGdvYW84VVBHSF9rUHdBNk5LLUNMOHhpQQ?oc=5
+- [S13] News-index headline · TradingView · 2026-12-22: https://news.google.com/rss/articles/CBMid0FVX3lxTE5ObXFxOW1RSzExNWtkTWFIcldqeGtPS0JMM2hiRGQxUGRiclNxUU5mNHFBYnZPM1JDZGNFTmstUlFmUlkweWtPSlhRLW1vQkdmNzAzYm5WODU2NHNiRE95UTRIdEVPWnR1aTkyd0hiWVRQU1VIT0JB?oc=5
 
-- [S14] News-index headline · TradingView · 2026-12-22: https://news.google.com/rss/articles/CBMid0FVX3lxTE5ObXFxOW1RSzExNWtkTWFIcldqeGtPS0JMM2hiRGQxUGRiclNxUU5mNHFBYnZPM1JDZGNFTmstUlFmUlkweWtPSlhRLW1vQkdmNzAzYm5WODU2NHNiRE95UTRIdEVPWnR1aTkyd0hiWVRQU1VIT0JB?oc=5
+- [S14] News-index headline · TradingKey · 2026-12-21: https://news.google.com/rss/articles/CBMieEFVX3lxTFA0T2FLQTlIZENDQWdzaUhHMVNvQ1BfZ0gyeG9FX3F1b1dtMFVITjlnUDhwd085cGlPbXV4eUtMR2Z1M0cwRm94R2Vuc3MzWURFODBPSVRDSnJmbHNFYUs2M21iQnpSQVpSNGh5Y3EwOU0tcXZqOFhzbg?oc=5
 
-- [S15] News-index headline · TradingKey · 2026-12-21: https://news.google.com/rss/articles/CBMieEFVX3lxTFA0T2FLQTlIZENDQWdzaUhHMVNvQ1BfZ0gyeG9FX3F1b1dtMFVITjlnUDhwd085cGlPbXV4eUtMR2Z1M0cwRm94R2Vuc3MzWURFODBPSVRDSnJmbHNFYUs2M21iQnpSQVpSNGh5Y3EwOU0tcXZqOFhzbg?oc=5
-
-- [S16] News-index headline · TipRanks · 2026-12-21: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsTWFqc29DOTV3LThQUVVEMm9wMXVtUC1OTUhHYlNUUE1Sd29KMGVvSHlUODJ6bTNaTVZoV1ZVd2JLcHp0TmNvdUR3VGJnelM?oc=5
+- [S15] News-index headline · TipRanks · 2026-12-21: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsTWFqc29DOTV3LThQUVVEMm9wMXVtUC1OTUhHYlNUUE1Sd29KMGVvSHlUODJ6bTNaTVZoV1ZVd2JLcHp0TmNvdUR3VGJnelM?oc=5
 
 ## 3. GLD — Physical gold
 
@@ -238,7 +236,7 @@ Commodity ETFs may react to real yields, the currency, underlying supply and dem
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-25T08:06:50.813784+00:00
+News monitoring timestamp: 2026-12-26T07:49:49.113557+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 

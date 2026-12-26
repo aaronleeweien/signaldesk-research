@@ -9,7 +9,7 @@ Market close: 2026-12-24
 
 | Strategy | 2017–21 annual % | 2022+ annual % | 2022+ drawdown % | 2022+ orders/year | 2022+ annual after 30bps % |
 |---|---:|---:|---:|---:|---:|
-| Daily Breakout Top2 | 8.25 | 3.37 | -24.38 | 83.5 | -1.43 |
+| Daily Breakout Top2 | 8.25 | 3.38 | -24.38 | 83.5 | -1.43 |
 | SPMO SMA200 | 12.62 | 9.41 | -26.9 | 25.5 | 6.27 |
 | VOO SMA200 | 12.7 | 5.32 | -23.33 | 25.3 | 2.38 |
 | SPMO SMA200 Buffer | 15.79 | 9.67 | -27.69 | 17.1 | 8.43 |

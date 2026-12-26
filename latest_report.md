@@ -1,7 +1,7 @@
 # SignalDesk — Latest VOO Research
 
 Last market session: **2026-12-24**
-Updated UTC: **2026-12-25 08:05 UTC**
+Updated UTC: **2026-12-26 07:48 UTC**
 
 **RESEARCH ONLY: No strategy has been approved for real-money trading.**
 
@@ -11,7 +11,7 @@ Passed historical hurdle: **No**
 
 ## What the numbers mean
 
-The chosen model ended USD 1,949.73 below regular VOO investing on the later test period. Its worst percentage fall was 20.3%, versus 24.6% for DCA. The historical hurdle failed; do NOT use this model to replace DCA.
+The chosen model ended USD 1,949.72 below regular VOO investing on the later test period. Its worst percentage fall was 20.3%, versus 24.6% for DCA. The historical hurdle failed; do NOT use this model to replace DCA.
 
 ## Strategy comparison
 
