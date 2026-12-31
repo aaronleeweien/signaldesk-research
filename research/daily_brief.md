@@ -1,6 +1,6 @@
 # SignalDesk | Investment Research Desk
 
-US market close: 2026-12-29
+US market close: 2026-12-30
 
 **VOO remains the default; investigate only a few clearly defined alternatives.**
 
@@ -22,19 +22,19 @@ No independently verified 3–6-month excess-return advantage is established for
 
 - The last fiscal-year revenue changed +60.1%; annual free cash flow changed +436.8% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.29 billion USD; historical FCF yield: +1.6%. [S1][S2]
+- Annual free cash flow: 136.4 million USD; market capitalisation from the screen: 8.15 billion USD; historical FCF yield: +1.7%. [S1][S2]
 
-- Screened forward price/earnings multiple: 53.2 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 52.3 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 81.7 million USD; reported long-term-debt tag: unavailable. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
-- The stock's preceding one-year price return exceeded VOO by +143.3 percentage points as of 2026-12-29. This historical period is not a 3–6-month forecast. [S2]
+- The stock's preceding one-year price return exceeded VOO by +145.7 percentage points as of 2026-12-30. This historical period is not a 3–6-month forecast. [S2]
 
 ### Economic and price mechanism
 
 KNSA has reported business fundamentals, but an investable 3–6-month edge requires an earnings surprise beyond what investors currently expect. The retrieved evidence does not establish that surprise.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 48.1% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies 47.5% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** Investors can already have priced in the reported business improvement; market returns depend on changes in expectations, not only growing revenue.
 
@@ -52,7 +52,7 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-30T08:40:04.760219+00:00
+News monitoring timestamp: 2026-12-31T08:36:49.860850+00:00
 
 **2026-12-25 · Yahoo Finance:** Is Kiniksa Pharmaceuticals International (KNSA) Already Overvalued On Earnings?
 
@@ -112,19 +112,19 @@ Coverage URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlkNlpVQXBIT
 
 - The last fiscal-year revenue changed -1.5%; annual free cash flow changed -28.6% versus the previous SEC-observed year. These are historical outcomes, not forecasts. [S1]
 
-- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.45 billion USD; historical FCF yield: +10.2%. [S1][S2]
+- Annual free cash flow: 659.2 million USD; market capitalisation from the screen: 6.25 billion USD; historical FCF yield: +10.5%. [S1][S2]
 
-- Screened forward price/earnings multiple: 8.8 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
+- Screened forward price/earnings multiple: 8.5 times. The denominator is an unaudited forecast, not an independently checked earnings consensus. [S2]
 
 - Cash: 163.5 million USD; reported long-term-debt tag: 1.29 billion USD. The debt tag excludes some obligations and must not be mistaken for full net debt. [S1]
 
-- The stock's preceding one-year price return exceeded VOO by +46.0 percentage points as of 2026-12-29. This historical period is not a 3–6-month forecast. [S2]
+- The stock's preceding one-year price return exceeded VOO by +51.9 percentage points as of 2026-12-30. This historical period is not a 3–6-month forecast. [S2]
 
 ### Economic and price mechanism
 
 CROX is a potential earnings-recovery candidate, not an established growth winner: reported sales declined. A recovery could surprise investors, but the reported annual cash flow cannot prove when it will occur.
 
-**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies -1.5% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
+**Valuation and implied assumptions:** The fixed-parameter reverse cash-flow exercise implies -2.2% annual free-cash-flow growth for five years, under 11% required return, 2% terminal growth and no net borrowing adjustment. This is a stress-test assumption, not a company-specific fair value or near-term target. [S1][S2]
 
 **Strongest opposing interpretation:** A cyclical high in margins or cash flow could reverse before the market's expected recovery. Historical profitability may therefore overstate value.
 
@@ -142,7 +142,7 @@ CROX is a potential earnings-recovery candidate, not an established growth winne
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-30T08:40:04.760219+00:00
+News monitoring timestamp: 2026-12-31T08:36:49.860850+00:00
 
 **2026-12-28 · TradingView:** Wolfe Research Highlights 10 Companies With Strong Buyback Potential – GM, CROX, DIS Find Place In The List
 
@@ -163,16 +163,6 @@ Alternative reading: A strong headline may describe an already expected developm
 Evidence needed before treating this as fact: Compare the next reported sales and customer guidance with the previous filing and market expectations.
 
 Coverage URL: https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDhtX2tzQkJmOXo2UWFacG9QZlJnVjBldXJvZ3pSOVF2MVNTem5md2NqanZkXzYxOG9mazRZdFlMeEJUNXhMQUIwZlR0QWMxSFhrYlNJQzNuQ2NDelp5MndadF9id2ZXNWlQdw?oc=5
-
-**2026-12-24 · TipRanks:** Crocs (CROX) Earnings Dates, Call Summary & Reports
-
-Conditional economic path: Changes in selling prices or operating costs affect the fraction of sales that becomes profit and cash.
-
-Alternative reading: A temporary price or cost improvement may disappear when conditions normalize.
-
-Evidence needed before treating this as fact: Check reported operating margins, cash conversion and the reasons for changes.
-
-Coverage URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsTWFqc29DOTV3LThQUVVEMm9wMXVtUC1OTUhHYlNUUE1Sd29KMGVvSHlUODJ6bTNaTVZoV1ZVd2JLcHp0TmNvdUR3VGJnelM?oc=5
 
 ### Evidence audit and research gaps
 
@@ -210,17 +200,17 @@ Coverage URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsT
 
 - [S11] 8-K read passages, filed 2026-12-09: https://www.sec.gov/Archives/edgar/data/1334036/000133403626000061/crox-20261209.htm
 
-- [S12] News-index headline · Simply Wall St · 2026-12-29: https://news.google.com/rss/articles/CBMisAFBVV95cUxPOENiWW42N1BWMnRNMy0wT2M2dGRucFpSblVLYXhKdGhkT2piOXlINl92WnQ0TERheFlURVVVVG94bGRSRExJdldYNURra3lHaUNBUHFkYTl2d1JZa0dpVmpmbUNoOGpRUlQzR1RyRHlEU1I2emp5QlFJemJEbDEwWWc5bU9Qblp1MmUyZzhrRUZtVGYxdWl1SThKSmlBLVBTODFwaVk2czAtTTlZaG82bNIBtgFBVV95cUxNdURQLTNLU3pMZ3daXzZDOXNkMzlZZTg5N25WM1llZnFWVEZHVkFWUTh6b3V0TWpVOHA3SzJrenkzdlgyWXM3cTBlLUl6ZkxjblJQVGQzcUo0dDVsUDZvWVI3UTJ0TmFTNXhRREotQ3R2NmVwVFFEQ2taNWQ4Mkp4WHd4WllWWUE1TzVUY3dOUGM4YVhEbjB3STRwMjJjTDlyeUtJYnFkci1lLTRIbUMxQ0VCcnBidw?oc=5
+- [S12] News-index headline · Yahoo Finance · 2026-12-30: https://news.google.com/rss/articles/CBMingFBVV95cUxNZWVkUGdoRzMwNXdPWGNvUzZVWjBXMnJDakJITXh3aTRKV0RpT1VOUW1IVGpNQXViZ05QRWprUFRIdndQQ2stY3JPel9aUWhneTBESmgwbmhKYzd2dEpiRVBhaS1Va0JuOTVXM0E5Rkp4MTkzRkVaWENXQnZhajhtQ0ZlUmlUVDJXX3VxUHdlLUNjRU5EaG1yNWI4dTlhdw?oc=5
 
-- [S13] News-index headline · TradingView · 2026-12-28: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYzZCU20wajVDRFdYQWRkSjU3MW41dGM2N0VfVHRZVThwb0NVNmdqRUNCWmlubHB3REo2cGFKS1R5a3NUcU1mSzJrQzBuVEJVOW5ReDcxOFA2OExIaDNpVWZuRlJtMDRFVURXZFR6NUxPdXEzaExSZkI2SURoMC1qZ1FiVXVUejR4YlQ4dURWN2ZMWXJ1Y3VFX2FSTlc1ZzlsZnR1eldDQTdMZXZtazlYYWFsd2hlaW1hLUhCenJkUUNUZTFRRTZrM2Q1QWlWNHJLemlKUFMydjUtbVRxaVFuZ05jcGM3dENHT2dfOXVHckl3LWJKT1BN?oc=5
+- [S13] News-index headline · MarketBeat · 2026-12-30: https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0xpelJVdkxNUW55Z2dWS2tlOGtwck9pSGhwU1UwTjJ4VWQwSkJxSlAzUmQ5SE1Md0N4Q0dYZnJuamZFc1cybkxPdFhRNGprWE0wMGRTNmkxUDk4VFFaNGt0VHViMG1wY0VOd1RFTjI5VGppYTE2UDNpSi1NdzA0RXlkSUx1YWVSNlI3Z0dYYXU3QWtMY0x0cG1pbTRyRVgzdGxmWXV6enk1d0plaUVobERwaTRBX2c?oc=5
 
-- [S14] News-index headline · FourWeekMBA · 2026-12-27: https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDhtX2tzQkJmOXo2UWFacG9QZlJnVjBldXJvZ3pSOVF2MVNTem5md2NqanZkXzYxOG9mazRZdFlMeEJUNXhMQUIwZlR0QWMxSFhrYlNJQzNuQ2NDelp5MndadF9id2ZXNWlQdw?oc=5
+- [S14] News-index headline · Simply Wall St · 2026-12-29: https://news.google.com/rss/articles/CBMisAFBVV95cUxPOENiWW42N1BWMnRNMy0wT2M2dGRucFpSblVLYXhKdGhkT2piOXlINl92WnQ0TERheFlURVVVVG94bGRSRExJdldYNURra3lHaUNBUHFkYTl2d1JZa0dpVmpmbUNoOGpRUlQzR1RyRHlEU1I2emp5QlFJemJEbDEwWWc5bU9Qblp1MmUyZzhrRUZtVGYxdWl1SThKSmlBLVBTODFwaVk2czAtTTlZaG82bNIBtgFBVV95cUxNdURQLTNLU3pMZ3daXzZDOXNkMzlZZTg5N25WM1llZnFWVEZHVkFWUTh6b3V0TWpVOHA3SzJrenkzdlgyWXM3cTBlLUl6ZkxjblJQVGQzcUo0dDVsUDZvWVI3UTJ0TmFTNXhRREotQ3R2NmVwVFFEQ2taNWQ4Mkp4WHd4WllWWUE1TzVUY3dOUGM4YVhEbjB3STRwMjJjTDlyeUtJYnFkci1lLTRIbUMxQ0VCcnBidw?oc=5
 
-- [S15] News-index headline · MarketBeat · 2026-12-25: https://news.google.com/rss/articles/CBMiekFVX3lxTE1rcWJ3ZW9EYWhldVFGOFNBeGF6OTQ0ZDYzVkI5WjZiZ0RENEVQYjRnSGpHeHVRLTcwTUEzdFg1a1J1WHZJZWNEZnZWM1g1V2lfZFdPa19RRV9UY0ptVTFBMUwybkFGTTJKenJUTk01Wjd3MGwzaXJTcWVB?oc=5
+- [S15] News-index headline · TradingView · 2026-12-28: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYzZCU20wajVDRFdYQWRkSjU3MW41dGM2N0VfVHRZVThwb0NVNmdqRUNCWmlubHB3REo2cGFKS1R5a3NUcU1mSzJrQzBuVEJVOW5ReDcxOFA2OExIaDNpVWZuRlJtMDRFVURXZFR6NUxPdXEzaExSZkI2SURoMC1qZ1FiVXVUejR4YlQ4dURWN2ZMWXJ1Y3VFX2FSTlc1ZzlsZnR1eldDQTdMZXZtazlYYWFsd2hlaW1hLUhCenJkUUNUZTFRRTZrM2Q1QWlWNHJLemlKUFMydjUtbVRxaVFuZ05jcGM3dENHT2dfOXVHckl3LWJKT1BN?oc=5
 
-- [S16] News-index headline · Yahoo! Finance Canada · 2026-12-24: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcnRlQ3V1UXFtQVZFNXMxaC1fNzAyaVRMNUsxSjNVY0ZmcEVGZjBLVzU0RHl3M21rMERyYXNkUm43OTJTem5VcHhfS2lQa2RSLUEyQmtaeWVhNEJH?oc=5
+- [S16] News-index headline · FourWeekMBA · 2026-12-27: https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDhtX2tzQkJmOXo2UWFacG9QZlJnVjBldXJvZ3pSOVF2MVNTem5md2NqanZkXzYxOG9mazRZdFlMeEJUNXhMQUIwZlR0QWMxSFhrYlNJQzNuQ2NDelp5MndadF9id2ZXNWlQdw?oc=5
 
-- [S17] News-index headline · TipRanks · 2026-12-24: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsTWFqc29DOTV3LThQUVVEMm9wMXVtUC1OTUhHYlNUUE1Sd29KMGVvSHlUODJ6bTNaTVZoV1ZVd2JLcHp0TmNvdUR3VGJnelM?oc=5
+- [S17] News-index headline · MarketBeat · 2026-12-25: https://news.google.com/rss/articles/CBMiekFVX3lxTE1rcWJ3ZW9EYWhldVFGOFNBeGF6OTQ0ZDYzVkI5WjZiZ0RENEVQYjRnSGpHeHVRLTcwTUEzdFg1a1J1WHZJZWNEZnZWM1g1V2lfZFdPa19RRV9UY0ptVTFBMUwybkFGTTJKenJUTk01Wjd3MGwzaXJTcWVB?oc=5
 
 ## 3. GLD — Physical gold
 
@@ -230,9 +220,9 @@ Coverage URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGcxb1hwbFpsT
 
 ### What the recorded data actually establish
 
-- Adjusted ETF-price return through 2026-12-29: three months -15.3%, six months -12.0%. [S2]
+- Adjusted ETF-price return through 2026-12-30: three months -15.4%, six months -13.1%. [S2]
 
-- Six-month adjusted ETF-price return relative to VOO: -11.1 percentage points. Backward-looking price returns are not a future return forecast. [S2]
+- Six-month adjusted ETF-price return relative to VOO: -11.5 percentage points. Backward-looking price returns are not a future return forecast. [S2]
 
 ### Economic and price mechanism
 
@@ -256,7 +246,7 @@ Commodity ETFs may react to real yields, the currency, underlying supply and dem
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2026-12-30T08:40:04.760219+00:00
+News monitoring timestamp: 2026-12-31T08:36:49.860850+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 
