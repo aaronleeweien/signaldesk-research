@@ -52,7 +52,7 @@ KNSA has reported business fundamentals, but an investable 3–6-month edge requ
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2027-01-01T08:56:09.286773+00:00
+News monitoring timestamp: 2027-01-02T08:30:35.583562+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 
@@ -66,7 +66,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - Verified forward earnings consensus and dated catalyst: unavailable
 
-- Recent news-index headlines: 4; article text and investor-sentiment distribution NOT independently verified
+- Recent news-index headlines: 3; article text and investor-sentiment distribution NOT independently verified
 
 ### Sources used or identified
 
@@ -96,9 +96,7 @@ No representative verified narrative sample was available; no sentiment score wa
 
 - [S13] News-index headline · GuruFocus · 2026-12-31: https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUVHZXk4bUhsNXpGZUw3RC1pNVE1OEU4clFCbktjRmVhaG5wclhORnBuRGR6T204ZTlKNDV4V0NybGVDUVpLT0dRYi05WnJWTmw0VlRoRlB2RTE1S0g1aF8weWZ1N3JsaWFHMzNhTjcwZ3pBdkd3OUE4WDFncGpiLWdqbGxhR05qanIyMXJtR3JlVTcyMEdWMnEwWUJSUTdLUWZiSjRoV0had3hOQVMybi1mdw?oc=5
 
-- [S14] News-index headline · GuruFocus · 2026-12-31: https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFBKWElaeFE0Nmx5emZTUTJwdXBvVWpOV2xKdDdzZ3VrTG5PYVJsQWxla29jWUtLSDgzWnVWMkhLSGRGaTgtTTJ5dkEwendZTkVDeWh3bUdkMU5qUjRhMEV1Nl9yQkY4dG93dm9mUXhfZGNyQnVVa0xuSmxSbzFRZEJxMVJoXzNVSlJsdkw4aW5vbWVMVG1VdjJOQQ?oc=5
-
-- [S15] News-index headline · Simply Wall St · 2026-12-28: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUNWbDFyb0JkcEo0Njd1UkdHSlQ3T1FramJ3TTg5eFZlS3VnaVBiM0owMnVMSURMWkhBbk9SV08xS2lIQ080cVg3RElISUxxajBobW1zUXg4cDl4WlAxUkVLWE4zODRvWW5FbFo2SjRJcmdXeGx0SVRwWDE3c0EtT1VFemc3QTFreG52ZzJSZlJCUVFrZXdIbHlkNi1GTG54clM2ZkxoYUc?oc=5
+- [S14] News-index headline · Simply Wall St · 2026-12-28: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUNWbDFyb0JkcEo0Njd1UkdHSlQ3T1FramJ3TTg5eFZlS3VnaVBiM0owMnVMSURMWkhBbk9SV08xS2lIQ080cVg3RElISUxxajBobW1zUXg4cDl4WlAxUkVLWE4zODRvWW5FbFo2SjRJcmdXeGx0SVRwWDE3c0EtT1VFemc3QTFreG52ZzJSZlJCUVFrZXdIbHlkNi1GTG54clM2ZkxoYUc?oc=5
 
 ## 2. GLD — Physical gold
 
@@ -134,7 +132,7 @@ Commodity ETFs may react to real yields, the currency, underlying supply and dem
 
 ### Dated headline leads — not verified company events
 
-News monitoring timestamp: 2027-01-01T08:56:09.286773+00:00
+News monitoring timestamp: 2027-01-02T08:30:35.583562+00:00
 
 No representative verified narrative sample was available; no sentiment score was invented.
 

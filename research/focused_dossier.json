@@ -1,8 +1,8 @@
 {
   "version": "focused_dossier_v1",
   "market_date": "2026-12-31",
-  "generated_utc": "2027-01-01T08:56:09.149521+00:00",
-  "screened_total": 755,
+  "generated_utc": "2027-01-02T08:30:35.447948+00:00",
+  "screened_total": 760,
   "selected_equities": 1,
   "asset_count": 2,
   "assets": [
@@ -156,12 +156,6 @@
         },
         {
           "id": "S14",
-          "kind": "News-index headline · GuruFocus · 2026-12-31",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFBKWElaeFE0Nmx5emZTUTJwdXBvVWpOV2xKdDdzZ3VrTG5PYVJsQWxla29jWUtLSDgzWnVWMkhLSGRGaTgtTTJ5dkEwendZTkVDeWh3bUdkMU5qUjRhMEV1Nl9yQkY4dG93dm9mUXhfZGNyQnVVa0xuSmxSbzFRZEJxMVJoXzNVSlJsdkw4aW5vbWVMVG1VdjJOQQ?oc=5",
-          "summary": "Headline only, not checked article text: KNSA Falls as FDA Lists Arcalyst in Adverse Event System"
-        },
-        {
-          "id": "S15",
           "kind": "News-index headline · Simply Wall St · 2026-12-28",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUNWbDFyb0JkcEo0Njd1UkdHSlQ3T1FramJ3TTg5eFZlS3VnaVBiM0owMnVMSURMWkhBbk9SV08xS2lIQ080cVg3RElISUxxajBobW1zUXg4cDl4WlAxUkVLWE4zODRvWW5FbFo2SjRJcmdXeGx0SVRwWDE3c0EtT1VFemc3QTFreG52ZzJSZlJCUVFrZXdIbHlkNi1GTG54clM2ZkxoYUc?oc=5",
           "summary": "Headline only, not checked article text: Kiniksa Pharmaceuticals International (Nasdaq:KNSA) - Stock Analysis"
@@ -245,7 +239,7 @@
       },
       "investment_role": "Candidate for multi-year valuation research, not an approved trade.",
       "qualitative_context": {
-        "asof_utc": "2027-01-01T08:56:09.286773+00:00",
+        "asof_utc": "2027-01-02T08:30:35.583562+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22Kiniksa%20Pharmaceuticals%20International%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [
@@ -261,13 +255,6 @@
             "published_utc": "2026-12-31T20:23:51+00:00",
             "publisher": "GuruFocus",
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUVHZXk4bUhsNXpGZUw3RC1pNVE1OEU4clFCbktjRmVhaG5wclhORnBuRGR6T204ZTlKNDV4V0NybGVDUVpLT0dRYi05WnJWTmw0VlRoRlB2RTE1S0g1aF8weWZ1N3JsaWFHMzNhTjcwZ3pBdkd3OUE4WDFncGpiLWdqbGxhR05qanIyMXJtR3JlVTcyMEdWMnEwWUJSUTdLUWZiSjRoV0had3hOQVMybi1mdw?oc=5",
-            "topic": "other"
-          },
-          {
-            "title": "KNSA Falls as FDA Lists Arcalyst in Adverse Event System",
-            "published_utc": "2026-12-31T19:02:36+00:00",
-            "publisher": "GuruFocus",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFBKWElaeFE0Nmx5emZTUTJwdXBvVWpOV2xKdDdzZ3VrTG5PYVJsQWxla29jWUtLSDgzWnVWMkhLSGRGaTgtTTJ5dkEwendZTkVDeWh3bUdkMU5qUjRhMEV1Nl9yQkY4dG93dm9mUXhfZGNyQnVVa0xuSmxSbzFRZEJxMVJoXzNVSlJsdkw4aW5vbWVMVG1VdjJOQQ?oc=5",
             "topic": "other"
           },
           {
@@ -313,7 +300,7 @@
       ],
       "investment_role": "Portfolio-diversification research, not a commodity spot-price prediction.",
       "qualitative_context": {
-        "asof_utc": "2027-01-01T08:56:09.286773+00:00",
+        "asof_utc": "2027-01-02T08:30:35.583562+00:00",
         "search_url": "https://news.google.com/rss/search?q=%22gold%20prices%20ETF%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
         "news_window_days": 7,
         "headline_sample": [],
@@ -326,6 +313,6 @@
   "excluded": "All cryptocurrency, tokens and crypto-exposed businesses; no crypto recommendations.",
   "benchmark": "VOO after costs where comparable",
   "diagnostics": [],
-  "qualitative_asof_utc": "2027-01-01T08:56:09.286773+00:00",
+  "qualitative_asof_utc": "2027-01-02T08:30:35.583562+00:00",
   "qualitative_method": "Dated headline watch + SEC filings; causal implications are conditional, not sentiment forecasts."
 }

@@ -21,7 +21,7 @@ Data through: 2026-12-31
 | Test | Estimated annual alpha % | Monthly beta | HAC t-stat | Approx p | Bootstrap 90% annual active-return CI |
 |---|---:|---:|---:|---:|---|
 | vs VOO | 3.8441 | 1.0646 | 0.6444 | 0.5193 | [-5.1848, 15.0654]% |
-| vs QQQ | 2.5622 | 0.8805 | 0.4581 | 0.6469 | [-9.5843, 9.9611]% |
+| vs QQQ | 2.5622 | 0.8805 | 0.4581 | 0.6469 | [-9.5844, 9.9611]% |
 
 HAC uses Newey-West 3-lag standard errors. Approximate p-values use a normal approximation,
 bootstrap is a three-month circular block bootstrap over the same retrospective data.

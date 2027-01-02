@@ -30,9 +30,9 @@ Latest complete US market session: 2026-12-31
 
 ## Monthly factor-aware risk diagnostics
 
-- SPMO DCA, vs VOO: estimated beta 1.0086, alpha 3.0357%/year, HAC statistic 1.0127, bootstrap 90% annual active-return interval [-1.9582, 8.5066]%.
+- SPMO DCA, vs VOO: estimated beta 1.0086, alpha 3.0357%/year, HAC statistic 1.0127, bootstrap 90% annual active-return interval [-1.9581, 8.5066]%.
 - SPMO-VOO 6M Rotation, vs VOO: estimated beta 1.027, alpha 1.3971%/year, HAC statistic 0.592, bootstrap 90% annual active-return interval [-2.4063, 6.0226]%.
-- SPMO Trend + SHY, vs VOO: estimated beta 0.5423, alpha 6.0789%/year, HAC statistic 1.9379, bootstrap 90% annual active-return interval [-6.1264, 4.9225]%.
+- SPMO Trend + SHY, vs VOO: estimated beta 0.5423, alpha 6.079%/year, HAC statistic 1.9379, bootstrap 90% annual active-return interval [-6.1265, 4.9225]%.
 
 ## Model target exposures for estimated next session (PAPER ONLY)
 
